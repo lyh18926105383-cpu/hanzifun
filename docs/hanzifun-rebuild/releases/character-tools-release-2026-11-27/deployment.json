@@ -1,10 +1,12 @@
 {
   "releaseId": "character-tools-release-2026-11-27",
-  "status": "deployed-and-production-verified; GitHub synchronization pending",
+  "status": "deployed-and-production-verified-and-github-synchronized",
   "sourceCommitAtDeployment": "35761918713d3b6cd5133d0580b700df75f2f509",
+  "githubReleaseCommit": "d48707a44a490ee431150f11d487bc0cd41c0c11",
+  "githubReleaseTree": "e4d536c56abea3211ef390296136c4f7e0bc9284",
   "sourceBranch": "codex/character-tools-release-2026-11-27",
   "gitDestination": "origin/main",
-  "gitSynchronization": "PENDING: local commit has not been pushed. GitHub connector returned 403 Resource not accessible by integration after reconnection; local Git has no valid credential.",
+  "gitSynchronization": "Completed via the GitHub plugin. The remote release commit has the same file tree as local commit 816b523.",
   "productionOrigin": "https://hanzifun.online",
   "fallbackWorkerOrigin": "https://hanzifun.lyh18926105383.workers.dev",
   "versionId": "1c66ec04-5d61-420b-b468-516ccc9aa2c4",
@@ -41,5 +43,5 @@
   },
   "excludedDrafts": ["shuo-jiang-tan-chinese", "lai-qu-chinese-direction", "Kids expansion"],
   "versionNote": "The explicit frozen-assets deployment carries 100% traffic. If a later GitHub synchronization triggers another deployment, compare production bytes with the frozen artifact before attributing its version.",
-  "followup": "Complete GitHub synchronization once the connected integration grants repository contents write access or valid Git credentials are restored. No IndexNow submission or scheduled monitoring is claimed."
+  "followup": "The source and release documentation are on GitHub main."
 }

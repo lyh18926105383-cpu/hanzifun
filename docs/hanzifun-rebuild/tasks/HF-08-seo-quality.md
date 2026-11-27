@@ -1,6 +1,6 @@
 # HF-08｜公开页 SEO、性能与无障碍收口
 
-> Latest (2026-11-27): The 23 approved expanded character pages, including the title/memory-image/alternating-layout revision, are live in release `character-tools-release-2026-11-27`. Production pages passed 92 responsive layouts and 46 axe scans. See PROGRESS record 77 and the deployment receipt; GitHub push is still pending repository write access.
+> Latest (2026-11-27): The 23 approved expanded character pages, including the title/memory-image/alternating-layout revision, are live in release `character-tools-release-2026-11-27`. Production pages passed 92 responsive layouts and 46 axe scans. GitHub synchronization is complete. See PROGRESS records 77 and 78 and the deployment receipt.
 
 > 2026-11-27：23页Title=可见H1（汉字/拼音/英义）、23记忆插图和交替图文修订本地完成。225/225、92布局/46axe及原学习功能通过；旧生产页/审批保全，待Owner审阅，未部署。见PROGRESS记录75及CHARACTER-VISUAL-REVIEW-2026-11-27.md。
 

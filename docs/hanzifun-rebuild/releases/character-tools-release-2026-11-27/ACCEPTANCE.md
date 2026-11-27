@@ -11,7 +11,7 @@ Cloudflare deployment succeeded at `2026-11-27T02:56:30.666339Z`: version `1c66e
 
 Production verification passed: 390 legacy HTTP checks; all 27 released pages and 95 assets matched the frozen candidate; 92 character-page layouts and 46 axe scans had no overflow or violations; four blog pages passed 16 layouts, 8 axe scans, 12 CTA journeys and four real tool-form demonstrations. No application page errors were reported. Cloudflare's injected Insights beacon was recorded separately as hosting traffic.
 
-GitHub synchronization remains pending. The Codex GitHub integration continued to return `403 Resource not accessible by integration` for repository-content writes after reconnection, and local Git has no valid credential. The deployed site is live; do not report GitHub sync as complete until the source and this receipt reach `origin/main` and the remote SHA is verified. See `deployment.json` and PROGRESS record 77.
+GitHub synchronization completed through the reauthorized GitHub plugin. Release commit `d48707a44a490ee431150f11d487bc0cd41c0c11` on `main` has the exact file tree of local release and receipt commit `816b523`. See `deployment.json` and PROGRESS record 78.
 
 The two verb-topic drafts and Kids expansion remain excluded from production.
 

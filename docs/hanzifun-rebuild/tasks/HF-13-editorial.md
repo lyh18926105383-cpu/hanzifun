@@ -1,6 +1,6 @@
 # HF-13｜正式 Blog、场景编辑与打印资源
 
-> Latest (2026-11-27): Four approved tool-guide articles are live in release `character-tools-release-2026-11-27`; production passed 16 responsive layouts, 8 axe scans, 12 tool CTAs and four working tool-form demonstrations. See PROGRESS record 77 and the [deployment receipt](../releases/character-tools-release-2026-11-27/deployment.json). GitHub synchronization remains pending write access; the two verb-topic drafts and Kids expansion remain unpublished.
+> Latest (2026-11-27): Four approved tool-guide articles are live in release `character-tools-release-2026-11-27`; production passed 16 responsive layouts, 8 axe scans, 12 tool CTAs and four working tool-form demonstrations. See PROGRESS record 77 and the [deployment receipt](../releases/character-tools-release-2026-11-27/deployment.json). GitHub synchronization is complete. The two verb-topic drafts and Kids expansion remain unpublished.
 
 > Previous: Pinyin five routes and Shenzhen Blog deployed / PASS on 2026-11-18; source d43c9f1 pushed to origin/main. 214 tests, deterministic artifacts/rollback, production 390+27 HTTP, six pages/51 resources and browser journeys PASS. See PROGRESS record 71 and [receipt](../releases/pinyin-shenzhen-release-2026-11-17/deployment.json). Earlier local-only/pending states are historical.
 

@@ -1,6 +1,6 @@
 # HF-17｜按发布范围综合验收与回滚准备
 
-> Latest (2026-11-27): `character-tools-release-2026-11-27` deployed to 100% traffic and passed production HTTP/browser verification; previous active version retained for rollback. GitHub push is pending integration write access. See PROGRESS record 77 and the [deployment receipt](../releases/character-tools-release-2026-11-27/deployment.json).
+> Latest (2026-11-27): `character-tools-release-2026-11-27` deployed to 100% traffic and passed production HTTP/browser verification; previous active version retained for rollback. GitHub synchronization is complete. See PROGRESS record 77 and the [deployment receipt](../releases/character-tools-release-2026-11-27/deployment.json).
 
 > Latest: Pinyin five routes and Shenzhen Blog deployed / PASS on 2026-11-18; source d43c9f1 pushed to origin/main. 214 tests, deterministic artifacts/rollback, production 390+27 HTTP, six pages/51 resources and browser journeys PASS. See PROGRESS record 71 and [receipt](../releases/pinyin-shenzhen-release-2026-11-17/deployment.json). Earlier local-only/pending states are historical.
 

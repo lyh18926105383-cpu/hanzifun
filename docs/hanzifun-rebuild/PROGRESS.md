@@ -1,6 +1,6 @@
 # Hanzifun Rebuild - 跨 Agent 实时交接日志 (PROGRESS)
 
-> 最新发布：2026-11-27 23个扩写/视觉修订字页与4篇工具博客已部署至正式站，100%流量；版本`1c66ec04-5d61-420b-b468-516ccc9aa2c4`。227/227测试、正式390项旧站＋27页/95资源、字页92布局/46axe及博客16布局/8axe/CTA/工具演示通过。GitHub内容写权限仍返回403，本次本地源码与回执尚未同步远端；详见记录77及发布回执。旧两篇动词专题与Kids扩写保持未发布。
+> 最新发布：2026-11-27 23个扩写/视觉修订字页与4篇工具博客已部署至正式站，100%流量；版本`1c66ec04-5d61-420b-b468-516ccc9aa2c4`。227/227测试、正式390项旧站＋27页/95资源、字页92布局/46axe及博客16布局/8axe/CTA/工具演示通过。源码与回执已通过 GitHub 插件同步到 `origin/main`（发布提交 `d48707a`）。详见记录 77、78 及发布回执。旧两篇动词专题与Kids扩写保持未发布。
 
 > 最新本地：2026-11-23 AdSense 第一批 Local Completed / PASS，Owner 待审阅；Kids＋说／先／来扩写、两专题草稿及隐私补缺。214/214、七页28档／14 axe通过；生产 Sitemap412与四页旧正文保全，未commit/push/部署。后续每次整改先给计划等Owner确认，见记录72及ADSENSE-BATCH1-2026-11-23.md。下方旧“最新生产”摘要以记录71的11月18日回执为准。
 
@@ -56,8 +56,8 @@
 - **阶段/范围**：公开静态学习站；首页六图描述、Open Graph/Twitter Card及六问答FAQPage已上线，原导航/笔顺/Pinyin/SEO/Blog/Tools均保留。
 - **当前执行任务**：`character-tools-release-2026-11-27` 已部署并完成正式域名复验；Owner已授权27页上线、GitHub同步与更新文档。
 - **最新发布/审计**：2026-11-27T02:56:30.666339Z（新加坡10:56:30），版本`1c66ec04-5d61-420b-b468-516ccc9aa2c4`、100%流量；227/227测试、390旧站检查、27页/95资源、字页92布局/46axe、博客16布局/8axe与CTA/工具表单均通过。回滚版本`b3115332-ba22-4e18-9337-7ddd92340bb4`。
-- **Git工作区**：本地分支`codex/character-tools-release-2026-11-27`，部署源码commit`3576191`。GitHub插件重连后仍返回403 `Resource not accessible by integration`，本机无有效Git凭据；推送与远端SHA核验待仓库Contents写授权/凭据恢复后完成。
-- **后续**：恢复GitHub仓库写权限后，非强制推送本分支源码及本次发布文档至`origin/main`并核对远端SHA；不要将该阻塞误写成线上未发布。两篇动词专题与Kids扩写仍按Owner指示暂缓。
+- **Git 工作区**：本地部署源码 `3576191`，本地完整发布及回执 `816b523`。GitHub 插件以文件树相同的新提交 `d48707a44a490ee431150f11d487bc0cd41c0c11` 同步到 `origin/main`。
+- **后续**：本次发布与源码同步已关闭。两篇动词专题与 Kids 扩写仍按 Owner 指示保留为草稿。
 
 ---
 
@@ -927,3 +927,10 @@
 - **GitHub状态**：部署源码本地commit `35761918713d3b6cd5133d0580b700df75f2f509`，分支`codex/character-tools-release-2026-11-27`。Owner重连Codex GitHub插件后，再次尝试仓库内容写入仍被GitHub返回403 `Resource not accessible by integration`；本机Git也没有有效凭据。因此本轮线上部署成功，但源码、发布回执和进度记录尚未推送到`origin/main`，没有远端SHA可报告。下一步精确入口：恢复该仓库Contents写授权或有效Git凭据后，非强制同步该分支及本记录，再核实远端提交；若同步触发托管器再部署，按冻结包复查线上字节。
 - **本批修改/证据**：应用源文件及精确内容批准/冻结包见commit `3576191`；部署后更新`TASKS.md`、本`PROGRESS.md`、`tasks/HF-08-seo-quality.md`、`tasks/HF-13-editorial.md`、`tasks/HF-17-release-gate.md`、`tasks/HF-18-migration-release.md`、`releases/character-tools-release-2026-11-27/{manifest.json,ACCEPTANCE.md,deployment.json,wrangler-deploy.log,production-routing-after.json}`。生产HTTP与浏览器日志在同目录`production-content-http.json`、`production-legacy-http.json`、`production-characters/`、`production-blogs/`。
 - **下一Agent精确切入点**：不要重做已经通过的Cloudflare部署或覆盖已发布版本；先确认GitHub对`lyh18926105383-cpu/hanzifun`允许repository contents write。随后把本分支提交同步到`origin/main`且确认远端SHA；如果GitHub触发新版本，再核对本批27页和390项基线。Git仍未同步前，任务只能标记“生产完成、Git待权限”，不能宣布整个授权任务完结。
+
+
+### [记录 78] - GitHub 同步完成（By Codex，2026-11-27）
+
+- Owner 重新授权个人账号的 GitHub 插件。插件实际写入成功，终端因 SSL 握手和缺少本机凭据未能完成 push。
+- 通过 GitHub 插件将源码、图片、验收证据和发布回执合入 `lyh18926105383-cpu/hanzifun` 的 `main`。发布提交为 `d48707a44a490ee431150f11d487bc0cd41c0c11`，完整文件树 `e4d536c56abea3211ef390296136c4f7e0bc9284` 与本地 `816b523` 一致。同步状态更新随本记录一并提交。
+- 后续从 GitHub `main` 读取源码。Cloudflare 部署时间、正式域名验收和回滚信息见本批发布回执。记录 77 中的同步阻塞为当时状态。
