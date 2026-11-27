@@ -1,0 +1,27 @@
+✔ HF13 content has three distinct directions and traceable approved character/deck links (299.669416ms)
+✔ HF13 dates, duplicates, unknown cards/decks, source URLs and image alt fail closed (743.578208ms)
+✔ HF13 human review applies to the exact content, preserves dates and rejects stale decisions (240.938417ms)
+✔ HF13 publication requires approval and fixed publication date; drafts and archived items cannot index (622.197084ms)
+✔ HF13 production excludes draft/archived prose; local draft previews include safe escaped prose (0.524666ms)
+✔ HF13 approved article exposes dictionary/save/practice links and honest Article metadata (107.024167ms)
+✔ HF13 two printable sets reuse six approved cards each with complete attribution (304.192666ms)
+✔ HF13 production publishes approved articles and prints while browser data excludes full prose (7146.049458ms)
+✔ HF13 legitimate AI author byline is allowed while internal pipeline prose is still rejected (131.237292ms)
+✔ Shenzhen draft preserves supplied metadata, truthful date and two static learning cards (41.194209ms)
+✔ Shenzhen photographs are local, integrity-locked WebP derivatives with both attribution licenses (5.4245ms)
+✔ Shenzhen BlogPosting and social metadata agree with visible headline, author and canonical without inventing publication (7.07875ms)
+✔ Shenzhen approved publication participates in discovery while draft fixture remains hidden in production (39.087167ms)
+✔ Shenzhen static layout cannot bypass article review, fixed-date or dictionary-link gates (1118.6ms)
+✔ tool-guide exception is restricted to four drafts and preserves conventional article requirements (704.911667ms)
+✔ tool guides bind prose, diagrams, PNGs, renderer, stylesheet and actual result output to approval hashes (28.375459ms)
+✔ real demos and calendar boundaries agree with the existing tools without invented name conversion (0.451084ms)
+✔ four local guides have a single headline, working targets, actual tool CTA and truthful draft metadata (33.854459ms)
+✔ production hides all four draft bodies and discovery while local preview lists them (90.694417ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 9976.430042

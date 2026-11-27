@@ -1,0 +1,708 @@
+{
+  "date": "2026-11-26T12:43:25.967Z",
+  "surface": "Isolated local automated Chrome tests; no production or acoustic listening claim",
+  "layouts": [
+    {
+      "route": "/dictionary/爱/",
+      "width": 360,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/爱/",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/爱/",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/爱/",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/好/",
+      "width": 360,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/好/",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/好/",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/好/",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/人/",
+      "width": 360,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/人/",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/人/",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/人/",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/水/",
+      "width": 360,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/水/",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/水/",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/水/",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/火/",
+      "width": 360,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/火/",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/火/",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/火/",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/木/",
+      "width": 360,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/木/",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/木/",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/木/",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/山/",
+      "width": 360,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/山/",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/山/",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/山/",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/月/",
+      "width": 360,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/月/",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/月/",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/月/",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/日/",
+      "width": 360,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/日/",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/日/",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/日/",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/学/",
+      "width": 360,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/学/",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/学/",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/学/",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/说/",
+      "width": 360,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/说/",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/说/",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/说/",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/先/",
+      "width": 360,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/先/",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/先/",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/先/",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/来/",
+      "width": 360,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/来/",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/来/",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/来/",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/力/",
+      "width": 360,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/力/",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/力/",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/力/",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/安/",
+      "width": 360,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/安/",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/安/",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/安/",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/家/",
+      "width": 360,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/家/",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/家/",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/家/",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/女/",
+      "width": 360,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/女/",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/女/",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/女/",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/茶/",
+      "width": 360,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/茶/",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/茶/",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/茶/",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/友/",
+      "width": 360,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/友/",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/友/",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/友/",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/大/",
+      "width": 360,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/大/",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/大/",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/大/",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/书/",
+      "width": 360,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/书/",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/书/",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/书/",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/钱/",
+      "width": 360,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/钱/",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/钱/",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/钱/",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/天/",
+      "width": 360,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/天/",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/天/",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/天/",
+      "width": 1440,
+      "overflow": false
+    }
+  ],
+  "axe": [
+    {
+      "route": "/dictionary/爱/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/爱/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/好/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/好/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/人/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/人/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/水/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/水/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/火/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/火/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/木/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/木/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/山/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/山/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/月/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/月/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/日/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/日/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/学/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/学/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/说/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/说/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/先/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/先/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/来/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/来/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/力/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/力/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/安/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/安/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/家/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/家/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/女/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/女/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/茶/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/茶/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/友/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/友/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/大/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/大/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/书/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/书/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/钱/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/钱/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/天/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/天/",
+      "width": 1440,
+      "violations": []
+    }
+  ],
+  "checks": [
+    "23 routes HTTP 200; 92 layouts; 46 full-page axe scans; 23 keyboard self-checks; all comparison SVGs loaded",
+    "All 23 pages retain all eight contexts and native answer disclosure without JavaScript",
+    "184 word/sentence buttons dispatch exact Chinese text to a synthetic Mandarin API; no acoustic approval inferred",
+    "Cursor-authored page keeps real save, refresh persistence and saved-character discovery",
+    "Rewritten 说 page keeps existing stroke-order tool",
+    "One local review index links to 23 complete pages; actual navigation checked"
+  ],
+  "pageErrors": [],
+  "browser": "158.0.8127.37"
+}

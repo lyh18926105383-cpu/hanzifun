@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-26",
+  "scope": "23 existing dictionary pages; prior local AdSense batch preserved; no deployment",
+  "codexGlyphs": [
+    "爱",
+    "好",
+    "人",
+    "水",
+    "火",
+    "木",
+    "山",
+    "月",
+    "日",
+    "学",
+    "说",
+    "先",
+    "来"
+  ],
+  "inputs": [
+    {
+      "file": "site/adsense-revision.mjs",
+      "sha256": "6ea2f3a997ffa675f4c3d227734a8526287994a9fe0a26562f621084dcd2f389"
+    },
+    {
+      "file": "site/character-flow.mjs",
+      "sha256": "ef5bb20096d16bb930d6ff4aa2eec38311dd2c48658476389685299bba237411"
+    },
+    {
+      "file": "scripts/build-site.js",
+      "sha256": "2a8da1ad053f3eda015a89d09e6a4a5e5bcdc70f0d8abd8688fa8a925bf0047d"
+    },
+    {
+      "file": "content/editorial/articles.json",
+      "sha256": "cd5300a9088ccaaa941fa06b1895dccfbb7d11916b00a7c6f13a3b707ecac33a"
+    },
+    {
+      "file": "data/editorial/review-decisions.json",
+      "sha256": "d795d4aa0f3d7c08f599680e3caeed692af026f123b17096bef450a9c97d5a8b"
+    },
+    {
+      "file": "site/release.json",
+      "sha256": "d97eb3a318f2653963a5d3bf8efdfe02dbca789fe51e338491b205de0ea8690b"
+    }
+  ]
+}

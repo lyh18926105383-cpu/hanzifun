@@ -297,8 +297,9 @@ async function buildSite() {
     const hf04Pages = [...dictionaryPages(), sourcePage(), ...strokePages, pinyinChartPage(),...pinyinPages];
     hf04Pages.forEach(page => pages.set(page.path, page));
     [starter100Page(),...trustPages(),...editorial.editorialPages({environment}),...workflow.worksheetPages(),...workflow.editorialContent.articles.map(a=>workflow.articlePage(a,{environment}))].forEach(page=>pages.set(page.path,page));
+    const {enrichAdsenseRevision}=await import('../site/adsense-revision.mjs');
     for(const [routePath,page] of pages) {
-        const enriched=editorial.enrichCharacter(page);
+        const enriched=enrichAdsenseRevision(editorial.enrichCharacter(page),{environment});
         const character=/^\/dictionary\/([^/]+)\/$/.exec(routePath);
         if(character && !enriched.content.includes('hf-char-breadcrumb') && !['pinyin','radicals','compare','top-100'].includes(character[1])) enriched.content=enriched.content.replace(/<h1\b/, '<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/dictionary/">Dictionary</a> / <span lang="zh-CN">'+escapeHtml(character[1])+'</span></nav><h1');
         pages.set(routePath,enriched);

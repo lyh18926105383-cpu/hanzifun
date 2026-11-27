@@ -59,12 +59,12 @@ test('Shenzhen approved publication participates in discovery while draft fixtur
  assert.ok(posts.some(p=>p.path===route&&p.category==='culture'&&p.minutes===6));
  const list=blogPage(guides,{environment:'local'}).content;assert.ok(list.includes(route));assert.match(list,/data-category="culture"/);
  const rss=blogFeed(guides,origin,{environment:'local'});assert.ok(rss.includes(canonical));const item=rss.split('<item>').find(x=>x.includes(canonical));assert.ok(item.includes('<pubDate>'));
- const home=articleCards('local');assert.ok(home.includes(route));assert.equal((home.match(/class="tile"/g)||[]).length,3);
- assert.ok(articleCards('production').includes(route));assert.ok(blogFeed(guides,origin).includes(canonical));assert.ok(blogPosts(guides).all.some(p=>p.path===route));assert.ok(!articlePage(article).content.includes('Learn the two characters'));assert.equal(visibleArticle(article,'production'),false);assert.ok(publicArticle(actualArticle));assert.equal(actualArticle.status,'published');assert.equal(actualArticle.published,'2026-11-18');assert.match(structuredData(articlePage(actualArticle),canonical,origin),/"datePublished":"2026-11-18"/);
+ const home=articleCards('local');assert.ok(home.includes('/blog/year-of-the-goat-2027/'));assert.equal((home.match(/class="tile"/g)||[]).length,3);
+ assert.equal((articleCards('production').match(/class="tile"/g)||[]).length,3);assert.ok(blogFeed(guides,origin).includes(canonical));assert.ok(blogPosts(guides).all.some(p=>p.path===route));assert.ok(!articlePage(article).content.includes('Learn the two characters'));assert.equal(visibleArticle(article,'production'),false);assert.ok(publicArticle(actualArticle));assert.equal(actualArticle.status,'published');assert.equal(actualArticle.published,'2026-11-18');assert.match(structuredData(articlePage(actualArticle),canonical,origin),/"datePublished":"2026-11-18"/);
 });
 
 test('Shenzhen static layout cannot bypass article review, fixed-date or dictionary-link gates',()=>{
- const copy=structuredClone(editorialContent);copy.articles[copy.articles.length-1]=structuredClone(article);assert.doesNotThrow(()=>validateEditorial(copy));
+ const copy=structuredClone(editorialContent);copy.articles=copy.articles.filter(a=>a.slug!==article.slug);copy.articles.push(structuredClone(article));assert.doesNotThrow(()=>validateEditorial(copy));
  for(const mutate of [a=>a.layout=undefined,a=>a.characterIds=['char:6df1'],a=>a.deck='first-six',a=>a.status='published',a=>a.slug='other-city']){const c=structuredClone(copy);mutate(c.articles.at(-1));assert.throws(()=>validateEditorial(c));}
  assert.throws(()=>validateEditorial(copy,{release:{routes:{[articlePath(article)]:'published'}}}),/Unsafe editorial release/);
  const decisions=[{slug:article.slug,acceptance:'approved',kind:'human',reviewer:'Synthetic test reviewer',date:'2026-11-17',contentSha256:articleHash(article),evidence:'Synthetic fixture only; never written to project data.'}];

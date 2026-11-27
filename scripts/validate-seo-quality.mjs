@@ -8,6 +8,8 @@ import {resolveRoutePolicy,releaseConfig} from '../site/routes.mjs';
 import {assertPublicationReady as dictionaryReady} from '../site/dictionary-data.mjs';
 import {assertPublicationReady as hskReady} from '../site/hsk-data.mjs';
 import {topicPaths} from '../site/stroke-topic-meta.mjs';
+import {depthAssignments} from '../site/character-depth.mjs';
+import {depthProductionAllowed} from '../site/character-depth-release.mjs';
 export const attr=(n,k)=>n.attrs?.find(a=>a.name===k)?.value;
 export const nodes=n=>[n,...(n.childNodes||[]).flatMap(nodes)];
 export const textContent=n=>(n.nodeName==='#text'?n.value:(n.childNodes||[]).map(textContent).join(''));
@@ -15,6 +17,21 @@ const text=n=>textContent(n).replace(/\s+/g,' ').trim();
 const equal=(a,b,message)=>{if(a!==b)throw Error(message+`: expected ${JSON.stringify(b)}, got ${JSON.stringify(a)}`);};
 const requireValue=(v,message)=>{if(!v)throw Error(message);};
 const absolute=v=>{try{return /^https?:$/.test(new URL(v).protocol);}catch{return false;}};
+const depthGlyphs=new Set(Object.values(depthAssignments).flat());
+function dictionaryGlyph(routePath){
+ const match=/^\/dictionary\/([^/]+)\/$/.exec(routePath);
+ return match?decodeURIComponent(match[1]):null;
+}
+function isDepthVisualPreview(htmlOrNodes,routePath,environment){
+ if(!['production','local','staging'].includes(environment))return false;
+ const glyph=dictionaryGlyph(routePath);
+ if(!glyph||!depthGlyphs.has(glyph))return false;
+ if(environment==='production'&&!depthProductionAllowed(glyph))return false;
+ const root=typeof htmlOrNodes==='string'
+  ?/\bclass="[^"]*\bhf-depth-visual\b[^"]*"/.test(htmlOrNodes)
+  :htmlOrNodes.some(n=>attr(n,'class')?.split(/\s+/).includes('hf-depth-visual'));
+ return !!root;
+}
 export function validateJsonLd(document,expectedCanonical) {
  let count=0;
  for(const script of nodes(document).filter(n=>n.tagName==='script'&&attr(n,'type')?.trim().toLowerCase()==='application/ld+json')){
@@ -99,7 +116,17 @@ export function validatePage(html,route,{origin,environment='production',titles=
  const canonical=canonicalUrl(route.path,origin),links=inHead.filter(n=>n.tagName==='link'&&attr(n,'rel')==='canonical');equal(links.length,1,'Exactly one canonical');equal(attr(links[0],'href'),canonical,'Self canonical normalized');
  const seo=coreSeo(route.path);
  if(seo){
-  equal(title,topicPaths.includes(route.path)||landing?seo.title:seo.title+' · HanziFun','Core keyword-led title');equal(text(h1[0]),seo.h1,'Core topic H1');
+  const h1Text=text(h1[0]);
+  const depthPreview=isDepthVisualPreview(all,route.path,environment);
+  if(depthPreview){
+   equal(title,h1Text,'Depth visual title equals visible H1');
+   equal(title,seo.h1,'Depth visual title includes reviewed reading and meaning');
+   equal(h1Text,seo.h1,'Depth visual H1 uses reviewed reading and meaning');
+   requireValue(attr(h1[0],'class')?.split(/\s+/).includes('hf-depth-page-title'),'Depth visual H1 class');
+  }else{
+   equal(title,topicPaths.includes(route.path)||landing?seo.title:seo.title+' · HanziFun','Core keyword-led title');
+   equal(h1Text,seo.h1,'Core topic H1');
+  }
   const siblings=h1[0].parentNode.childNodes,after=siblings.slice(siblings.indexOf(h1[0])+1).find(n=>n.tagName);
   requireValue(after?.tagName==='p'&&attr(after,'data-seo-lead')!==undefined,'Answer paragraph must immediately follow H1');
   requireValue(nodes(main[0]).find(n=>n.tagName==='p')===after,'First main paragraph must be the answer, not a banner or label');

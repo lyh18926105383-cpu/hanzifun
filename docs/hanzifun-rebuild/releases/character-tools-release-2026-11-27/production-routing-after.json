@@ -1,0 +1,162 @@
+[
+  {
+    "id": "615f3aef-b24e-4529-bca3-8ccbe8f7f2ad",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "author_email": "lyh18926105383@gmail.com",
+    "annotations": {
+      "workers/triggered_by": "deployment"
+    },
+    "versions": [
+      {
+        "version_id": "7e73ac65-5d7c-49f3-af3e-b808283c3106",
+        "percentage": 100
+      }
+    ],
+    "created_on": "2026-11-13T12:48:36.534252Z"
+  },
+  {
+    "id": "1be11610-a038-43f8-add8-1df80bc8cadf",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "author_email": "lyh18926105383@gmail.com",
+    "annotations": {
+      "workers/triggered_by": "deployment"
+    },
+    "versions": [
+      {
+        "version_id": "d486aed9-1e80-467e-b32c-5cbc2504534f",
+        "percentage": 100
+      }
+    ],
+    "created_on": "2026-11-13T12:56:23.866247Z"
+  },
+  {
+    "id": "09dd977c-b8a3-47ed-a45e-56ea94bba467",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "author_email": "lyh18926105383@gmail.com",
+    "annotations": {
+      "workers/triggered_by": "deployment"
+    },
+    "versions": [
+      {
+        "version_id": "dc532d9e-5506-4415-a50a-a166e1e80f5f",
+        "percentage": 100
+      }
+    ],
+    "created_on": "2026-11-13T15:50:58.63102Z"
+  },
+  {
+    "id": "8c5aeea4-c1cc-47a5-8661-dfc48cf8f8bf",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "author_email": "lyh18926105383@gmail.com",
+    "annotations": {
+      "workers/triggered_by": "deployment"
+    },
+    "versions": [
+      {
+        "version_id": "f4a25b7c-72e9-4b58-a9b9-31f885b9df6a",
+        "percentage": 100
+      }
+    ],
+    "created_on": "2026-11-15T16:21:10.129214Z"
+  },
+  {
+    "id": "4ef89ed3-e73f-43b7-bb1d-548c9d264d17",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "author_email": "lyh18926105383@gmail.com",
+    "annotations": {
+      "workers/triggered_by": "deployment"
+    },
+    "versions": [
+      {
+        "version_id": "450ea2bd-7d6d-448e-b58e-d6408010cd6d",
+        "percentage": 100
+      }
+    ],
+    "created_on": "2026-11-15T16:21:12.192702Z"
+  },
+  {
+    "id": "bdf29616-b478-483f-b369-95da6cbd1b7e",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "author_email": "lyh18926105383@gmail.com",
+    "annotations": {
+      "workers/triggered_by": "deployment"
+    },
+    "versions": [
+      {
+        "version_id": "e324e278-d904-4928-b6a6-746fd96daabb",
+        "percentage": 100
+      }
+    ],
+    "created_on": "2026-11-16T12:44:40.768724Z"
+  },
+  {
+    "id": "cb7e0573-296a-4d4f-aa1c-0b9acac1cf4e",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "author_email": "lyh18926105383@gmail.com",
+    "annotations": {
+      "workers/triggered_by": "deployment"
+    },
+    "versions": [
+      {
+        "version_id": "c174bee3-e355-4f1b-99cf-e2e603018853",
+        "percentage": 100
+      }
+    ],
+    "created_on": "2026-11-17T23:13:18.360938Z"
+  },
+  {
+    "id": "0f05479c-d8cc-473f-99d9-f36f70db68dd",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "author_email": "lyh18926105383@gmail.com",
+    "annotations": {
+      "workers/triggered_by": "deployment"
+    },
+    "versions": [
+      {
+        "version_id": "b1b3d675-5029-4b6c-b677-52be6cf4856f",
+        "percentage": 100
+      }
+    ],
+    "created_on": "2026-11-17T23:13:38.545174Z"
+  },
+  {
+    "id": "4db68605-cff4-42ee-a3bb-93d5b4cb9009",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "author_email": "lyh18926105383@gmail.com",
+    "annotations": {
+      "workers/triggered_by": "deployment"
+    },
+    "versions": [
+      {
+        "version_id": "b3115332-ba22-4e18-9337-7ddd92340bb4",
+        "percentage": 100
+      }
+    ],
+    "created_on": "2026-11-18T13:40:20.269698Z"
+  },
+  {
+    "id": "1e1cc5b1-f2e2-4cb7-b5c6-913f96cf7b5e",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "author_email": "lyh18926105383@gmail.com",
+    "annotations": {
+      "workers/triggered_by": "deployment"
+    },
+    "versions": [
+      {
+        "version_id": "1c66ec04-5d61-420b-b468-516ccc9aa2c4",
+        "percentage": 100
+      }
+    ],
+    "created_on": "2026-11-27T02:56:30.666339Z"
+  }
+]

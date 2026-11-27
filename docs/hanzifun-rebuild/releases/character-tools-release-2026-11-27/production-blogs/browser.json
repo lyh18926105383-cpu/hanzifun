@@ -1,0 +1,210 @@
+{
+  "date": "2026-11-27T03:02:22.264Z",
+  "layouts": [
+    {
+      "route": "/blog/year-of-the-goat-2027/",
+      "width": 360,
+      "overflow": false
+    },
+    {
+      "route": "/blog/year-of-the-goat-2027/",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/blog/year-of-the-goat-2027/",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/blog/year-of-the-goat-2027/",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/blog/chinese-zodiac-elements/",
+      "width": 360,
+      "overflow": false
+    },
+    {
+      "route": "/blog/chinese-zodiac-elements/",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/blog/chinese-zodiac-elements/",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/blog/chinese-zodiac-elements/",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/blog/how-to-find-your-chinese-zodiac-element/",
+      "width": 360,
+      "overflow": false
+    },
+    {
+      "route": "/blog/how-to-find-your-chinese-zodiac-element/",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/blog/how-to-find-your-chinese-zodiac-element/",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/blog/how-to-find-your-chinese-zodiac-element/",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/blog/chinese-name-meaning/",
+      "width": 360,
+      "overflow": false
+    },
+    {
+      "route": "/blog/chinese-name-meaning/",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/blog/chinese-name-meaning/",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/blog/chinese-name-meaning/",
+      "width": 1440,
+      "overflow": false
+    }
+  ],
+  "axe": [
+    {
+      "route": "/blog/year-of-the-goat-2027/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/blog/year-of-the-goat-2027/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/blog/chinese-zodiac-elements/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/blog/chinese-zodiac-elements/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/blog/how-to-find-your-chinese-zodiac-element/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/blog/how-to-find-your-chinese-zodiac-element/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/blog/chinese-name-meaning/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/blog/chinese-name-meaning/",
+      "width": 1440,
+      "violations": []
+    }
+  ],
+  "checks": [
+    {
+      "route": "/blog/year-of-the-goat-2027/",
+      "cta": "All 3 CTAs navigate to the actual tool",
+      "demo": "Actual form reproduced the article result",
+      "keyboard": "TOC, result disclosure and FAQ work"
+    },
+    {
+      "route": "/blog/chinese-zodiac-elements/",
+      "cta": "All 3 CTAs navigate to the actual tool",
+      "demo": "Actual form reproduced the article result",
+      "keyboard": "TOC, result disclosure and FAQ work"
+    },
+    {
+      "route": "/blog/how-to-find-your-chinese-zodiac-element/",
+      "cta": "All 3 CTAs navigate to the actual tool",
+      "demo": "Actual form reproduced the article result",
+      "keyboard": "TOC, result disclosure and FAQ work"
+    },
+    {
+      "route": "/blog/chinese-name-meaning/",
+      "cta": "All 3 CTAs navigate to the actual tool",
+      "demo": "Actual form reproduced the article result",
+      "keyboard": "TOC, result disclosure and FAQ work"
+    },
+    "All four articles retain full prose, static real results, native disclosure and CTA without JavaScript",
+    "Blog search discovers and opens the new name guide"
+  ],
+  "errors": [],
+  "external": [
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+  ],
+  "screenshots": [
+    "year-of-the-goat-2027-desktop.png",
+    "year-of-the-goat-2027-mobile.png",
+    "chinese-zodiac-elements-desktop.png",
+    "chinese-zodiac-elements-mobile.png",
+    "how-to-find-your-chinese-zodiac-element-desktop.png",
+    "how-to-find-your-chinese-zodiac-element-mobile.png",
+    "chinese-name-meaning-desktop.png",
+    "chinese-name-meaning-mobile.png",
+    "name-preview-mobile.png"
+  ],
+  "browser": "158.0.8127.37",
+  "hostingBeaconObserved": [
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+  ]
+}

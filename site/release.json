@@ -1,5 +1,5 @@
 {
-  "releaseId": "pinyin-shenzhen-release-2026-11-17",
+  "releaseId": "character-tools-release-2026-11-27",
   "prototypePathCount": 77,
   "defaultStatus": "preview",
   "statusPolicies": {
@@ -425,7 +425,11 @@
     "/pinyin-chart/chinese-to-pinyin/": "published",
     "/pinyin-chart/tones/": "published",
     "/pinyin-chart/tone-marks/": "published",
-    "/blog/shenzhen-city-name-chinese/": "published"
+    "/blog/shenzhen-city-name-chinese/": "published",
+    "/blog/year-of-the-goat-2027/": "published",
+    "/blog/chinese-zodiac-elements/": "published",
+    "/blog/how-to-find-your-chinese-zodiac-element/": "published",
+    "/blog/chinese-name-meaning/": "published"
   },
   "patterns": {
     "/kids/stories/{slug}/": "published",
@@ -680,5 +684,9 @@
       "/flashcards/teacher/"
     ],
     "policy": "Public culture tools index; personal teacher workspace published-private/noindex,follow; no deck or session URL is published."
+  },
+  "characterDepth": {
+    "contentSha256": "870c424546770d7e08003b73b78c6b9c4b596a5af96baf7a05980527cbab47eb",
+    "evidence": "docs/hanzifun-rebuild/releases/character-tools-release-2026-11-27/OWNER-AUTHORIZATION.md"
   }
 }

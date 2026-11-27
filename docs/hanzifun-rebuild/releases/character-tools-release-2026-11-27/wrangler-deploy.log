@@ -1,0 +1,110 @@
+
+ ⛅️ wrangler 4.156.0
+────────────────────
+🌀 Building list of assets...
+✨ Read 4223 files from the assets directory /private/tmp/hanzifun-release-candidate
+🌀 Starting asset upload...
+🌀 Found 93 new or modified static assets to upload. Proceeding with upload...
++ /site-assets/blog/tool-guides/name-meaning.svg
++ /site-assets/tool-guides.v1.css
++ /blog/lai-qu-chinese-direction/index.html
++ /site-assets/search/library.hf04-v1.json
++ /site-assets/character-memory/5927-480.webp
++ /site-assets/character-memory/5973-480.webp
++ /site-assets/character-memory/4eba-480.webp
++ /blog/index.html
++ /blog/how-to-find-your-chinese-zodiac-element/index.html
++ /blog/year-of-the-goat-2027/index.html
++ /blog/chinese-zodiac-elements/index.html
++ /dictionary/力/index.html
++ /dictionary/日/index.html
++ /dictionary/安/index.html
++ /dictionary/木/index.html
++ /dictionary/家/index.html
++ /site-assets/character-memory/529b-480.webp
++ /sitemap.xml
++ /dictionary/大/index.html
++ /dictionary/女/index.html
++ /site-assets/character-memory/7231-480.webp
++ /site-assets/character-memory/6765-480.webp
++ /site-assets/character-memory/5c71.webp
++ /site-assets/character-memory/5973.webp
++ /site-assets/character-memory/4eba.webp
++ /site-assets/character-memory/94b1.webp
++ /site-assets/character-memory/65e5.webp
++ /site-assets/character-memory/8336.webp
++ /site-assets/character-memory/8bf4.webp
++ /route-manifest.json
++ /site-assets/character-memory/6765.webp
++ /site-assets/blog/tool-guides/find-zodiac.svg
++ /site-assets/blog/tool-guides/zodiac-elements.svg
++ /blog/shuo-jiang-tan-chinese/index.html
++ /content-manifest.json
++ /site-assets/character-memory/53cb-480.webp
++ /site-assets/character-memory/5929-480.webp
++ /site-assets/character-memory/5148-480.webp
++ /site-assets/character-memory/65e5-480.webp
++ /index.html
++ /dictionary/书/index.html
++ /dictionary/钱/index.html
++ /dictionary/茶/index.html
++ /dictionary/火/index.html
++ /dictionary/月/index.html
++ /dictionary/水/index.html
++ /dictionary/人/index.html
++ /site-assets/character-memory/5b89-480.webp
++ /dictionary/说/index.html
++ /site-assets/character-memory/8bf4-480.webp
++ /site-assets/character-memory/6708-480.webp
++ /site-assets/character-memory/6c34-480.webp
++ /site-assets/character-memory/5bb6-480.webp
++ /site-assets/character-memory/53cb.webp
++ /site-assets/blog/tool-guides/find-zodiac.png
++ /site-assets/blog/tool-guides/name-meaning.png
++ /site-assets/blog/tool-guides/zodiac-elements.png
++ /site-assets/character-memory/6728.webp
++ /site-assets/character-memory/4e66.webp
++ /site-assets/character-memory/597d.webp
++ /site-assets/character-memory/6708.webp
++ /site-assets/character-memory/5b66.webp
++ /site-assets/blog/tool-guides/goat-2027.svg
++ /blog/feed.xml
++ /site-assets/character-depth-layout.v1.css
++ /site-assets/site-data.hf03-v1.js
++ /site-assets/character-memory/5c71-480.webp
++ /site-assets/character-memory/94b1-480.webp
++ /site-assets/character-memory/706b-480.webp
++ /blog/chinese-name-meaning/index.html
++ /dictionary/山/index.html
++ /dictionary/爱/index.html
++ /dictionary/先/index.html
++ /dictionary/友/index.html
++ /site-assets/character-memory/4e66-480.webp
++ /dictionary/学/index.html
++ /dictionary/来/index.html
++ /dictionary/天/index.html
++ /site-assets/character-memory/6728-480.webp
++ /dictionary/好/index.html
++ /site-assets/character-memory/8336-480.webp
++ /site-assets/character-memory/597d-480.webp
++ /site-assets/character-memory/5b66-480.webp
++ /site-assets/character-memory/5927.webp
++ /site-assets/character-memory/5148.webp
++ /site-assets/character-memory/706b.webp
++ /site-assets/character-memory/5929.webp
++ /site-assets/blog/tool-guides/goat-2027.png
++ /site-assets/character-memory/7231.webp
++ /site-assets/character-memory/529b.webp
++ /site-assets/character-memory/5b89.webp
++ /site-assets/character-memory/6c34.webp
++ /site-assets/character-memory/5bb6.webp
+Uploaded 31 of 93 assets
+Uploaded 62 of 93 assets
+Uploaded 93 of 93 assets
+✨ Success! Uploaded 93 files (3628 already uploaded) (11.57 sec)
+
+Total Upload: 0.34 KiB / gzip: 0.24 KiB
+Uploaded hanzifun (30.69 sec)
+Deployed hanzifun triggers (1.27 sec)
+  https://hanzifun.lyh18926105383.workers.dev
+Current Version ID: 1c66ec04-5d61-420b-b468-516ccc9aa2c4

@@ -1,0 +1,175 @@
+{
+  "date": "2026-11-26",
+  "images": [
+    {
+      "glyph": "爱",
+      "id": "7231",
+      "meaning": "to love; to like",
+      "pinyin": "ài",
+      "mnemonic": "Gentle fingers (爫) sheltering a warm friend (友) under one roof."
+    },
+    {
+      "glyph": "好",
+      "id": "597d",
+      "meaning": "good; fine; well",
+      "pinyin": "hǎo",
+      "mnemonic": "A mother (女) holding her child (子) safely in her arms represents everything good."
+    },
+    {
+      "glyph": "人",
+      "id": "4eba",
+      "meaning": "person; people; human",
+      "pinyin": "rén",
+      "mnemonic": "Two legs striding steadily across the ground like a walking person."
+    },
+    {
+      "glyph": "水",
+      "id": "6c34",
+      "meaning": "water",
+      "pinyin": "shuǐ",
+      "mnemonic": "Picture water flowing outward from a central stream."
+    },
+    {
+      "glyph": "火",
+      "id": "706b",
+      "meaning": "fire",
+      "pinyin": "huǒ",
+      "mnemonic": "Imagine flames rising on both sides of a fire."
+    },
+    {
+      "glyph": "木",
+      "id": "6728",
+      "meaning": "tree; wood",
+      "pinyin": "mù",
+      "mnemonic": "Picture a trunk with branches and roots."
+    },
+    {
+      "glyph": "山",
+      "id": "5c71",
+      "meaning": "mountain",
+      "pinyin": "shān",
+      "mnemonic": "Picture three mountain peaks joined at their base."
+    },
+    {
+      "glyph": "月",
+      "id": "6708",
+      "meaning": "moon; month",
+      "pinyin": "yuè",
+      "mnemonic": "Imagine a narrow moon hanging in the sky."
+    },
+    {
+      "glyph": "日",
+      "id": "65e5",
+      "meaning": "sun; day; date",
+      "pinyin": "rì",
+      "mnemonic": "A framed window capturing the bright orb of the sun with a ray in the center."
+    },
+    {
+      "glyph": "学",
+      "id": "5b66",
+      "meaning": "to study; to learn",
+      "pinyin": "xué",
+      "mnemonic": "A child (子) under a roof wearing a glowing cap of knowledge, learning to read."
+    },
+    {
+      "glyph": "说",
+      "id": "8bf4",
+      "meaning": "speak; say",
+      "pinyin": "shuō",
+      "mnemonic": "Follow the speech component to remember saying something."
+    },
+    {
+      "glyph": "先",
+      "id": "5148",
+      "meaning": "first; before; Mr. (in 先生)",
+      "pinyin": "xiān",
+      "mnemonic": "Two walking legs (儿) striding out ahead of the ground (土) to go first."
+    },
+    {
+      "glyph": "来",
+      "id": "6765",
+      "meaning": "to come; to arrive",
+      "pinyin": "lái",
+      "mnemonic": "Heavy ears of wheat ripening on a stalk, bringing the harvest home."
+    },
+    {
+      "glyph": "力",
+      "id": "529b",
+      "meaning": "strength",
+      "pinyin": "lì",
+      "mnemonic": "Picture an arm putting strength into a task."
+    },
+    {
+      "glyph": "安",
+      "id": "5b89",
+      "meaning": "peaceful; safe",
+      "pinyin": "ān",
+      "mnemonic": "Picture someone feeling safe under a roof."
+    },
+    {
+      "glyph": "家",
+      "id": "5bb6",
+      "meaning": "home; family; house",
+      "pinyin": "jiā",
+      "mnemonic": "A sturdy roof (宀) sheltering a domesticated pig (豕), the traditional symbol of a settled family home."
+    },
+    {
+      "glyph": "女",
+      "id": "5973",
+      "meaning": "female; woman",
+      "pinyin": "nǚ",
+      "mnemonic": "Imagine a seated figure with folded arms."
+    },
+    {
+      "glyph": "茶",
+      "id": "8336",
+      "meaning": "tea",
+      "pinyin": "chá",
+      "mnemonic": "Imagine picking leaves from a tea plant."
+    },
+    {
+      "glyph": "友",
+      "id": "53cb",
+      "meaning": "friend; companion",
+      "pinyin": "yǒu",
+      "mnemonic": "Two right hands reaching out side by side to clasp in friendship."
+    },
+    {
+      "glyph": "大",
+      "id": "5927",
+      "meaning": "big; large; great",
+      "pinyin": "dà",
+      "mnemonic": "A person standing tall with both arms and legs stretched out wide."
+    },
+    {
+      "glyph": "书",
+      "id": "4e66",
+      "meaning": "book; letter; to write",
+      "pinyin": "shū",
+      "mnemonic": "Layered bamboo slips bound together with a brush stroke running down the spine."
+    },
+    {
+      "glyph": "钱",
+      "id": "94b1",
+      "meaning": "money",
+      "pinyin": "qián",
+      "mnemonic": "Let the metal component remind you of coins."
+    },
+    {
+      "glyph": "天",
+      "id": "5929",
+      "meaning": "sky; day; heaven",
+      "pinyin": "tiān",
+      "mnemonic": "A person (大) standing with the vast sky stretching as a horizontal line above their head."
+    }
+  ],
+  "inputs": {
+    "site/character-depth.mjs": "95ffb2ee1e7e13cb5a6cafe446a704782ca662c1f255f2ae4655ce6add936f64",
+    "site/character-flow.mjs": "ef5bb20096d16bb930d6ff4aa2eec38311dd2c48658476389685299bba237411",
+    "site/adsense-revision.mjs": "3e507fbafb9d5acd020aafe455a55c4a16dabf2e9630f6ea2f4f4a3ec93f95b9",
+    "site/release.json": "d97eb3a318f2653963a5d3bf8efdfe02dbca789fe51e338491b205de0ea8690b",
+    "data/editorial/review-decisions.json": "d795d4aa0f3d7c08f599680e3caeed692af026f123b17096bef450a9c97d5a8b",
+    "content/character-depth/codex.json": "b321a13379834f90fdabb595a20e7c188ae5de010e35b816b83e1c2b33724938",
+    "content/character-depth/cursor.json": "9cc6e4e56a3e396ce32fb9e7a081adcdc646d2d3ad8c2477f2a309c6b44b39ca"
+  }
+}

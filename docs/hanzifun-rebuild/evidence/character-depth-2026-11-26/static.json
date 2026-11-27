@@ -1,0 +1,258 @@
+{
+  "date": "2026-11-26T12:42:41.378Z",
+  "scope": "23 local/staging teaching drafts; not published or human-approved",
+  "pages": [
+    {
+      "glyph": "爱",
+      "route": "/dictionary/爱/",
+      "englishWords": 1041,
+      "sourceEnglishWords": 783,
+      "words": 4,
+      "sentences": 4,
+      "visuals": 2,
+      "sha256": "b3d1e6f9a75c72539542fb43c7bb61cf629413265186ee6178fdf3988f0ae088"
+    },
+    {
+      "glyph": "好",
+      "route": "/dictionary/好/",
+      "englishWords": 1134,
+      "sourceEnglishWords": 782,
+      "words": 4,
+      "sentences": 4,
+      "visuals": 2,
+      "sha256": "7ac8b3dbc498661861efb89ce5f54271fd8973643b2946bf058aa3e1623efa54"
+    },
+    {
+      "glyph": "人",
+      "route": "/dictionary/人/",
+      "englishWords": 1021,
+      "sourceEnglishWords": 783,
+      "words": 4,
+      "sentences": 4,
+      "visuals": 2,
+      "sha256": "544e9256aa303903e9aeb7f9f0b41fd9d4957f04e43d317098377bb6c16106b3"
+    },
+    {
+      "glyph": "水",
+      "route": "/dictionary/水/",
+      "englishWords": 1060,
+      "sourceEnglishWords": 805,
+      "words": 4,
+      "sentences": 4,
+      "visuals": 2,
+      "sha256": "2a3533c47547ed04381775a49aa8d532c0de7c969bd0a47c92f985e761ae19a7"
+    },
+    {
+      "glyph": "火",
+      "route": "/dictionary/火/",
+      "englishWords": 1031,
+      "sourceEnglishWords": 785,
+      "words": 4,
+      "sentences": 4,
+      "visuals": 2,
+      "sha256": "d0dcd43024cdfd69c1e13b8d4c84967bded5bf92dcf4271fa4de99d8038c4dc5"
+    },
+    {
+      "glyph": "木",
+      "route": "/dictionary/木/",
+      "englishWords": 1029,
+      "sourceEnglishWords": 788,
+      "words": 4,
+      "sentences": 4,
+      "visuals": 2,
+      "sha256": "dca33ba68caaf1a511ba4e96adf4edea5d3b9020e1674dd48f8f9fa0cf814441"
+    },
+    {
+      "glyph": "山",
+      "route": "/dictionary/山/",
+      "englishWords": 1010,
+      "sourceEnglishWords": 776,
+      "words": 4,
+      "sentences": 4,
+      "visuals": 2,
+      "sha256": "90a718f0e5aa68de1abf06820b858f62a891fa006e81423dd4a876da33ecfee0"
+    },
+    {
+      "glyph": "月",
+      "route": "/dictionary/月/",
+      "englishWords": 996,
+      "sourceEnglishWords": 762,
+      "words": 4,
+      "sentences": 4,
+      "visuals": 2,
+      "sha256": "6cb982619704243fcc48d516deef0b57592f5ad2b5358005df78a8961b234e59"
+    },
+    {
+      "glyph": "日",
+      "route": "/dictionary/日/",
+      "englishWords": 1030,
+      "sourceEnglishWords": 769,
+      "words": 4,
+      "sentences": 4,
+      "visuals": 2,
+      "sha256": "c939819a7fa0c7a9c492f920cd56f51b83e9f9e383b4e8f40b07259c1c44450b"
+    },
+    {
+      "glyph": "学",
+      "route": "/dictionary/学/",
+      "englishWords": 1005,
+      "sourceEnglishWords": 761,
+      "words": 4,
+      "sentences": 4,
+      "visuals": 2,
+      "sha256": "ac9335e63361f53425ca01e8dea36f0b0ee8f10f1d3c6eaf43b7f867798e7517"
+    },
+    {
+      "glyph": "说",
+      "route": "/dictionary/说/",
+      "englishWords": 1104,
+      "sourceEnglishWords": 834,
+      "words": 4,
+      "sentences": 4,
+      "visuals": 2,
+      "sha256": "928f207a8eda6baf916c109205439d27918a8f0def98f1f92b8676ad3e0ac363"
+    },
+    {
+      "glyph": "先",
+      "route": "/dictionary/先/",
+      "englishWords": 1174,
+      "sourceEnglishWords": 895,
+      "words": 4,
+      "sentences": 4,
+      "visuals": 2,
+      "sha256": "ec5dec7976d15c177b717d069262ebe7d6229753ebee1106d48009915a91276b"
+    },
+    {
+      "glyph": "来",
+      "route": "/dictionary/来/",
+      "englishWords": 1235,
+      "sourceEnglishWords": 921,
+      "words": 4,
+      "sentences": 4,
+      "visuals": 2,
+      "sha256": "97d646707c1c46b69de94e02b8c8a20bf79950b813229e7886b5f7f84f50fd05"
+    },
+    {
+      "glyph": "力",
+      "route": "/dictionary/力/",
+      "englishWords": 1041,
+      "sourceEnglishWords": 822,
+      "words": 4,
+      "sentences": 4,
+      "visuals": 2,
+      "sha256": "f8fb2c8791e157e111be275b49f324a9c4704eb5e9945d7c6a4d56d5583e9bcb"
+    },
+    {
+      "glyph": "安",
+      "route": "/dictionary/安/",
+      "englishWords": 1063,
+      "sourceEnglishWords": 808,
+      "words": 4,
+      "sentences": 4,
+      "visuals": 2,
+      "sha256": "d9603720d72804667ffba4c11e2e8c9ce4379c5b671026f702c7a2ff6ddf56a6"
+    },
+    {
+      "glyph": "家",
+      "route": "/dictionary/家/",
+      "englishWords": 1113,
+      "sourceEnglishWords": 841,
+      "words": 4,
+      "sentences": 4,
+      "visuals": 2,
+      "sha256": "385050badb47060f37e2f39a8784c1792dc198ce79b47765b838a39888fada9b"
+    },
+    {
+      "glyph": "女",
+      "route": "/dictionary/女/",
+      "englishWords": 1130,
+      "sourceEnglishWords": 862,
+      "words": 4,
+      "sentences": 4,
+      "visuals": 2,
+      "sha256": "7254983c3a16fe3edadf2b32b501ab959673e5901044ad946fb39a26d3acede9"
+    },
+    {
+      "glyph": "茶",
+      "route": "/dictionary/茶/",
+      "englishWords": 1042,
+      "sourceEnglishWords": 833,
+      "words": 4,
+      "sentences": 4,
+      "visuals": 2,
+      "sha256": "362446592b0ddaa6cb626422f1f22baa6bf4522dcbdc80705d1882232661c47b"
+    },
+    {
+      "glyph": "友",
+      "route": "/dictionary/友/",
+      "englishWords": 1052,
+      "sourceEnglishWords": 819,
+      "words": 4,
+      "sentences": 4,
+      "visuals": 2,
+      "sha256": "f7fa39f1e18b3729c22b408534f90e2b3293ae621888c721c525211f477f2b05"
+    },
+    {
+      "glyph": "大",
+      "route": "/dictionary/大/",
+      "englishWords": 1151,
+      "sourceEnglishWords": 854,
+      "words": 4,
+      "sentences": 4,
+      "visuals": 2,
+      "sha256": "ef9ebe981de469cacc397cf347f29cabc30e9d9b3697c13300b624104f7ffa46"
+    },
+    {
+      "glyph": "书",
+      "route": "/dictionary/书/",
+      "englishWords": 1103,
+      "sourceEnglishWords": 846,
+      "words": 4,
+      "sentences": 4,
+      "visuals": 2,
+      "sha256": "192921c91818cf68745ffafaac33eaaa4fb8f805f09382dc199764f5ec7cc52f"
+    },
+    {
+      "glyph": "钱",
+      "route": "/dictionary/钱/",
+      "englishWords": 1068,
+      "sourceEnglishWords": 856,
+      "words": 4,
+      "sentences": 4,
+      "visuals": 2,
+      "sha256": "cdf85fa018c8e08f30fa5eb1b5a52208e9950b3e75c003f6586fdf6e297bcfab"
+    },
+    {
+      "glyph": "天",
+      "route": "/dictionary/天/",
+      "englishWords": 1076,
+      "sourceEnglishWords": 844,
+      "words": 4,
+      "sentences": 4,
+      "visuals": 2,
+      "sha256": "49247a94a1eb049a0bec06b2f92fb4fdd76d59edd2b10a379744111d33e193f5"
+    }
+  ],
+  "checks": [
+    {
+      "build": "/private/tmp/hanzifun-depth-preview",
+      "pages": 423,
+      "corePages": 365,
+      "sitemap": 0,
+      "seoErrors": []
+    },
+    {
+      "build": "/private/tmp/hanzifun-depth-production",
+      "pages": 423,
+      "corePages": 365,
+      "sitemap": 412,
+      "seoErrors": []
+    },
+    "All 23 production pages and all other production files unchanged from the start of this batch; no new URLs, ad code or approval decisions"
+  ],
+  "production": {
+    "files": 3663,
+    "changedFromBatchStart": 0,
+    "sitemap": 412
+  }
+}

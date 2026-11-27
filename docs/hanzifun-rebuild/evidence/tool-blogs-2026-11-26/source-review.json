@@ -1,0 +1,39 @@
+{
+  "reviewDate": "2026-11-27",
+  "status": "Independent editorial review complete; Owner acceptance pending",
+  "collaboration": "Two articles and two SVGs delivered by the real Antigravity native conversation 0b396942-0619-4749-9339-467c1fc4633b; revisions collected and independently reviewed. Codex then applied final source attribution, English and accessibility edits.",
+  "sources": [
+    {
+      "url": "https://www.hko.gov.hk/en/gts/time/conversion.htm",
+      "supports": "Calendar boundaries; 2027/2028 primary text calendars read. Recent examples additionally reproduced against the existing HKO-backed tool data."
+    },
+    {
+      "url": "https://www.hko.gov.hk/en/gts/time/stemsandbranches.htm",
+      "supports": "Ten stems, twelve branches, 60-year cycle, four pillars distinction."
+    },
+    {
+      "url": "https://www.hko.gov.hk/en/education/astronomy-and-time/time-service/00506-what-year-is-it-today.html",
+      "supports": "Lunar New Year versus Beginning of Spring year conventions."
+    },
+    {
+      "url": "https://www.si.edu/spotlight/lunar-year-goat",
+      "supports": "2027 Fire Goat/Ram and February 6; zodiac translation/cultural context."
+    },
+    {
+      "url": "https://www.chinesethought.cn/EN/shuyu_show.aspx?shuyu_id=4148",
+      "supports": "Traditional generating-cycle order; presented as cultural terminology."
+    },
+    {
+      "url": "https://www.open.edu/openlearn/languages/beginners-chinese-taster-course/content-section-5",
+      "supports": "Chinese surname followed by given name; common given-name lengths."
+    }
+  ],
+  "lexical": "Name examples and published glyph links checked against locked local dictionary/catalog. Pinyin alone cannot uniquely recover characters; dictionary glosses do not establish parental naming intent.",
+  "toolLimits": {
+    "zodiac": "2000-02-05 through 2034-02-18 inclusive; year-stem element with Lunar New Year boundary; no full BaZi, Day Master or nayin calculation.",
+    "names": "30 curated teaching pairs; calm + 林 returns 林安 and 林休. Display name retained, not transliterated; no arbitrary name analysis or suitability promise."
+  },
+  "illustrations": "All four original SVGs rasterized after external revisions. Independent visual inspection confirmed labels, dates and Wood → Fire → Earth → Metal → Water → Wood direction.",
+  "removed": "Unsupported archaeology, Caprinae scope, etymologies, regional claims, kneeling-lamb narrative, physical metal-water explanations and martial claims removed.",
+  "limitations": "Not a human language approval, acoustic review, actual mobile device or cross-browser certification; no search-ranking guarantee."
+}

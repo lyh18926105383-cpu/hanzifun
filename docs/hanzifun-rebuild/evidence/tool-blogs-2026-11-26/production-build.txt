@@ -1,0 +1,5 @@
+
+> hanzifun@1.0.0 build:site
+> node scripts/build-site.js
+
+Built 3677 public files in ../../../../../../private/tmp/hanzifun-toolblogs-production/; mapped 77 prototype paths and generated 15 noindex preview pages.

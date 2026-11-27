@@ -1,5 +1,9 @@
 # Hanzifun Rebuild - 跨 Agent 实时交接日志 (PROGRESS)
 
+> 最新发布：2026-11-27 23个扩写/视觉修订字页与4篇工具博客已部署至正式站，100%流量；版本`1c66ec04-5d61-420b-b468-516ccc9aa2c4`。227/227测试、正式390项旧站＋27页/95资源、字页92布局/46axe及博客16布局/8axe/CTA/工具演示通过。GitHub内容写权限仍返回403，本次本地源码与回执尚未同步远端；详见记录77及发布回执。旧两篇动词专题与Kids扩写保持未发布。
+
+> 最新本地：2026-11-23 AdSense 第一批 Local Completed / PASS，Owner 待审阅；Kids＋说／先／来扩写、两专题草稿及隐私补缺。214/214、七页28档／14 axe通过；生产 Sitemap412与四页旧正文保全，未commit/push/部署。后续每次整改先给计划等Owner确认，见记录72及ADSENSE-BATCH1-2026-11-23.md。下方旧“最新生产”摘要以记录71的11月18日回执为准。
+
 > 最新本地：2026-11-17深圳英文Blog内页 Completed / PASS；213/213、3655文件/421英文页、两次axe及手机/桌面交互通过，未commit/push/部署。见记录69与SHENZHEN-BLOG-VERIFICATION-2026-11-17.md。记录68的Pinyin四页改造同为本地完成，本次四页HTML逐字节保全。
 
 > 最新生产：2026-11-16首页alt、Open Graph/Twitter Card、FAQPage已部署 / PASS；源码3755ed7已push，版本`450ea2bd-7d6d-448e-b58e-d6408010cd6d`，2026-11-16T00:21:12.192+08:00，100%流量。203/203、双构建/回滚、生产390+27及正式首页两次axe/FAQ/翻卡/无JS通过；记录67与本批deployment.json为最新回执，记录66为本地开发历史。
@@ -50,10 +54,10 @@
 
 ## 当前所处阶段
 - **阶段/范围**：公开静态学习站；首页六图描述、Open Graph/Twitter Card及六问答FAQPage已上线，原导航/笔顺/Pinyin/SEO/Blog/Tools均保留。
-- **当前执行任务**：`home-seo-release-2026-11-16`已部署 Completed / PASS；Owner明确授权部署、Git push与更新文档。
-- **最新发布/审计**：2026-11-16T00:21:12.192+08:00，版本`450ea2bd-7d6d-448e-b58e-d6408010cd6d`、100%流量；203/203、3609文件/408 Sitemap、正式390+27项HTTP、首页390/1440两次axe与FAQ/翻卡/无JS通过。
-- **开发/Git目录**：Desktop main源码3755ed7已push，最终任务/进度及回执随文档提交同步；原5cb3工作区和个人临时文件保留。
-- **后续**：从记录67与 `releases/home-seo-release-2026-11-16/deployment.json` 接续；87缺字/HSK及Phase3保持原范围，未创建监控或额外索引通知。
+- **当前执行任务**：`character-tools-release-2026-11-27` 已部署并完成正式域名复验；Owner已授权27页上线、GitHub同步与更新文档。
+- **最新发布/审计**：2026-11-27T02:56:30.666339Z（新加坡10:56:30），版本`1c66ec04-5d61-420b-b468-516ccc9aa2c4`、100%流量；227/227测试、390旧站检查、27页/95资源、字页92布局/46axe、博客16布局/8axe与CTA/工具表单均通过。回滚版本`b3115332-ba22-4e18-9337-7ddd92340bb4`。
+- **Git工作区**：本地分支`codex/character-tools-release-2026-11-27`，部署源码commit`3576191`。GitHub插件重连后仍返回403 `Resource not accessible by integration`，本机无有效Git凭据；推送与远端SHA核验待仓库Contents写授权/凭据恢复后完成。
+- **后续**：恢复GitHub仓库写权限后，非强制推送本分支源码及本次发布文档至`origin/main`并核对远端SHA；不要将该阻塞误写成线上未发布。两篇动词专题与Kids扩写仍按Owner指示暂缓。
 
 ---
 
@@ -846,3 +850,80 @@
 - **浏览器**：候选六页375无溢出、18日日期和查询Escape通过。生产六页1440正常；主表375×812首音节bottom403px、博客375无溢出，两张城市图和三张工具截图加载。lv4→lǜ及Escape、你好中国本地转换/Copy可用、ni3 hao3 lv4→nǐ hǎo lǜ、录音听辨/计分/重置通过；图解、红色打印按钮存在，console无错误。全面键盘/无JS/异常恢复/五页A4/axe见三次本地报告，不冒充本轮生产重新做axe。视口已清除并重载，未更改用户记录或剪贴板；保留正式拼音主表标签。
 - **回滚/修改文件**：发布前真实版本`e324e278-d904-4928-b6a6-746fd96daabb`，生产390项匹配3609文件备份，SHA `378c169c32e2a4465bc2332c880c3e43f6b11abec51b7824f2e1ead404f2017a`；隔离静态指针回滚通过。忽略缓存`.cache/releases/pinyin-shenzhen-release-2026-11-17/`保留candidate/previous/config/逐文件hash。产品文件见记录68–70，另有site/release.json、articles.json/Owner decision及发布状态测试（含culture-teacher全局Sitemap计数412）。更新TASKS/PROGRESS/HF04/13/17/18、三份本地历史报告状态、本批manifest/ACCEPTANCE/ROLLBACK/deployment/HTTP/浏览器/截图，最终文档随接续提交push。
 - **下一Agent精确入口**：本次改造、上线、Git/文档完成，以本批deployment.json、manifest与正式域名为准，原local-only描述是当时历史。文档push如触发等价部署，按冻结hash和生产内容核对。没有新增绑定/账号/付费/故事制作或数据库迁移，未补造教学听审；无额外IndexNow/自动监控。24小时/7天与Google收录/流量由Owner后续查看，未冒充完成或承诺排名。
+
+
+### [记录72] - AdSense第一批内容整改、本地验收与审阅交接（By Codex，2026-11-23）
+
+- **Owner授权**：读取附件的AdSense报告；Owner要求“每次整改前，先告诉我你的计划，等我确认后再行动”，随后对本聊天第一批六页内容／隐私／自查及本地验收计划回复“确认”。仅本地开发，无新文案人工签收、Git提交／推送、生产部署或广告接入授权；以后每批先计划等确认。
+- **成品**：Kids1056、说892、先962、来996、说讲谈专题1045、来去专题1046英文词（静态main英文词，排除导航／按钮／脚本／拼音元素，含折叠答案参考）。Kids12字、四次活动、两游戏与六卡打印入口；三个字页各四新例句／拼音／译文／设备语音、专属解释、易混对比和自测；两文有原创场景练习和来源，未虚构讲／谈字页或真实语料引文。新字页正文默认展开。
+- **审核与范围保护**：site/adsense-revision.mjs只在local/staging接入四页新稿；生产四页旧HTML逐字节不变。两新文在articles.json为draft、pending、published=null，生产正文／首页／Blog／RSS／浏览器数据不开放，无Sitemap增量。editorial-workflow允许已签收supplemental字作为文章关联，仍校验有效逐字签收和真实卡组。339逐字决定、四篇旧文章与其他音频／审核决定深比较保持；characterPagePresentation只维护build-site依赖hash并明确不是新内容批准。
+- **隐私／站长交付**：Privacy日期23November2026，补定位／广告PII／非个性化同意／儿童受众边界；其他信任页日期原样。已有footer真实链接、ads.txt生成器保留，pub-ID为空不输出文件，未注入广告或假CMP。官方核对区别800–1500编辑目标与Google政策、HSK词／字口径、CMP／儿童处理与ads.txt建议。全339字页按统一口径盘点，中位230、229低250、336低800，仅本三字局部改善不宣称全站完成；18项Unknown逐项自查及复检清单在本批文档。
+- **验证**：最终npm test214/214；local/production3663文件、423英文页、365核心、SEO errors=[]；生产412Sitemap逐字节保持、11noindex。基线3661零缺失、3658不变，变化仅Privacy与content/route-manifest，新增2准备页。Chrome157七页28档无溢出、14次全页axe零违规；键盘自测、Blog实际搜索点击、来字收藏刷新、六卡打印、六页禁JS、12新例句合成普通话API调度通过；pageErrors及外部请求空。五截图生成，已查看桌面与手机。非真人声学听审／真机全浏览器或生产验收。
+- **环境与修正**：npm ci离线恢复依赖；从Desktop原主目录复制两份锁定原始源缓存至忽略.cache供历史测试，未改数据。首轮211/214两项缺缓存／一项深圳数组末位假设，修复后214。浏览器语音模拟补utterance类型、截图等待字体和两帧布局后全部通过。本机监听及Chrome在受限环境下失败后获自动审批重试完成；不存在未解决的自动审批拒绝。
+- **修改文件列表**：新增site/content/adsense/{kids,shuo,xian,lai}.html、site/adsense-revision.mjs；修改scripts/build-site.js、content/editorial/articles.json、site/editorial-workflow.mjs、site/pages/{blog,trust}.mjs、data/editorial/review-decisions.json；维护tests/{editorial-workflow,seo-quality,shenzhen-article}.test.mjs。新增scripts/verify-adsense-batch{,-browser}.mjs、ADSENSE-BATCH1-2026-11-23.md、evidence/adsense-batch1-2026-11-23/{static,browser,preservation,dictionary-inventory}.json、tests.txt和5张截图；更新TASKS/PROGRESS/HF08。未改site/release.json、publisherID、原音频、课程／故事、导航或Phase3。
+- **下一Agent精确入口**：先读本记录、TASKS、本批审阅包及证据。预览http://127.0.0.1:4193/，目录/private/tmp/hanzifun-adsense-local；生产候选/private/tmp/hanzifun-adsense-production，原基线/private/tmp/hanzifun-adsense-before。Owner先审阅六页，新文稿尚未批准；下一轮任何修订、批量字页/noindex/导航/广告或发布先提出具体计划等确认。发布四页需按实际精确签收调整本地保护，文章仍走既有人工hash／固定日期／release路线机制，不直接伪造approved，不复用11月18日发布授权。当前未commit/push/部署，线上状态仍记录71。
+
+
+### [记录73] - 23单字页、Chrome实查与实际Cursor并行写作交付（By Codex，2026-11-26）
+
+- **Owner授权**：新增10个常用字、说／先／来按每页三个以上不同组词／例句重写；随后明确使用Chrome哥飞SEO Agent再找10字并安排Cursor同步改写。开工已说明Codex原13＋Cursor另10共23页、每页至少4／4，合并后交Owner审阅再决定上线。沿用每次整改先计划等确认，本次无Git或部署授权。
+- **实查与选字**：使用Chrome原已登录seo.web.cafe/chat/（API余额0不再重试）。两次批量共38词，Agent回传美国us／英语en、12个月月均、截至2026-10；赠送额度累计18积分，观察剩409，未购买。力strength1600（变体组不相加／非单字独占），安peace480、家home260、女woman210、茶tea210、友friend210、大big170、书book170、钱money170、天heaven110（sky90未相加）。不照搬同音shi/chi或中国整词/rice歧义，不新增马缺页。原调查344个dictionary地址含栏目，实际339单字保持。完整38行、查询限制及会话链接存SEARCH-EVIDENCE.json。
+- **实际分工**：原生Cursor Agents、Grok4.7HighFast、聊天Parallel writing task execution已发送／观察执行／回收完成，允许写目标cb8a的cursor.json与CURSOR-DELIVERY.md两文件，实际已写入正确路径。Cursor负责力安家女茶友大书钱天；Codex负责爱好人水火木山月日学说先来、接口、渲染／验证／合龙。任务卡及BASELINE/STATUS均在collaboration/character-depth-2026-11-26。不是内部子Agent冒充Cursor，未购买／切换API／commit/push/部署。
+- **页面成品**：23既有URL在原CommonWords／ContextSentences位置各4项，逐项拼音／英义或译文／特定用法；学习说明默认展开、自测原生details、两张既有授权SVG图形对比。静态main英文token996–1235（排除导航／按钮／拼音元素，含折叠参考），统一目录http://127.0.0.1:4193/review-character-depth.html。92组词槽位／92例句槽位，并不声称全局92不同词头或全部新录音。记忆场景不是字源，例句不冒充语料引文，发声沿用设备普通话。
+- **独立编辑复核**：实际词典核对92词槽位，水杯为原创自然组合，不假称独立词头。发回Cursor大家dàjiā及家页句式修正；其完成后Codex接管，再校正天的错误轻声说明、女儿独立ér与儿化-r、力量lìliang、回来huílai、技能不用长大、零钱包含小额纸币及内部流程措辞。原交付说明和接管修订保留。validateDepthEntry校验4唯一词句／目标字／拼音对齐／读音／真实图页／650–1000源英文词／安全来源，词典见证轻声和ü别名可用，其他读音错误关闭；不是新真人语言或听审批准。
+- **实际验收**：npm test218/218，local/production各3663构建文件、423英文页、365核心、SEO errors=[]；生产11noindex／412Sitemap，本轮3663文件逐SHA零变化。Chrome158隔离profile，23×4共92布局无溢出、390/1440共46全页axe零违规；23键盘答案／SVG加载、23禁JS、184词句按钮合成普通话API调度、力页真实收藏刷新／保存列表、说页笔顺展开、目录实际点击通过，pageErrors空。7截图生成并查看目录及爱／说手机、茶桌面。初次新测试原HTML撇号转义匹配失败，改检查实际DOM文字后218通过；无未解决失败。非声学听审／真机全浏览器／生产复检。
+- **保全**：相对本批开工，character-flow.mjs、build-site.js、review-decisions.json、articles.json、release.json字节不变，339逐字签收及其他音频／人审决定保持。生产全文件不变，上一批Kids与两专题本地HTML也逐字节匹配旧SHA。新稿只local/staging，原说先来旧HTML留作历史且不叠加。未加账号／云同步／Billing／广告／CMP／新字路由／故事制作。git中上一批既有改动保留，不能丢弃或称本轮新改。
+- **修改文件列表**：新增content/character-depth/{README.md,codex.json,cursor.json,reading-contexts.json}；新增site/character-depth.mjs，修改site/adsense-revision.mjs；新增tests/character-depth.test.mjs、scripts/verify-character-depth{,-browser}.mjs。新增CHARACTER-DEPTH-REVIEW-2026-11-26.md、collaboration/character-depth-2026-11-26/{BASELINE,STATUS,SEARCH-EVIDENCE}.json及CURSOR-TASK/DELIVERY.md、evidence/character-depth-2026-11-26/{static,browser,lexical-review,preservation}.json、tests.txt及7截图；更新TASKS/PROGRESS/HF08。
+- **下一Agent精确切入点**：Owner先看统一23页目录和本批报告；产物/private/tmp/hanzifun-depth-preview，生产候选/private/tmp/hanzifun-depth-production；保全基线/private/tmp/hf-depth-production-before-final.json。静态验证后另添review-character-depth.html，只供本地，不进入生产或Sitemap。若服务停止，按报告用Python仅监听127.0.0.1:4193。后续修改或发布先给具体计划等确认；发布必须绑定实际签收内容hash并定向放行，不直接删除整个production保护而误放Kids／文章草稿。原两篇文章仍draft/pending，其他AdSense账户／CMP／pub-ID的Unknown沿用上一批说明。本轮未commit/push/部署，线上仍以记录71为准。
+
+
+### [记录74] - 四篇工具博客授权、实际派发与拆分新聊天（By Codex，2026-11-26）
+
+- Owner已确认四篇英文博客计划，随后要求开新任务执行博客，原聊天专用于23字页验收讨论。博客本地制作授权有效，未批准上线或Git。Codex负责生肖查询方法／中文名字含义；实际Antigravity负责2027羊年／生肖五行，统一SEO、信息图和真实工具输入输出预览／CTA。
+- 已创建 `collaboration/tool-blogs-2026-11-26/{ANTIGRAVITY-TASK.md,BASELINE.json,HANDOFF.md}`，限定外部Agent五个独占文件。Antigravity原生应用This Computer／Gemini3.8Flash Medium，任务真实发送并观察Agent working；会话0b396942-0619-4749-9339-467c1fc4633b。尚未验收其成品，不可标完成。正文／schema／共享renderer尚未修改。
+- 生产前置构建已通过，隔离目录 `/private/tmp/hanzifun-toolblogs-before`。HKO2027/2028文本历表已实际核对春节边界。保留23字页预览4193；博客新聊天必须使用独立输出和端口，不覆盖Owner正在验收的页面。
+- 新聊天精确切入点：完整读取本批HANDOFF与ANTIGRAVITY-TASK，继续收取外部Agent两篇，完成另两篇及集成验证；不重复派发、不复用默认主目录，所有写入目标为cb8a工作树。更新共享总表时保留原聊天并发追加；四篇完成统一供Owner审阅。当前博客为进行中，字页仍待Owner审阅。
+
+
+### [工具博客检查点 2026-11-26] - 四篇实现及模型切换接力（By Codex）
+
+- Owner因五小时剩余额度询问换模型；已说明较低成本模型可延长剩余额度但不重置已用量，未擅自改变当前聊天模型。进度真实保存，原任务仍进行中。
+- cb8a中已完成两自写HTML/两原创SVG、四draft注册、tool-guide schema/renderer/独立CSS/真实工具只读结果与3CTA/社交PNG，新增两验证脚本和五项风险测试。Antigravity真实五文件已回收首版，但事实及信息图密度反馈正在同一原生会话等待/执行修订，尚未独立验收最终版本。完整文件列表与精确下一步见本批HANDOFF新增检查点。
+- 专项19/19通过；初步local构建3677文件/427英文noindex页完成。最终全量测试、production构建/SEO/保全、16布局/8axe/真实工具form和截图仍未执行，不能标PASS或供最终签收。博客4194服务尚未启动，23字页4193保持。
+- 六原article对象、四原published人审签名、release/decisions/adsense-revision/character-flow与本批BASELINE保持；未动character-depth文件、未commit/push/部署。下个模型读取collaboration/tool-blogs-2026-11-26/HANDOFF.md末节，从回收Antigravity修订开始，最后统一交Owner四页审阅。
+
+
+### [工具博客最终本地交付 2026-11-27] - 四篇统一待审（By Codex）
+
+- Owner换模型后要求继续，已完成实际Antigravity修订回收、独立事实／英语／信息图复核、Codex最终校对及四篇统一集成。四篇源英文1188／1204／1121／1439词，四SVG与PNG、真实工具只读示例、每篇3CTA、目录／FAQ／练习／参考资料／完整SEO；仍draft/pending/published=null。实际外部五文件交付与接管记录见本批HANDOFF和ANTIGRAVITY-DELIVERY。
+- 验证：全量224/224，最终小修后专项19/19；local/production各3677文件、427英文页／365核心SEO errors=[]。Chrome158隔离profile，16布局无溢出／8axe零违规、12CTA、4真实表单结果复现、键盘目录／details、4禁JS、博客搜索及目录点击通过；9截图已保存并查看代表页。首轮链接下划线／表格键盘聚焦问题已修；工具样例卡造成测试多匹配后改为实际结果容器。不是Owner人审或真机／跨浏览器验收。
+- 保全：原六篇article对象／全部review decisions及四published签名保持，release／adsense-revision／character-flow SHA未变；3663基线产物3662字节一致，仅route-manifest变化，412Sitemap字节一致，无缺失文件。并发原聊天新增character-depth-layout CSS被构建复制，但本轮未写字页源／接受逻辑；保留所有dirty更改。4193未重建或占用；无commit/push/部署。
+- 修改范围：content/editorial/{article.schema.json,articles.json,tool-guides/四HTML}、site/{tool-guide-articles.mjs,editorial-workflow.mjs,seo.mjs,pages/blog.mjs}、public/site-assets/{tool-guides.v1.css,blog/tool-guides/八图}、tests/{tool-guide-articles,editorial-workflow,seo-quality,shenzhen-article}.test.mjs、scripts/verify-tool-blogs{,-browser}.mjs；新增TOOL-BLOGS-REVIEW-2026-11-26.md和evidence/tool-blogs-2026-11-26/的static/browser/source-review/preservation/tests/focused-tests/build日志及9截图，追加TASKS/HF13/HANDOFF。本记录不将此前其他dirty文件归为博客修改。
+- 下一步：Owner统一入口 http://127.0.0.1:4194/review-tool-blogs.html 审阅四页。输出/private/tmp/hanzifun-toolblogs-preview；生产候选/private/tmp/hanzifun-toolblogs-production；说明见TOOL-BLOGS-REVIEW。后续按反馈修订；未获正文签收或发布授权，不伪造approved/datePublished，不复用旧发布许可。服务恢复命令在报告中。
+
+
+### [记录75] - 23字页标题/记忆插图/交替图文修订（By Codex＋实际Cursor，2026-11-27）
+
+- Owner11月26日确认三项方案，11月27日继续；后续明确尽量交Cursor以省Codex额度。Codex生成23幅原记忆故事配图并优化46WebP，实际Cursor完成独占模块/CSS与追加授权的接线、SEO/测试/浏览器。当前本地完成/待Owner审阅，无Git/发布授权。
+- 23页可见H1与Title完全同文，含字/拼音/既有已审阅英文义；图片紧随记忆段，学习说明左右交替、手机单栏、H3分隔留白。4词4句/全部原教学段落与功能保留。新增character-memory.mjs、visuals.json、prepare-character-memory.py和public/site-assets/character-memory/；Cursor新增character-depth-layout.mjs/CSS，修改character-depth.mjs、seo.mjs、validate-seo-quality.mjs及相关tests，新增verify-character-visual{,-browser}.mjs与证据。
+- 最终225/225、双构建427页/生产412Sitemap/SEO零错误；92布局/46axe零违规、23禁JS/键盘、184发声调度、收藏刷新/笔顺/目录真实导航、12截图通过，pageErrors=[]。独立复核截图；原始测试输出保留。321非目标字典文件与旧本地SHA同，23生产页逐字节同，教学审批/release/原模板未改变。首次服务断开、行高浮点误差、中文href选择器均修复复验；不是听审/生产验收。
+- 图片默认原PNG在Codex生成目录保留，项目用WebP；提示词/来源hash在collaboration/character-visual-2026-11-26/IMAGE-PROMPTS.json（会话重启后16条按原场景规格恢复并明确标记），总3935734字节。未购买API/使用无授权素材/修改故事课。并行博客独立继续，保留其未提交文件。
+- 下一Agent入口：CHARACTER-VISUAL-REVIEW-2026-11-27.md及本批static/browser/tests；Owner访问4193/review-character-depth.html审阅。当前持久Python服务session25596，目录/private/tmp/hanzifun-depth-preview；production对照/private/tmp/hanzifun-character-visual-production；未commit/push/部署，线上仍记录71。后续新修改/发布先计划确认，不复用旧授权。
+
+
+### [记录76] - 27页统一发布预检（By Codex，2026-11-27）
+
+- Owner明确授权23字页＋另一聊天4博客全部上线、GitHub及TASKS/PROGRESS；随后确认旧两篇动词专题和Kids扩写内容不行，暂不处理。本批审批绑定已完成的27页精确hash，不改变原339教学或音频签收。Privacy新增说明也仅保留本地，生产旧页字节保持。
+- 引入character-depth-release.mjs与独立human release决定，仅这23页在production启用深度稿；其余页旧规则保持。4工具文状态published、实发日期27November2026、实际Owner授权证据绑定articleHash；原两篇draft不放行。新SEO门禁验证生产已签收的Title/H1同文，旧316字规则保留。
+- 227/227、双构建3723文件完全同SHA、416实际Sitemap；相对3661旧包31变动/62新增/零丢失。旧站正式390验证通过，实际回滚版本b3115332-ba22-4e18-9337-7ddd92340bb4，非凭旧日志推断。Cloudflare本地390旧站＋27页/95资源全部字节匹配。92字页布局/46axe/184发声调度/收藏笔顺禁JS，16博客布局/8axe/12CTA/4真实工具表单通过。
+- 冻结/证据/回滚在releases/character-tools-release-2026-11-27/；包及旧包备份.cache/releases同名目录。正在执行已授权Git与部署，实际回执和正式复验待下一记录。无额外IndexNow/定时监控/账号/广告/故事制作。
+
+
+### [记录 77] - 23个字页与四篇工具博客实际部署及线上复验（By Codex，2026-11-27）
+
+- **Owner授权与发布范围**：按Owner明确要求上线23个扩写/视觉修订单字页及另一任务中的4篇博客，并同步GitHub、更新任务文档。另两篇动词专题稿与Kids扩写质量不合格，依Owner指示保持草稿/未发布。部署包不含它们；也未发送IndexNow通知或创建定时监控。
+- **实际部署**：release `character-tools-release-2026-11-27`，正式站`https://hanzifun.online`，2026-11-27 10:56:30（新加坡），Cloudflare version `1c66ec04-5d61-420b-b468-516ccc9aa2c4`、deployment `1e1cc5b1-f2e2-4cb7-b5c6-913f96cf7b5e`、100%流量。冻结资产SHA-256 `b1f8d5e42bf4db79fde99469c0d3fd48bd637eee51067665ffdecbb32679f8e2`。发布前回滚目标为实际上一版本`b3115332-ba22-4e18-9337-7ddd92340bb4`；隔离切回/恢复演练通过。
+- **线上验证**：227/227测试通过；正式域名旧390项检查PASS；新27页和95个资源均与冻结候选匹配、无HTTP错误。23字页92种视口无溢出、46次axe无违规、184项发音调度及键盘/禁JS/收藏刷新/笔顺行为通过；博客16种视口无溢出、8次axe无违规、12个CTA与4个实际工具表单演示通过，禁JS内容/原生交互和博客搜索通过。无应用pageerror。浏览器观察到Cloudflare注入的Insights beacon，单独记录在博客证据中。证据位于`releases/character-tools-release-2026-11-27/`。
+- **GitHub状态**：部署源码本地commit `35761918713d3b6cd5133d0580b700df75f2f509`，分支`codex/character-tools-release-2026-11-27`。Owner重连Codex GitHub插件后，再次尝试仓库内容写入仍被GitHub返回403 `Resource not accessible by integration`；本机Git也没有有效凭据。因此本轮线上部署成功，但源码、发布回执和进度记录尚未推送到`origin/main`，没有远端SHA可报告。下一步精确入口：恢复该仓库Contents写授权或有效Git凭据后，非强制同步该分支及本记录，再核实远端提交；若同步触发托管器再部署，按冻结包复查线上字节。
+- **本批修改/证据**：应用源文件及精确内容批准/冻结包见commit `3576191`；部署后更新`TASKS.md`、本`PROGRESS.md`、`tasks/HF-08-seo-quality.md`、`tasks/HF-13-editorial.md`、`tasks/HF-17-release-gate.md`、`tasks/HF-18-migration-release.md`、`releases/character-tools-release-2026-11-27/{manifest.json,ACCEPTANCE.md,deployment.json,wrangler-deploy.log,production-routing-after.json}`。生产HTTP与浏览器日志在同目录`production-content-http.json`、`production-legacy-http.json`、`production-characters/`、`production-blogs/`。
+- **下一Agent精确切入点**：不要重做已经通过的Cloudflare部署或覆盖已发布版本；先确认GitHub对`lyh18926105383-cpu/hanzifun`允许repository contents write。随后把本分支提交同步到`origin/main`且确认远端SHA；如果GitHub触发新版本，再核对本批27页和390项基线。Git仍未同步前，任务只能标记“生产完成、Git待权限”，不能宣布整个授权任务完结。

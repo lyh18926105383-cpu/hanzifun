@@ -3,6 +3,8 @@ import {editorialContent, visibleArticle, articlePath} from '../editorial-workfl
 import {escapeHtml as e} from '../dictionary-data.mjs';
 import {cityArticlePresentation} from '../city-article.mjs';
 
+import {toolGuidePresentation} from '../tool-guide-articles.mjs';
+
 const asset = name => `/site-assets/blog/${name}.v1.jpg`;
 const categories = [
   ['all', 'All articles'], ['characters', 'Character Stories'], ['hsk', 'HSK Prep'],
@@ -11,7 +13,9 @@ const categories = [
 const presentation = {
   'mid-autumn-festival-chinese-characters': {category:'culture', image:'festival', alt:'Mooncakes and tea on a sunlit wooden table', minutes:6},
   'chinese-for-your-first-business-visit': {category:'culture', image:'tea', alt:'A traditional clay teapot on a bamboo table runner', minutes:7},
-  'first-characters-for-bilingual-kids': {category:'characters', image:'archive', alt:'Chinese characters on paper beside traditional writing tools', minutes:6}
+  'first-characters-for-bilingual-kids': {category:'characters', image:'archive', alt:'Chinese characters on paper beside traditional writing tools', minutes:6},
+  'shuo-jiang-tan-chinese': {category:'characters', image:'calligraphy', alt:'Chinese brush and inkstone on a study desk', minutes:6},
+  'lai-qu-chinese-direction': {category:'study', image:'study', alt:'An open notebook for Chinese language practice', minutes:6}
 };
 const label = category => categories.find(([id]) => id === category)?.[1] || 'Chinese Culture';
 export function blogPosts(guides,{environment='production'}={}) {
@@ -20,7 +24,7 @@ export function blogPosts(guides,{environment='production'}={}) {
     image:presentation[a.slug]?.image || 'study', alt:presentation[a.slug]?.alt || 'Chinese study materials on a desk',
     minutes:presentation[a.slug]?.minutes || 6, path:articlePath(a), title:a.title,
     description:a.layout==='city-name'?a.lead:a.description, date:a.published || a.modified, publishedAt:a.published, feed:true,
-    ...(a.layout==='city-name'?cityArticlePresentation(a):{})
+    ...(a.layout==='city-name'?cityArticlePresentation(a):a.layout==='tool-guide'?toolGuidePresentation(a):{})
   }));
   const study = guides.map((g, i) => ({...g, category:'study', image:i ? 'calligraphy' : 'study',
     alt:i ? 'Traditional ink tools on textured rice paper' : 'An open notebook and character cards on a sunlit study desk',
@@ -47,7 +51,7 @@ export function blogPage(guides,{environment='production'}={}) {
   const {articles, study, hsk} = blogPosts(guides,{environment});
   const city=articles.find(p=>p.photoCredit),existing=articles.filter(p=>p!==city);
   const featured = city || existing[0] || study[0];
-  const latest = [city,existing[2],hsk,existing[1],existing[0],...study].filter(Boolean);
+  const latest = [...existing.slice(3),city,existing[2],hsk,existing[1],existing[0],...study].filter(Boolean);
   const tips = [study[0], hsk, study[1]];
   const {header,footer}=blogShell();
   const heroPhotos = [

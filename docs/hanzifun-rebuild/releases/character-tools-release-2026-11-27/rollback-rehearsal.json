@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "isolated": true,
+  "sequence": [
+    "candidate",
+    "previous",
+    "candidate"
+  ],
+  "candidate": "b1f8d5e42bf4db79fde99469c0d3fd48bd637eee51067665ffdecbb32679f8e2",
+  "previous": "412b70bf4b4892decdf78d7ea826cb229df5ac7b155770f453a51edfdecc8a24",
+  "noUserStorageTouched": true
+}

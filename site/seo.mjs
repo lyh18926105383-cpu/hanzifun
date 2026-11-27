@@ -106,7 +106,7 @@ export function homeSocialMetadata(page,canonical,origin) {
 }
 export function articleSocialMetadata(page,canonical,origin){
  const image=page.socialImage,title=page.documentTitle??page.title;
- const og={type:'article',site_name:'HanziFun',title,description:page.description,url:canonical,image:new URL(image.src,origin).href,'image:type':'image/webp','image:width':String(image.width),'image:height':String(image.height),'image:alt':image.alt};
+ const og={type:'article',site_name:'HanziFun',title,description:page.description,url:canonical,image:new URL(image.src,origin).href,'image:type':image.mimeType||'image/webp','image:width':String(image.width),'image:height':String(image.height),'image:alt':image.alt};
  const twitter={card:'summary_large_image',title,description:page.description,image:og.image,'image:alt':image.alt};
  return Object.entries(og).map(([k,v])=>`<meta property="og:${k}" content="${e(v)}">`).concat(Object.entries(twitter).map(([k,v])=>`<meta name="twitter:${k}" content="${e(v)}">`)).join('\n');
 }
@@ -130,7 +130,7 @@ export function structuredData(page,canonical,origin) {
   if(page.topicFaq?.length)graph.push({'@type':'FAQPage',mainEntity:page.topicFaq.map(x=>({'@type':'Question',name:x.q,acceptedAnswer:{'@type':'Answer',text:x.a.replace(/<[^>]*>/g,'').replace(/\s+/g,' ').trim()}}))});
   return '<script type="application/ld+json">'+safeJsonLd({'@context':'https://schema.org','@graph':graph})+'</script>';
  }
- const graph=[{'@type':'WebPage','@id':canonical+'#page',url:canonical,name:page.title,description:page.description||page.title,inLanguage:page.lang||'en'}];
+ const graph=[{'@type':'WebPage','@id':canonical+'#page',url:canonical,name:page.documentTitle??page.title,description:page.description||page.title,inLanguage:page.lang||'en'}];
  if(page.webApplication&&!page.path.startsWith('/tools/'))graph.push({'@type':'WebApplication',name:page.title,description:page.description,applicationCategory:'EducationalApplication',operatingSystem:'Any',url:canonical,inLanguage:'en'});
  if(page.editorialArticle){const a=page.editorialArticle;graph.push({'@type':page.blogPosting?'BlogPosting':'Article',headline:a.h1||a.title,author:{'@type':a.author.kind==='human'?'Person':'Organization',name:a.author.name},dateModified:a.modified,...(a.published?{datePublished:a.published}:{}),url:canonical,mainEntityOfPage:canonical,citation:a.references.map(r=>r.url),...(page.blogPosting?{inLanguage:'en',image:new URL(page.socialImage.src,origin).href}:{})});}
  if(page.path==='/')graph.push({'@type':'WebSite','@id':origin+'/#website',url:origin+'/',name:'HanziFun',inLanguage:'en'},{'@type':'FAQPage','@id':canonical+'#faq',mainEntity:homeFaq(page.content)});

@@ -1,0 +1,257 @@
+{
+  "date": "2026-11-23T13:55:27.587Z",
+  "surface": "Local Chrome, isolated browser profile; no production verification",
+  "layouts": [
+    {
+      "route": "/kids/",
+      "width": 360,
+      "scrollWidth": 360,
+      "overflow": false
+    },
+    {
+      "route": "/kids/",
+      "width": 390,
+      "scrollWidth": 390,
+      "overflow": false
+    },
+    {
+      "route": "/kids/",
+      "width": 768,
+      "scrollWidth": 768,
+      "overflow": false
+    },
+    {
+      "route": "/kids/",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/说/",
+      "width": 360,
+      "scrollWidth": 360,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/说/",
+      "width": 390,
+      "scrollWidth": 390,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/说/",
+      "width": 768,
+      "scrollWidth": 768,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/说/",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/先/",
+      "width": 360,
+      "scrollWidth": 360,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/先/",
+      "width": 390,
+      "scrollWidth": 390,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/先/",
+      "width": 768,
+      "scrollWidth": 768,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/先/",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/来/",
+      "width": 360,
+      "scrollWidth": 360,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/来/",
+      "width": 390,
+      "scrollWidth": 390,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/来/",
+      "width": 768,
+      "scrollWidth": 768,
+      "overflow": false
+    },
+    {
+      "route": "/dictionary/来/",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/blog/shuo-jiang-tan-chinese/",
+      "width": 360,
+      "scrollWidth": 360,
+      "overflow": false
+    },
+    {
+      "route": "/blog/shuo-jiang-tan-chinese/",
+      "width": 390,
+      "scrollWidth": 390,
+      "overflow": false
+    },
+    {
+      "route": "/blog/shuo-jiang-tan-chinese/",
+      "width": 768,
+      "scrollWidth": 768,
+      "overflow": false
+    },
+    {
+      "route": "/blog/shuo-jiang-tan-chinese/",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/blog/lai-qu-chinese-direction/",
+      "width": 360,
+      "scrollWidth": 360,
+      "overflow": false
+    },
+    {
+      "route": "/blog/lai-qu-chinese-direction/",
+      "width": 390,
+      "scrollWidth": 390,
+      "overflow": false
+    },
+    {
+      "route": "/blog/lai-qu-chinese-direction/",
+      "width": 768,
+      "scrollWidth": 768,
+      "overflow": false
+    },
+    {
+      "route": "/blog/lai-qu-chinese-direction/",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/privacy/",
+      "width": 360,
+      "scrollWidth": 360,
+      "overflow": false
+    },
+    {
+      "route": "/privacy/",
+      "width": 390,
+      "scrollWidth": 390,
+      "overflow": false
+    },
+    {
+      "route": "/privacy/",
+      "width": 768,
+      "scrollWidth": 768,
+      "overflow": false
+    },
+    {
+      "route": "/privacy/",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "overflow": false
+    }
+  ],
+  "axe": [
+    {
+      "route": "/kids/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/kids/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/说/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/说/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/先/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/先/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/来/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/来/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/blog/shuo-jiang-tan-chinese/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/blog/shuo-jiang-tan-chinese/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/blog/lai-qu-chinese-direction/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/blog/lai-qu-chinese-direction/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/privacy/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/privacy/",
+      "width": 1440,
+      "violations": []
+    }
+  ],
+  "checks": [
+    "Seven routes HTTP 200; 28 responsive layouts; 14 full-page axe scans; three keyboard answer toggles",
+    "New speaking article discoverable through blog search and actual click",
+    "Direction article uses real supplemental-character save; record survives refresh in an isolated profile",
+    "Family guide reaches existing six-card printable; print button invokes the browser",
+    "Twelve new example buttons dispatch their exact Chinese text through a synthetic Mandarin speech API; acoustic pronunciation is not asserted",
+    "All six complete local lessons remain readable without JavaScript"
+  ],
+  "pageErrors": [],
+  "externalRequests": [],
+  "browser": "157.0.8103.79"
+}

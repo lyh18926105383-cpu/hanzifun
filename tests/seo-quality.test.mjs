@@ -77,11 +77,26 @@ test('HTML robots and canonical cannot contradict the release manifest',()=>{
  assert.throws(()=>verify(fixture().replace('content="'+route.robots+'"','content="'+(route.robots==='noindex,follow'?'index,follow':'noindex,follow')+'"')),/Robots agrees/);
  assert.throws(()=>verify(fixture().replace('rel="canonical" href="'+canonicalUrl(routePath,origin)+'"','rel="canonical" href="'+origin+'/dictionary/"')),/Self canonical/);
 });
-test('production and staging builds enforce the exact sitemap set, all JSON-LD blocks and resource budgets',()=>{
+test('depth visual preview accepts Title=H1 with reviewed meaning while production and unmarked pages keep the keyword title',()=>{
+ const seo=coreSeo(routePath),canonical=canonicalUrl(routePath,origin);
+ const previewRoute={...route,...effectivePolicy(route,'local')};
+ const depthBody=`<main class="container hf04 hf-char-page hf-depth-visual"><h1 class="hf-depth-page-title">${seo.h1}</h1><p class="lead" data-seo-lead>${seo.lead.replaceAll('"','&quot;')}</p></main>`;
+ const depthHead=`<title>${seo.h1}</title><meta name="description" content="${seo.lead.replaceAll('"','&quot;')}"><meta name="robots" content="${previewRoute.robots}"><link rel="canonical" href="${canonical}">${structuredData({path:routePath,title:seo.title,documentTitle:seo.h1,description:seo.lead},canonical,origin)}`;
+ const depthHtml=`<html lang="en"><head>${depthHead}</head><body>${depthBody}</body></html>`;
+ assert.doesNotThrow(()=>validatePage(depthHtml,previewRoute,{origin,environment:'local'}));
+ assert.doesNotThrow(()=>validatePage(depthHtml,{...previewRoute,...effectivePolicy(route,'staging')},{origin,environment:'staging'}));
+ assert.doesNotThrow(()=>validatePage(depthHtml.replace(`content="${previewRoute.robots}"`,`content="${route.robots}"`),route,{origin,environment:'production'}));
+ const unmarked=depthHtml.replace(' hf-depth-visual','').replace(' class="hf-depth-page-title"','');
+ assert.throws(()=>validatePage(unmarked,previewRoute,{origin,environment:'local'}),/Core keyword-led title/);
+ const otherPath='/dictionary/休/',otherBase={path:otherPath,...resolveRoutePolicy(otherPath)},otherRoute={...otherBase,...effectivePolicy(otherBase,'local')},otherSeo=coreSeo(otherPath),otherCanonical=canonicalUrl(otherPath,origin);
+ const otherHtml=`<html lang="en"><head><title>${otherSeo.h1}</title><meta name="description" content="${otherSeo.lead.replaceAll('"','&quot;')}"><meta name="robots" content="${otherRoute.robots}"><link rel="canonical" href="${otherCanonical}">${structuredData({path:otherPath,title:otherSeo.title,description:otherSeo.lead},otherCanonical,origin)}</head><body><main class="hf-char-page hf-depth-visual"><h1 class="hf-depth-page-title">${otherSeo.h1}</h1><p data-seo-lead>${otherSeo.lead}</p></main></body></html>`;
+ assert.throws(()=>validatePage(otherHtml,otherRoute,{origin,environment:'local'}),/Core keyword-led title/);
+ assert.doesNotThrow(()=>verify(fixture()));
+});test('production and staging builds enforce the exact sitemap set, all JSON-LD blocks and resource budgets',()=>{
  const tmp=fs.mkdtempSync(path.join(os.tmpdir(),'hf08-test-'));
  try{for(const environment of ['production','staging']){
-  const output=path.join(tmp,environment),build=spawnSync(process.execPath,['scripts/build-site.js'],{cwd:new URL('../',import.meta.url),env:{...process.env,HF_BUILD_OUTPUT_DIR:output,HF_SITE_ENV:environment},encoding:'utf8'});assert.equal(build.status,0,build.stderr);
-  const report=validateBuild(output);assert.deepEqual(report.errors,[]);assert.equal(report.corePages,365);const manifest=JSON.parse(fs.readFileSync(path.join(output,'route-manifest.json')));assert.equal(manifest.routes.filter(r=>r.output&&r.path!=='/zh/'&&r.indexing==='index').length,environment==='production'?412:0);assert.equal(manifest.routes.filter(r=>r.output&&r.path!=='/zh/'&&r.indexing==='noindex').length,environment==='production'?9:421);assert.equal(report.sitemap.length,environment==='production'?JSON.parse(fs.readFileSync(path.join(output,'route-manifest.json'))).routes.filter(r=>r.output&&r.indexing==='index').length:0);
+  const output=path.join(tmp,environment),build=spawnSync(process.execPath,['scripts/build-site.js'],{cwd:new URL('../',import.meta.url),env:{...process.env,HF_BUILD_OUTPUT_DIR:output,HF_SITE_ENV:environment},encoding:'utf8'});assert.equal(build.status,0,build.stderr+build.stdout);
+  const report=validateBuild(output);assert.deepEqual(report.errors,[]);assert.equal(report.corePages,365);const manifest=JSON.parse(fs.readFileSync(path.join(output,'route-manifest.json')));assert.equal(manifest.routes.filter(r=>r.output&&r.path!=='/zh/'&&r.indexing==='index').length,environment==='production'?416:0);assert.equal(manifest.routes.filter(r=>r.output&&r.path!=='/zh/'&&r.indexing==='noindex').length,environment==='production'?11:427);assert.equal(report.sitemap.length,environment==='production'?JSON.parse(fs.readFileSync(path.join(output,'route-manifest.json'))).routes.filter(r=>r.output&&r.indexing==='index').length:0);
   // A wrongly inserted URL or a corrupt JSON-LD block must break the same deployment gate.
   fs.appendFileSync(path.join(output,'sitemap.xml'),'<loc>https://hanzifun.online/search/?q=water</loc>');assert.ok(validateBuild(output).errors.some(e=>e.includes('Sitemap')));
  }}finally{fs.rmSync(tmp,{recursive:true,force:true});}

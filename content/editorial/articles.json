@@ -336,6 +336,485 @@
         "contentSha256": "3163cad39b6ed7a6aa13aa2b3426ac06265f30c4ed225fe687b2c18c2d6d310b",
         "evidence": "docs/hanzifun-rebuild/releases/pinyin-shenzhen-release-2026-11-17/OWNER-AUTHORIZATION.md"
       }
+    },
+    {
+      "slug": "shuo-jiang-tan-chinese",
+      "title": "说, 讲 or 谈? Choose a Chinese Speaking Verb in Context",
+      "description": "Compare saying a message, telling a story and discussing a topic with original examples, useful phrase partners and a short answer check.",
+      "category": "culture",
+      "status": "draft",
+      "author": {
+        "name": "Codex",
+        "kind": "ai"
+      },
+      "created": "2026-11-23",
+      "modified": "2026-11-23",
+      "published": null,
+      "characterIds": [
+        "char:8bf4",
+        "char:542c",
+        "char:8bf7"
+      ],
+      "deck": "at-the-tea-house",
+      "lead": "Compare saying a message, telling a story and discussing a topic with original examples, useful phrase partners and a short answer check.",
+      "sections": [
+        {
+          "heading": "Begin with the activity, not the English verb",
+          "paragraphs": [
+            "Imagine three moments in one afternoon. A visitor says thank you, a grandparent tells a story, and two colleagues discuss work. English may describe all three as talking, but Chinese gives you several useful ways to frame them. Begin with 说, shuō; 讲, jiǎng; and 谈, tán. Ask what the speaker is doing and which words naturally follow the verb. Learning a whole expression gives you a more dependable starting point than memorizing three similar English glosses.",
+            "These verbs overlap. The comparisons below describe useful starting choices, not exclusive boxes. You may hear both 说中文 and 讲中文 for speaking Chinese, and both 说话 and 讲话 for speaking. Context and regional usage matter. A learner should collect the expression that fits a real situation, then compare alternatives rather than marking every different choice as wrong."
+          ]
+        },
+        {
+          "heading": "说: put the message or language in focus",
+          "paragraphs": [
+            "她说：“谢谢。” Tā shuō: “Xièxie.” “She says, ‘Thank you.’” The quoted words are the message. You can replace them with a different short reply while leaving the speaker and 说 in place. On paper, mark where the quotation begins and ends. This helps you distinguish what the narrator says from what the person in the scene says.",
+            "我会说中文。Wǒ huì shuō Zhōngwén. “I can speak Chinese.” Here 中文 identifies the language and 会 describes a learned ability. It does not claim that the speaker is speaking right now. To practise, keep the sentence frame and substitute another language you actually speak. Then compare a statement of ability with a quotation: the verb is the same, but the information after it has a different role.",
+            "请慢慢说。Qǐng mànmàn shuō. “Please speak slowly.” This is a practical repair phrase for a conversation you cannot follow. If the problem is that you missed the whole sentence, 请再说一次, Qǐng zài shuō yí cì, asks the person to say it once more. Slowing down and repeating are different requests. Choose the one that would help in your imagined exchange."
+          ]
+        },
+        {
+          "heading": "讲: give a story or explanation some room",
+          "paragraphs": [
+            "奶奶给我讲故事。Nǎinai gěi wǒ jiǎng gùshi. “Grandma tells me stories.” Learn 讲故事 as a useful pair. A story has something to unfold, which makes it an easy scene for remembering this use of 讲. The word 给 introduces the recipient in this example. You are not simply putting a person's name after 讲 and assuming that it behaves like every English use of “tell.”",
+            "老师在讲课。Lǎoshī zài jiǎngkè. “The teacher is teaching a lesson.” Learn 讲课 as a whole expression for giving a lesson. Compare it with a teacher quoting one sentence: 老师说：“请坐。” Lǎoshī shuō: “Qǐng zuò.” “The teacher says, ‘Please sit down.’” Both scenes involve a teacher speaking, but one frames the teaching activity and the other presents a particular message."
+          ]
+        },
+        {
+          "heading": "谈: make the topic of discussion visible",
+          "paragraphs": [
+            "我们谈工作。Wǒmen tán gōngzuò. “We talk about work.” 工作 identifies the topic. It does not mean that the speakers must be negotiating a contract or holding a formal meeting. For another topic, try 我们谈旅行, Wǒmen tán lǚxíng, “We talk about travel.” Say what the conversation is about before trying to translate a longer sentence.",
+            "他们在谈一个问题。Tāmen zài tán yí ge wèntí. “They are discussing a question.” The expression puts the question or issue in focus. Do not assume that every discussion reaches agreement: the verb tells you about talking, not the result. Notice that 一 appears as yí before fourth-tone 个 in the spoken pinyin here. Dictionary forms and pronunciation in a phrase need not look identical."
+          ]
+        },
+        {
+          "heading": "Repair the English shortcut for tell",
+          "paragraphs": [
+            "English “tell” can introduce a message, a recipient or a story. Chinese does not always use the same frame for all three. Compare 我告诉你, Wǒ gàosu nǐ, “I tell you,” with 我对你说, Wǒ duì nǐ shuō, “I say to you.” For a story, practise 给你讲故事, gěi nǐ jiǎng gùshi, “tell you a story.” These are separate expressions to learn in context, rather than one verb followed by any English-style object.",
+            "When correcting your own sentence, first identify the job: a quoted message, a language, an explanation, a story or a topic. Next, check the entire expression, including the words that introduce the listener. Finally, read the sentence in the scene you intended. This gives you a specific repair to test instead of repeatedly replacing one speaking verb with another."
+          ]
+        },
+        {
+          "heading": "Try three choices and explain your answers",
+          "paragraphs": [
+            "Choose a starting verb for each scene: a parent tells a bedtime story; two friends talk about work; a visitor says “Thank you.” Useful answers are 讲故事, 谈工作 and 说“谢谢.” Other contexts can support different wording, so the important step is explaining what each expression emphasizes. A bare answer without a scene does not test the distinction very well.",
+            "Make three small cards with those expressions. On the reverse, write a situation in your own words. Tomorrow, look only at the situations and retrieve the full expressions. Open the linked 说 page for further examples, and use 听 to connect speaking practice with listening. The related tea-house set includes 请 for courteous requests; it is a short character set, not a complete deck for all three verbs in this article.",
+            "All sentences here are original teaching examples. They are not quotations from a recorded speaker or frequency evidence from a corpus. Lexical references below support the readings and broad meanings; the scene choices, comparisons and practice activity are HanziFun's explanations. Simplified 说, 讲 and 谈 correspond to traditional 說, 講 and 談 in those references."
+          ]
+        }
+      ],
+      "references": [
+        {
+          "id": "cedict",
+          "title": "CC-CEDICT contributors / MDBG",
+          "url": "https://www.mdbg.net/chinese/dictionary?page=cedict",
+          "accessed": "2026-11-23",
+          "scope": "Readings and lexical senses in the site’s locked snapshot; examples and learning activities are original HanziFun material."
+        },
+        {
+          "id": "shuo",
+          "title": "Ministry of Education: 說",
+          "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=9136&word=%3D%E8%AA%AA",
+          "accessed": "2026-11-23",
+          "scope": "Traditional-form lexical cross-reference for speaking and explaining; historical senses are outside this beginner activity."
+        },
+        {
+          "id": "jiang",
+          "title": "Ministry of Education: 講",
+          "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=5919&la=0&powerMode=0",
+          "accessed": "2026-11-23",
+          "scope": "Traditional-form lexical cross-reference for speaking, stories and explanation."
+        },
+        {
+          "id": "tan",
+          "title": "Ministry of Education: 談",
+          "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=2549&la=0&powerMode=0",
+          "accessed": "2026-11-23",
+          "scope": "Traditional-form lexical cross-reference for talking and discussion."
+        }
+      ],
+      "review": {
+        "acceptance": "pending",
+        "reviewer": null,
+        "date": null,
+        "contentSha256": null,
+        "evidence": null
+      }
+    },
+    {
+      "slug": "lai-qu-chinese-direction",
+      "title": "来 or 去? Follow the Viewpoint in Chinese",
+      "description": "Choose come or go by locating the speaker, then practise invitations, returns and simple direction phrases with scene-based answers.",
+      "category": "culture",
+      "status": "draft",
+      "author": {
+        "name": "Codex",
+        "kind": "ai"
+      },
+      "created": "2026-11-23",
+      "modified": "2026-11-23",
+      "published": null,
+      "characterIds": [
+        "char:6765",
+        "char:53bb",
+        "char:56de"
+      ],
+      "deck": "hsk-2-2015-level-1-derived-character",
+      "lead": "Choose come or go by locating the speaker, then practise invitations, returns and simple direction phrases with scene-based answers.",
+      "sections": [
+        {
+          "heading": "Put the speaker on the map first",
+          "paragraphs": [
+            "Draw a home and a café on a sheet of paper. Put a small marker at the café to represent a speaker inviting a friend there. 来, lái, is the useful starting choice for movement toward that center. Now move the speaker to the home and describe leaving for the café. 去, qù, becomes the useful starting choice. The destination has not changed; the relationship between the movement and the speaker has.",
+            "This is a simple model for learning “come” and “go,” not a rule that explains every conversation. Speakers can adopt another person's viewpoint or treat an agreed meeting place as the center. Begin with scenes that state the speaker's location explicitly. Once you can explain those, examine less literal examples with a teacher instead of guessing from an English translation alone."
+          ]
+        },
+        {
+          "heading": "An invitation uses a shared center",
+          "paragraphs": [
+            "A host is at home and invites a friend: 请来我家喝茶。Qǐng lái wǒ jiā hē chá. “Please come to my home for tea.” 来 presents the friend's movement toward the host's place. 喝茶 supplies the purpose of the visit. Read the invitation as a complete expression, then point to the place where the host is waiting.",
+            "Now imagine the friend describing the plan while still at a different home: 我去朋友家喝茶。Wǒ qù péngyou jiā hē chá. “I am going to a friend's home for tea.” The event can be the same visit. The person describing it and the chosen viewpoint differ. This pair is more useful than a rule based only on whether the grammatical subject is 我 or 你."
+          ]
+        },
+        {
+          "heading": "A destination does not choose the verb by itself",
+          "paragraphs": [
+            "他明天来学校。Tā míngtiān lái xuéxiào. “He is coming to school tomorrow.” Picture a teacher speaking at school. Compare 他明天去学校, Tā míngtiān qù xuéxiào, “He is going to school tomorrow,” said while describing his trip from elsewhere. School is the destination in both. A place name alone cannot decide which verb describes the journey.",
+            "明天 tells you that these examples concern tomorrow. 来 and 去 are direction words here, not future-tense markers. If the question is when the movement happens, look for time expressions and the surrounding conversation. If the question is which viewpoint is being used, identify the center. Keeping those questions separate prevents a direction choice from becoming a mistaken rule about time."
+          ]
+        },
+        {
+          "heading": "回 adds returning; 来 and 去 add a viewpoint",
+          "paragraphs": [
+            "A person waiting at home asks 你什么时候回来？Nǐ shénme shíhou huílái? “When are you coming back?” 回 contributes the idea of returning. 来 presents that return toward the center of the conversation. You can use the scene to remember the whole word 回来 rather than treating it as an arbitrary two-character spelling.",
+            "Someone away from home says 我明天回去。Wǒ míngtiān huíqù. “I am going back tomorrow.” 回 still expresses returning, while 去 presents movement away from the current center. Sketch both scenes and mark who is speaking. Do not learn 回来 as the only possible translation of “return,” because the viewpoint can make 回去 a better choice."
+          ]
+        },
+        {
+          "heading": "Add an inside or outside direction carefully",
+          "paragraphs": [
+            "For a clear doorway scene, imagine a speaker inside a room inviting another person in: 请进来。Qǐng jìnlái. “Please come in.” 进 supplies the inward direction and 来 relates it to the speaker inside. With a speaker outside inviting someone out toward them, 出来, chūlái, is a useful starting expression for “come out.”",
+            "Move the speaker outside while someone enters the room away from them: 进去, jìnqù, describes “go in.” Move the speaker inside while someone leaves: 出去, chūqù, describes “go out.” Use four drawings before adding people, objects and more complex sentence patterns. This activity isolates the direction contrast; it does not attempt to teach all the possible placements of an object in a directional-complement sentence."
+          ]
+        },
+        {
+          "heading": "Recognize uses that do not describe a walk",
+          "paragraphs": [
+            "我来帮你。Wǒ lái bāng nǐ. “Let me help you.” 来 can introduce taking on an action, so this offer need not describe physically approaching the other person. If you draw an arrow for every occurrence of 来, this sentence will be puzzling. First check whether the expression describes travel or organizes an action in the conversation.",
+            "Learn 未来, wèilái, “future,” and 来自, láizì, “come from” or “originate from,” as whole words. Their meanings cannot be recovered reliably by substituting “come” for each 来. Similarly, 去年, qùnián, means “last year.” It is a time expression, not an instruction to travel somewhere. These examples show why a character meaning is a starting clue rather than a universal translation."
+          ]
+        },
+        {
+          "heading": "Three scene checks with explanations",
+          "paragraphs": [
+            "First, you are at home inviting a friend over. Use 来 in 请来我家 because your home is the invitation's center. Second, you are leaving home for school. Use 去 in 我去学校 because you are describing movement away toward another place. Third, you are waiting inside a room and invite someone in. Use 进来: inward movement toward the speaker inside.",
+            "For each answer, explain the location before saying the verb. Then move the speaker marker and see whether your expression changes. If you can only recall an English label, return to one pair of drawings. A correct answer with a clear scene is more useful than quickly guessing four isolated compounds.",
+            "The linked 来, 去 and 回 pages provide character practice. The related HSK 2.0 Level 1 set is a broader collection of characters from that vocabulary list; it is not a dedicated direction lesson or a claim that every expression here belongs to Level 1. All examples and scene activities in this article are original teaching material, rather than quotations from a traveler or a corpus."
+          ]
+        }
+      ],
+      "references": [
+        {
+          "id": "cedict",
+          "title": "CC-CEDICT contributors / MDBG",
+          "url": "https://www.mdbg.net/chinese/dictionary?page=cedict",
+          "accessed": "2026-11-23",
+          "scope": "Readings and lexical senses in the site’s locked snapshot; examples and learning activities are original HanziFun material."
+        },
+        {
+          "id": "lai",
+          "title": "Ministry of Education concise dictionary: 來",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=13269&la=0&powerMode=0",
+          "accessed": "2026-11-23",
+          "scope": "Traditional-form reference for movement toward here and non-movement uses."
+        },
+        {
+          "id": "qu",
+          "title": "Ministry of Education concise dictionary: 去",
+          "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=25953",
+          "accessed": "2026-11-23",
+          "scope": "Reference for movement elsewhere, contrast with 來 and past-time uses."
+        }
+      ],
+      "review": {
+        "acceptance": "pending",
+        "reviewer": null,
+        "date": null,
+        "contentSha256": null,
+        "evidence": null
+      }
+    },
+    {
+      "slug": "year-of-the-goat-2027",
+      "title": "Year of the Goat 2027: Dates, Meaning, and Goat vs Sheep",
+      "h1": "Year of the Goat 2027: Dates, Meaning, and Goat vs Sheep",
+      "description": "Learn when the Year of the Goat 2027 begins and ends, why sheep and goat share a zodiac label, and how to check your animal and year-stem element.",
+      "category": "culture",
+      "status": "published",
+      "layout": "tool-guide",
+      "author": {
+        "name": "HanziFun",
+        "kind": "organization"
+      },
+      "created": "2026-11-26",
+      "modified": "2026-11-27",
+      "published": "2026-11-27",
+      "characterIds": [],
+      "deck": null,
+      "lead": "The Fire Goat year begins on 6 February 2027. Explore its dates, the character 羊, and the calendar behind the animal.",
+      "sections": [],
+      "image": {
+        "src": "/site-assets/blog/tool-guides/goat-2027.svg",
+        "alt": "Goat and sheep illustration beside the 6 February 2027 Lunar New Year boundary."
+      },
+      "references": [
+        {
+          "id": "hko-conversion",
+          "title": "Hong Kong Observatory calendar conversion tables",
+          "url": "https://www.hko.gov.hk/en/gts/time/conversion.htm",
+          "accessed": "2026-11-26",
+          "scope": "Gregorian–lunar conversion and year boundaries."
+        },
+        {
+          "id": "hko-stems",
+          "title": "Heavenly Stems and Earthly Branches",
+          "url": "https://www.hko.gov.hk/en/gts/time/stemsandbranches.htm",
+          "accessed": "2026-11-26",
+          "scope": "The ten stems, twelve branches, sixty-year cycle and Eight Characters."
+        },
+        {
+          "id": "hko-2027",
+          "title": "2027 Gregorian–lunar calendar",
+          "url": "https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027c.txt",
+          "accessed": "2026-11-26",
+          "scope": "Exact Lunar New Year dates."
+        },
+        {
+          "id": "hko-2028",
+          "title": "2028 Gregorian–lunar calendar",
+          "url": "https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028c.txt",
+          "accessed": "2026-11-26",
+          "scope": "Exact Lunar New Year dates."
+        },
+        {
+          "id": "hko-convention",
+          "title": "Hong Kong Observatory: What year is it today?",
+          "url": "https://www.hko.gov.hk/en/education/astronomy-and-time/time-service/00506-what-year-is-it-today.html",
+          "accessed": "2026-11-26",
+          "scope": "Lunar New Year and Spring Commences as different Gan-Zhi conventions."
+        },
+        {
+          "id": "smithsonian-stems",
+          "title": "D. C. Graham: Folk Religion in Southwest China (Smithsonian)",
+          "url": "https://repository.si.edu/server/api/core/bitstreams/dca64090-9680-44f9-8637-eed5f7fb7888/content",
+          "accessed": "2026-11-26",
+          "scope": "Historical table pairing the ten stems with five elements; used only for cultural classification."
+        },
+        {
+          "id": "smithsonian-goat",
+          "title": "Smithsonian: 2027 Year of the Goat",
+          "url": "https://www.si.edu/spotlight/lunar-year-goat",
+          "accessed": "2026-11-26",
+          "scope": "Fire Goat or Ram terminology and the 6 February start."
+        }
+      ],
+      "review": {
+        "acceptance": "approved",
+        "reviewer": "Owner",
+        "date": "2026-11-27",
+        "contentSha256": "31101b0eb8992ac6eadf5977ccf4a4657e30738c96c7915821f5ef11bc0ce899",
+        "evidence": "docs/hanzifun-rebuild/releases/character-tools-release-2026-11-27/OWNER-AUTHORIZATION.md"
+      }
+    },
+    {
+      "slug": "chinese-zodiac-elements",
+      "title": "Chinese Zodiac Elements: Wood, Fire, Earth, Metal, and Water",
+      "h1": "Chinese Zodiac Elements: Wood, Fire, Earth, Metal, and Water",
+      "description": "Understand the five Chinese zodiac elements, read the year-stem chart, and see how stems and animals combine in a sixty-year calendar cycle.",
+      "category": "culture",
+      "status": "published",
+      "layout": "tool-guide",
+      "author": {
+        "name": "HanziFun",
+        "kind": "organization"
+      },
+      "created": "2026-11-26",
+      "modified": "2026-11-27",
+      "published": "2026-11-27",
+      "characterIds": [],
+      "deck": null,
+      "lead": "Five familiar words, one repeating calendar: learn how Wood, Fire, Earth, Metal and Water connect to a year’s stem.",
+      "sections": [],
+      "image": {
+        "src": "/site-assets/blog/tool-guides/zodiac-elements.svg",
+        "alt": "The five phases with labelled arrows showing Wood, Fire, Earth, Metal and Water in the generating cycle."
+      },
+      "references": [
+        {
+          "id": "hko-conversion",
+          "title": "Hong Kong Observatory calendar conversion tables",
+          "url": "https://www.hko.gov.hk/en/gts/time/conversion.htm",
+          "accessed": "2026-11-26",
+          "scope": "Gregorian–lunar conversion and year boundaries."
+        },
+        {
+          "id": "hko-stems",
+          "title": "Heavenly Stems and Earthly Branches",
+          "url": "https://www.hko.gov.hk/en/gts/time/stemsandbranches.htm",
+          "accessed": "2026-11-26",
+          "scope": "The ten stems, twelve branches, sixty-year cycle and Eight Characters."
+        },
+        {
+          "id": "hko-convention",
+          "title": "Hong Kong Observatory: What year is it today?",
+          "url": "https://www.hko.gov.hk/en/education/astronomy-and-time/time-service/00506-what-year-is-it-today.html",
+          "accessed": "2026-11-26",
+          "scope": "Lunar New Year and Spring Commences as different Gan-Zhi conventions."
+        },
+        {
+          "id": "smithsonian-stems",
+          "title": "D. C. Graham: Folk Religion in Southwest China (Smithsonian)",
+          "url": "https://repository.si.edu/server/api/core/bitstreams/dca64090-9680-44f9-8637-eed5f7fb7888/content",
+          "accessed": "2026-11-26",
+          "scope": "Historical table pairing the ten stems with five elements; used only for cultural classification."
+        },
+        {
+          "id": "fltrp-generating",
+          "title": "Key Concepts in Chinese Thought and Culture: the generating cycle",
+          "url": "https://www.chinesethought.cn/EN/shuyu_show.aspx?shuyu_id=4148",
+          "accessed": "2026-11-26",
+          "scope": "The traditional Wood–Fire–Earth–Metal–Water generating sequence."
+        }
+      ],
+      "review": {
+        "acceptance": "approved",
+        "reviewer": "Owner",
+        "date": "2026-11-27",
+        "contentSha256": "827c0bfd2bb15dcc7e0d61f48decfa782700c712185d59c04e1d7492d1cb53de",
+        "evidence": "docs/hanzifun-rebuild/releases/character-tools-release-2026-11-27/OWNER-AUTHORIZATION.md"
+      }
+    },
+    {
+      "slug": "how-to-find-your-chinese-zodiac-element",
+      "title": "How to Find Your Chinese Zodiac Animal and Element",
+      "h1": "How to Find Your Chinese Zodiac Animal and Element",
+      "description": "Find your Chinese zodiac animal and element from a full birth date. Check Lunar New Year boundaries, read the year stem, and try a real calculator example.",
+      "category": "culture",
+      "status": "published",
+      "layout": "tool-guide",
+      "author": {
+        "name": "HanziFun",
+        "kind": "organization"
+      },
+      "created": "2026-11-26",
+      "modified": "2026-11-27",
+      "published": "2026-11-27",
+      "characterIds": [],
+      "deck": null,
+      "lead": "Start with a date, check the year boundary, and read the two characters that reveal an animal and a year-stem element.",
+      "sections": [],
+      "image": {
+        "src": "/site-assets/blog/tool-guides/find-zodiac.svg",
+        "alt": "A full date leads through the Lunar New Year boundary to the stem and branch in 丙午, Fire Horse."
+      },
+      "references": [
+        {
+          "id": "hko-conversion",
+          "title": "Hong Kong Observatory calendar conversion tables",
+          "url": "https://www.hko.gov.hk/en/gts/time/conversion.htm",
+          "accessed": "2026-11-26",
+          "scope": "Gregorian–lunar conversion and year boundaries."
+        },
+        {
+          "id": "hko-stems",
+          "title": "Heavenly Stems and Earthly Branches",
+          "url": "https://www.hko.gov.hk/en/gts/time/stemsandbranches.htm",
+          "accessed": "2026-11-26",
+          "scope": "The ten stems, twelve branches, sixty-year cycle and Eight Characters."
+        },
+        {
+          "id": "hko-2027",
+          "title": "2027 Gregorian–lunar calendar",
+          "url": "https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027c.txt",
+          "accessed": "2026-11-26",
+          "scope": "Exact Lunar New Year dates."
+        },
+        {
+          "id": "hko-2028",
+          "title": "2028 Gregorian–lunar calendar",
+          "url": "https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028c.txt",
+          "accessed": "2026-11-26",
+          "scope": "Exact Lunar New Year dates."
+        },
+        {
+          "id": "hko-convention",
+          "title": "Hong Kong Observatory: What year is it today?",
+          "url": "https://www.hko.gov.hk/en/education/astronomy-and-time/time-service/00506-what-year-is-it-today.html",
+          "accessed": "2026-11-26",
+          "scope": "Lunar New Year and Spring Commences as different Gan-Zhi conventions."
+        },
+        {
+          "id": "smithsonian-stems",
+          "title": "D. C. Graham: Folk Religion in Southwest China (Smithsonian)",
+          "url": "https://repository.si.edu/server/api/core/bitstreams/dca64090-9680-44f9-8637-eed5f7fb7888/content",
+          "accessed": "2026-11-26",
+          "scope": "Historical table pairing the ten stems with five elements; used only for cultural classification."
+        }
+      ],
+      "review": {
+        "acceptance": "approved",
+        "reviewer": "Owner",
+        "date": "2026-11-27",
+        "contentSha256": "f34bf05a2b91a8796538cbac4f72d81c6a34d54fd2c02fe16113fc9ef00df854",
+        "evidence": "docs/hanzifun-rebuild/releases/character-tools-release-2026-11-27/OWNER-AUTHORIZATION.md"
+      }
+    },
+    {
+      "slug": "chinese-name-meaning",
+      "title": "Chinese Name Meaning: How to Read the Characters in a Name",
+      "h1": "Chinese Name Meaning: How to Read the Characters in a Name",
+      "description": "Explore Chinese name meaning through characters, pinyin, surnames and given names. Read 林安 step by step and try the Chinese name character explorer.",
+      "category": "culture",
+      "status": "published",
+      "layout": "tool-guide",
+      "author": {
+        "name": "HanziFun",
+        "kind": "organization"
+      },
+      "created": "2026-11-26",
+      "modified": "2026-11-27",
+      "published": "2026-11-27",
+      "characterIds": [],
+      "deck": null,
+      "lead": "A Chinese name has written characters, a spoken form and a personal story. Learn which parts a dictionary can help you read.",
+      "sections": [],
+      "image": {
+        "src": "/site-assets/blog/tool-guides/name-meaning.svg",
+        "alt": "林安 separated into family name 林, Lin, and given name 安, An, with pronunciation, dictionary sense and personal intention as distinct layers."
+      },
+      "references": [
+        {
+          "id": "openlearn-names",
+          "title": "Open University: Introducing oneself",
+          "url": "https://www.open.edu/openlearn/languages/beginners-chinese-taster-course/content-section-5",
+          "accessed": "2026-11-26",
+          "scope": "Chinese name order, typical lengths and approaches to foreign names."
+        },
+        {
+          "id": "dictionary-attribution",
+          "title": "MDBG Chinese dictionary and CC-CEDICT",
+          "url": "https://www.mdbg.net/chinese/dictionary?page=cedict",
+          "accessed": "2026-11-26",
+          "scope": "Lexical data source; this site uses its locked, credited snapshot."
+        }
+      ],
+      "review": {
+        "acceptance": "approved",
+        "reviewer": "Owner",
+        "date": "2026-11-27",
+        "contentSha256": "1524551ec18694f1720f9847d165f28ac2272e04b727b0d6606a4d2b5a2490fe",
+        "evidence": "docs/hanzifun-rebuild/releases/character-tools-release-2026-11-27/OWNER-AUTHORIZATION.md"
+      }
     }
   ]
 }

@@ -1,0 +1,1365 @@
+{
+  "date": "2026-11-27T02:54:13.540Z",
+  "surface": "Isolated local Chrome checks for the 23 depth pages; no production or acoustic-listening claim",
+  "layouts": [
+    {
+      "route": "/dictionary/%E7%88%B1/",
+      "width": 360,
+      "overflow": false,
+      "title": "爱 (ài): to love; to like",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E7%88%B1/",
+      "width": 390,
+      "overflow": false,
+      "title": "爱 (ài): to love; to like",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E7%88%B1/",
+      "width": 768,
+      "overflow": false,
+      "title": "爱 (ài): to love; to like",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E7%88%B1/",
+      "width": 1440,
+      "overflow": false,
+      "title": "爱 (ài): to love; to like",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E5%A5%BD/",
+      "width": 360,
+      "overflow": false,
+      "title": "好 (hǎo): good; fine; well",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E5%A5%BD/",
+      "width": 390,
+      "overflow": false,
+      "title": "好 (hǎo): good; fine; well",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E5%A5%BD/",
+      "width": 768,
+      "overflow": false,
+      "title": "好 (hǎo): good; fine; well",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E5%A5%BD/",
+      "width": 1440,
+      "overflow": false,
+      "title": "好 (hǎo): good; fine; well",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E4%BA%BA/",
+      "width": 360,
+      "overflow": false,
+      "title": "人 (rén): person; people; human",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E4%BA%BA/",
+      "width": 390,
+      "overflow": false,
+      "title": "人 (rén): person; people; human",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E4%BA%BA/",
+      "width": 768,
+      "overflow": false,
+      "title": "人 (rén): person; people; human",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E4%BA%BA/",
+      "width": 1440,
+      "overflow": false,
+      "title": "人 (rén): person; people; human",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E6%B0%B4/",
+      "width": 360,
+      "overflow": false,
+      "title": "水 (shuǐ): water",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E6%B0%B4/",
+      "width": 390,
+      "overflow": false,
+      "title": "水 (shuǐ): water",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E6%B0%B4/",
+      "width": 768,
+      "overflow": false,
+      "title": "水 (shuǐ): water",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E6%B0%B4/",
+      "width": 1440,
+      "overflow": false,
+      "title": "水 (shuǐ): water",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E7%81%AB/",
+      "width": 360,
+      "overflow": false,
+      "title": "火 (huǒ): fire",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E7%81%AB/",
+      "width": 390,
+      "overflow": false,
+      "title": "火 (huǒ): fire",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E7%81%AB/",
+      "width": 768,
+      "overflow": false,
+      "title": "火 (huǒ): fire",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E7%81%AB/",
+      "width": 1440,
+      "overflow": false,
+      "title": "火 (huǒ): fire",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E6%9C%A8/",
+      "width": 360,
+      "overflow": false,
+      "title": "木 (mù): tree; wood",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E6%9C%A8/",
+      "width": 390,
+      "overflow": false,
+      "title": "木 (mù): tree; wood",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E6%9C%A8/",
+      "width": 768,
+      "overflow": false,
+      "title": "木 (mù): tree; wood",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E6%9C%A8/",
+      "width": 1440,
+      "overflow": false,
+      "title": "木 (mù): tree; wood",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E5%B1%B1/",
+      "width": 360,
+      "overflow": false,
+      "title": "山 (shān): mountain",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E5%B1%B1/",
+      "width": 390,
+      "overflow": false,
+      "title": "山 (shān): mountain",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E5%B1%B1/",
+      "width": 768,
+      "overflow": false,
+      "title": "山 (shān): mountain",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E5%B1%B1/",
+      "width": 1440,
+      "overflow": false,
+      "title": "山 (shān): mountain",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E6%9C%88/",
+      "width": 360,
+      "overflow": false,
+      "title": "月 (yuè): moon; month",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E6%9C%88/",
+      "width": 390,
+      "overflow": false,
+      "title": "月 (yuè): moon; month",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E6%9C%88/",
+      "width": 768,
+      "overflow": false,
+      "title": "月 (yuè): moon; month",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E6%9C%88/",
+      "width": 1440,
+      "overflow": false,
+      "title": "月 (yuè): moon; month",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E6%97%A5/",
+      "width": 360,
+      "overflow": false,
+      "title": "日 (rì): sun; day; date",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E6%97%A5/",
+      "width": 390,
+      "overflow": false,
+      "title": "日 (rì): sun; day; date",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E6%97%A5/",
+      "width": 768,
+      "overflow": false,
+      "title": "日 (rì): sun; day; date",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E6%97%A5/",
+      "width": 1440,
+      "overflow": false,
+      "title": "日 (rì): sun; day; date",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E5%AD%A6/",
+      "width": 360,
+      "overflow": false,
+      "title": "学 (xué): to study; to learn",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E5%AD%A6/",
+      "width": 390,
+      "overflow": false,
+      "title": "学 (xué): to study; to learn",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E5%AD%A6/",
+      "width": 768,
+      "overflow": false,
+      "title": "学 (xué): to study; to learn",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E5%AD%A6/",
+      "width": 1440,
+      "overflow": false,
+      "title": "学 (xué): to study; to learn",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E8%AF%B4/",
+      "width": 360,
+      "overflow": false,
+      "title": "说 (shuō): speak; say",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E8%AF%B4/",
+      "width": 390,
+      "overflow": false,
+      "title": "说 (shuō): speak; say",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E8%AF%B4/",
+      "width": 768,
+      "overflow": false,
+      "title": "说 (shuō): speak; say",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E8%AF%B4/",
+      "width": 1440,
+      "overflow": false,
+      "title": "说 (shuō): speak; say",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E5%85%88/",
+      "width": 360,
+      "overflow": false,
+      "title": "先 (xiān): first; before; Mr. (in 先生)",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E5%85%88/",
+      "width": 390,
+      "overflow": false,
+      "title": "先 (xiān): first; before; Mr. (in 先生)",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E5%85%88/",
+      "width": 768,
+      "overflow": false,
+      "title": "先 (xiān): first; before; Mr. (in 先生)",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E5%85%88/",
+      "width": 1440,
+      "overflow": false,
+      "title": "先 (xiān): first; before; Mr. (in 先生)",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E6%9D%A5/",
+      "width": 360,
+      "overflow": false,
+      "title": "来 (lái): to come; to arrive",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E6%9D%A5/",
+      "width": 390,
+      "overflow": false,
+      "title": "来 (lái): to come; to arrive",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E6%9D%A5/",
+      "width": 768,
+      "overflow": false,
+      "title": "来 (lái): to come; to arrive",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E6%9D%A5/",
+      "width": 1440,
+      "overflow": false,
+      "title": "来 (lái): to come; to arrive",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E5%8A%9B/",
+      "width": 360,
+      "overflow": false,
+      "title": "力 (lì): strength",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E5%8A%9B/",
+      "width": 390,
+      "overflow": false,
+      "title": "力 (lì): strength",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E5%8A%9B/",
+      "width": 768,
+      "overflow": false,
+      "title": "力 (lì): strength",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E5%8A%9B/",
+      "width": 1440,
+      "overflow": false,
+      "title": "力 (lì): strength",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E5%AE%89/",
+      "width": 360,
+      "overflow": false,
+      "title": "安 (ān): peaceful; safe",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E5%AE%89/",
+      "width": 390,
+      "overflow": false,
+      "title": "安 (ān): peaceful; safe",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E5%AE%89/",
+      "width": 768,
+      "overflow": false,
+      "title": "安 (ān): peaceful; safe",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E5%AE%89/",
+      "width": 1440,
+      "overflow": false,
+      "title": "安 (ān): peaceful; safe",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E5%AE%B6/",
+      "width": 360,
+      "overflow": false,
+      "title": "家 (jiā): home; family; house",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E5%AE%B6/",
+      "width": 390,
+      "overflow": false,
+      "title": "家 (jiā): home; family; house",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E5%AE%B6/",
+      "width": 768,
+      "overflow": false,
+      "title": "家 (jiā): home; family; house",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E5%AE%B6/",
+      "width": 1440,
+      "overflow": false,
+      "title": "家 (jiā): home; family; house",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E5%A5%B3/",
+      "width": 360,
+      "overflow": false,
+      "title": "女 (nǚ): female; woman",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E5%A5%B3/",
+      "width": 390,
+      "overflow": false,
+      "title": "女 (nǚ): female; woman",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E5%A5%B3/",
+      "width": 768,
+      "overflow": false,
+      "title": "女 (nǚ): female; woman",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E5%A5%B3/",
+      "width": 1440,
+      "overflow": false,
+      "title": "女 (nǚ): female; woman",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E8%8C%B6/",
+      "width": 360,
+      "overflow": false,
+      "title": "茶 (chá): tea",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E8%8C%B6/",
+      "width": 390,
+      "overflow": false,
+      "title": "茶 (chá): tea",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E8%8C%B6/",
+      "width": 768,
+      "overflow": false,
+      "title": "茶 (chá): tea",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E8%8C%B6/",
+      "width": 1440,
+      "overflow": false,
+      "title": "茶 (chá): tea",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E5%8F%8B/",
+      "width": 360,
+      "overflow": false,
+      "title": "友 (yǒu): friend; companion",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E5%8F%8B/",
+      "width": 390,
+      "overflow": false,
+      "title": "友 (yǒu): friend; companion",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E5%8F%8B/",
+      "width": 768,
+      "overflow": false,
+      "title": "友 (yǒu): friend; companion",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E5%8F%8B/",
+      "width": 1440,
+      "overflow": false,
+      "title": "友 (yǒu): friend; companion",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E5%A4%A7/",
+      "width": 360,
+      "overflow": false,
+      "title": "大 (dà): big; large; great",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E5%A4%A7/",
+      "width": 390,
+      "overflow": false,
+      "title": "大 (dà): big; large; great",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E5%A4%A7/",
+      "width": 768,
+      "overflow": false,
+      "title": "大 (dà): big; large; great",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E5%A4%A7/",
+      "width": 1440,
+      "overflow": false,
+      "title": "大 (dà): big; large; great",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E4%B9%A6/",
+      "width": 360,
+      "overflow": false,
+      "title": "书 (shū): book; letter; to write",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E4%B9%A6/",
+      "width": 390,
+      "overflow": false,
+      "title": "书 (shū): book; letter; to write",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E4%B9%A6/",
+      "width": 768,
+      "overflow": false,
+      "title": "书 (shū): book; letter; to write",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E4%B9%A6/",
+      "width": 1440,
+      "overflow": false,
+      "title": "书 (shū): book; letter; to write",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E9%92%B1/",
+      "width": 360,
+      "overflow": false,
+      "title": "钱 (qián): money",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E9%92%B1/",
+      "width": 390,
+      "overflow": false,
+      "title": "钱 (qián): money",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E9%92%B1/",
+      "width": 768,
+      "overflow": false,
+      "title": "钱 (qián): money",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E9%92%B1/",
+      "width": 1440,
+      "overflow": false,
+      "title": "钱 (qián): money",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E5%A4%A9/",
+      "width": 360,
+      "overflow": false,
+      "title": "天 (tiān): sky; day; heaven",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E5%A4%A9/",
+      "width": 390,
+      "overflow": false,
+      "title": "天 (tiān): sky; day; heaven",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E5%A4%A9/",
+      "width": 768,
+      "overflow": false,
+      "title": "天 (tiān): sky; day; heaven",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    },
+    {
+      "route": "/dictionary/%E5%A4%A9/",
+      "width": 1440,
+      "overflow": false,
+      "title": "天 (tiān): sky; day; heaven",
+      "gaps": [
+        49,
+        49,
+        49,
+        49
+      ]
+    }
+  ],
+  "axe": [
+    {
+      "route": "/dictionary/%E7%88%B1/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E7%88%B1/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E5%A5%BD/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E5%A5%BD/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E4%BA%BA/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E4%BA%BA/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E6%B0%B4/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E6%B0%B4/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E7%81%AB/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E7%81%AB/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E6%9C%A8/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E6%9C%A8/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E5%B1%B1/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E5%B1%B1/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E6%9C%88/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E6%9C%88/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E6%97%A5/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E6%97%A5/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E5%AD%A6/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E5%AD%A6/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E8%AF%B4/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E8%AF%B4/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E5%85%88/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E5%85%88/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E6%9D%A5/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E6%9D%A5/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E5%8A%9B/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E5%8A%9B/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E5%AE%89/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E5%AE%89/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E5%AE%B6/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E5%AE%B6/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E5%A5%B3/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E5%A5%B3/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E8%8C%B6/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E8%8C%B6/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E5%8F%8B/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E5%8F%8B/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E5%A4%A7/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E5%A4%A7/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E4%B9%A6/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E4%B9%A6/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E9%92%B1/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E9%92%B1/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E5%A4%A9/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/dictionary/%E5%A4%A9/",
+      "width": 1440,
+      "violations": []
+    }
+  ],
+  "checks": [
+    "23 routes HTTP 200; 92 layouts; visible H1 equals title; memory WebP follows the story; odd/even text is wider; phone is one column; H3 gap is 40–80px; 46 axe scans; keyboard quiz",
+    "All 23 pages keep the heading, eight contexts, memory image and native answer without JavaScript",
+    "184 word/sentence buttons dispatch the exact Chinese text to a synthetic Mandarin API; no acoustic approval inferred",
+    "力 keeps save, refresh persistence and saved-character discovery",
+    "说 keeps the existing stroke-order control"
+  ],
+  "pageErrors": [],
+  "screenshots": [
+    "ai-story-390.png",
+    "ai-guide-390.png",
+    "ai-story-1440.png",
+    "ai-guide-1440.png",
+    "hao-story-390.png",
+    "hao-guide-390.png",
+    "hao-story-1440.png",
+    "hao-guide-1440.png",
+    "cha-story-390.png",
+    "cha-guide-390.png",
+    "cha-story-1440.png",
+    "cha-guide-1440.png"
+  ],
+  "browser": "158.0.8127.37"
+}

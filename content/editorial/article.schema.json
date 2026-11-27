@@ -244,7 +244,8 @@
           },
           "layout": {
             "enum": [
-              "city-name"
+              "city-name",
+              "tool-guide"
             ]
           },
           "h1": {
@@ -290,17 +291,55 @@
               }
             },
             "else": {
-              "properties": {
-                "characterIds": {
-                  "minItems": 3,
-                  "type": "array"
-                },
-                "sections": {
-                  "minItems": 4,
-                  "type": "array"
-                },
-                "deck": {
-                  "type": "string"
+              "if": {
+                "required": [
+                  "layout"
+                ],
+                "properties": {
+                  "layout": {
+                    "const": "tool-guide"
+                  }
+                }
+              },
+              "then": {
+                "required": [
+                  "h1",
+                  "image"
+                ],
+                "properties": {
+                  "slug": {
+                    "enum": [
+                      "year-of-the-goat-2027",
+                      "chinese-zodiac-elements",
+                      "how-to-find-your-chinese-zodiac-element",
+                      "chinese-name-meaning"
+                    ]
+                  },
+                  "deck": {
+                    "type": "null"
+                  },
+                  "sections": {
+                    "maxItems": 0,
+                    "type": "array"
+                  },
+                  "category": {
+                    "const": "culture"
+                  }
+                }
+              },
+              "else": {
+                "properties": {
+                  "characterIds": {
+                    "minItems": 3,
+                    "type": "array"
+                  },
+                  "sections": {
+                    "minItems": 4,
+                    "type": "array"
+                  },
+                  "deck": {
+                    "type": "string"
+                  }
                 }
               }
             }

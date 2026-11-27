@@ -1,5 +1,13 @@
 # HF-08｜公开页 SEO、性能与无障碍收口
 
+> Latest (2026-11-27): The 23 approved expanded character pages, including the title/memory-image/alternating-layout revision, are live in release `character-tools-release-2026-11-27`. Production pages passed 92 responsive layouts and 46 axe scans. See PROGRESS record 77 and the deployment receipt; GitHub push is still pending repository write access.
+
+> 2026-11-27：23页Title=可见H1（汉字/拼音/英义）、23记忆插图和交替图文修订本地完成。225/225、92布局/46axe及原学习功能通过；旧生产页/审批保全，待Owner审阅，未部署。见PROGRESS记录75及CHARACTER-VISUAL-REVIEW-2026-11-27.md。
+
+> 2026-11-26 单字页23页 Local Completed / PASS：按Owner要求原13页＋Chrome哥飞38词核验后实际Cursor并行10页。每页4组词／4例句／两图、996–1235英文词；218/218、92布局／46axe及原功能通过。生产3663文件全SHA与开工一致，Sitemap412及339批准不变。新稿仅local/staging，待Owner审阅，未commit/push/部署。见[审阅报告](../CHARACTER-DEPTH-REVIEW-2026-11-26.md)及PROGRESS记录73；后续先计划等确认。
+
+> 2026-11-23 AdSense第一批 Local Completed / PASS：Owner确认计划后完成四页扩写、两篇专题草稿、隐私补缺与18项站长自查；六页892–1056英文词。214/214、28布局/14axe通过，生产Sitemap412及原四页字节保持。新教学正文仅local/staging，未人工签收/commit/push/部署。见[本批审阅包](../ADSENSE-BATCH1-2026-11-23.md)、TASKS与PROGRESS记录72。后续每次整改先给计划等待确认，不沿用旧部署授权。
+
 > 2026-11-16最新发布：Owner确认首页三项修复并授权部署、Git push及文档；源码3755ed7已推送main，版本`450ea2bd-7d6d-448e-b58e-d6408010cd6d`，2026-11-16T00:21:12.192+08:00，100%流量。203/203、生产390+27及正式首页两次axe/FAQ/翻卡/无JS通过。见PROGRESS记录67与[发布回执](../releases/home-seo-release-2026-11-16/deployment.json)。下方本地未发布描述为历史。
 
 > 2026-11-15增量：Owner报告首页六图空alt、缺少社媒标签及Content Schema。已完成首页非空图片描述、Open Graph/Twitter Card和六问答FAQPage；203/203、全站构建/SEO及390/1440浏览器两次axe通过，仅首页HTML与审核清单变化。尚未commit/push/部署，见PROGRESS记录66及 `../evidence/home-seo-2026-11-15/`。

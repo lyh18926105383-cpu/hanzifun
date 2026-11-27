@@ -1,0 +1,1125 @@
+{
+  "schemaVersion": "hf-character-depth-v1",
+  "entries": [
+    {
+      "glyph": "力",
+      "readingNumeric": "li4",
+      "words": [
+        {
+          "word": "力量",
+          "pinyin": "lìliang",
+          "meaning": "strength or capacity as a whole word",
+          "note": "This names strength or capacity. The second syllable is commonly unstressed in the dictionary form lìliang; the target 力 remains fourth-tone lì."
+        },
+        {
+          "word": "努力",
+          "pinyin": "nǔlì",
+          "meaning": "to work hard or make an effort",
+          "note": "努力 names sustained trying, such as study or practice. It is not a measurement of physical force."
+        },
+        {
+          "word": "力气",
+          "pinyin": "lìqi",
+          "meaning": "bodily strength",
+          "note": "力气 is the strength in the body. The second syllable is neutral, so it does not carry a full fourth tone."
+        },
+        {
+          "word": "用力",
+          "pinyin": "yònglì",
+          "meaning": "to exert force",
+          "note": "用力 is the act of applying strength to something, such as a box, a lid, or a stuck window."
+        }
+      ],
+      "sentences": [
+        {
+          "sentence": "搬这个箱子要用力。",
+          "pinyin": "Bān zhège xiāngzi yào yònglì.",
+          "translation": "Moving this box takes real effort.",
+          "note": "Here 用力 is required by a physical task. The sentence would fail if 力 stood alone after 要."
+        },
+        {
+          "sentence": "她每天都在努力学中文。",
+          "pinyin": "Tā měitiān dōu zài nǔlì xué Zhōngwén.",
+          "translation": "She works hard at Chinese every day.",
+          "note": "努力 describes a repeated study habit. 天 in 每天 is unstressed, while 力 keeps the falling tone."
+        },
+        {
+          "sentence": "团队把每个人的力量合在一起。",
+          "pinyin": "Tuánduì bǎ měi gè rén de lìliang hé zài yìqǐ.",
+          "translation": "The team combines each person's strength.",
+          "note": "力量 here is shared capacity, not the push of one muscle. 一起 uses the changed tone yì before a third tone."
+        },
+        {
+          "sentence": "他病好了，可是还没有力气走路。",
+          "pinyin": "Tā bìng hǎo le, kěshì hái méiyǒu lìqi zǒulù.",
+          "translation": "He is over the illness, but he still has no strength to walk.",
+          "note": "力气 can be absent even after recovery. The neutral qi keeps the listener's attention on the falling lì."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Why 力 rarely stands in for strength",
+          "paragraphs": [
+            "The teaching reading on this page is lì, a clear fourth tone. Dictionary senses cluster around power, force, strength, ability, and strenuous effort. Those are related, but they are not one English word, and the bare character is a poor sentence on its own.",
+            "You do not point at a strong mover and say only 力. Speakers put the character inside a word that fixes the job: capacity, effort, bodily strength, or the act of pushing. A same-sounding surname exists and is not what the four words below are doing."
+          ]
+        },
+        {
+          "heading": "How the four words divide one idea",
+          "paragraphs": [
+            "力量 is the whole-word choice when English says strength or power as a supply. It can concern physical strength or the ability several people contribute together. Translating that idea with 力 alone drops the noun speakers expect.",
+            "努力 is trying over time: study, practice, or work done on purpose. 力气 is strength you can spend and run out of. 用力 is the moment that strength meets an object. If you swap the last two, a tired walker becomes someone who is merely pushing. English often uses strength for all three, so the one-word gloss on the character is only a label. Decide whether you need a noun for capacity, a verb for sustained trying, or a verb for a push before you choose."
+          ]
+        },
+        {
+          "heading": "A memory aid for the shape, not a history",
+          "paragraphs": [
+            "When the two strokes will not stay put, picture a bent arm leaning into a load. The short stroke can stand for the shoulder and the longer stroke for the downward push. Use that only as a memory aid.",
+            "The picture is not an origin story and not a rule for every character that contains the shape. 努力 is a habit of work, not a drawing of an arm. Recall the scene, then say the full word and its own meaning."
+          ]
+        },
+        {
+          "heading": "Errors that leave the word unfinished",
+          "paragraphs": [
+            "他很力 is not how you say that someone is strong. Use 很有力气 for a strong body, and keep 力量 for capacity. 努力 does not name a unit of force. It says the person is applying themselves. A surname can share the syllable lì, but a name on a form is not proof that the character works as a free noun. Keep personal names and force words in separate columns when you check a sentence.",
+            "The other slip is tone. A third-tone reading makes 力气 and 用力 hard to catch. In 力气 the second syllable is neutral, so the fall on lì is the tone you must land, and qi must not be stretched into a full fourth tone."
+          ]
+        },
+        {
+          "heading": "Sort four situations before you look back",
+          "paragraphs": [
+            "Match the situation rather than a pronoun. A stuck window calls for the apply-force word. A daily study plan calls for the effort word. A group pooling what each person can do calls for the capacity word. Someone who can sit up but cannot walk far is missing bodily strength.",
+            "Say the Chinese word for each case before you check the list. If two seem possible, ask whether you mean a supply, the act of using it, or the decision to keep trying. That question separates the four faster than one English gloss."
+          ]
+        }
+      ],
+      "comparison": {
+        "glyphs": [
+          "力",
+          "大"
+        ],
+        "heading": "Force is not the same claim as size",
+        "explanation": "力 contributes force, ability, or effort inside words such as 力量. 大, on its own page, is the reading dà and deals with size, degree, or growth. 很大 can mean very big, while 很有力气 means someone has bodily strength. A wide shape can be a memory picture for 大, but that picture is not a history and does not let 大 replace 力."
+      },
+      "quiz": {
+        "question": "After an illness, a person can sit up but cannot walk far. Which word names what is missing: 力量, 努力, 力气, or 用力?",
+        "answer": "力气. It is bodily strength that can run out. 力量 would stress capacity in general, 努力 would stress trying, and 用力 would stress the act of pushing."
+      },
+      "sources": [
+        {
+          "title": "Site dictionary sources and licenses",
+          "url": "/data-sources/",
+          "scope": "Readings and lexical senses; examples and explanations are original teaching material."
+        }
+      ]
+    },
+    {
+      "glyph": "安",
+      "readingNumeric": "an1",
+      "words": [
+        {
+          "word": "安全",
+          "pinyin": "ānquán",
+          "meaning": "safe, or safety",
+          "note": "安全 is about freedom from harm. A quiet room is not automatically 安全, and a safe road is not automatically quiet."
+        },
+        {
+          "word": "安静",
+          "pinyin": "ānjìng",
+          "meaning": "quiet",
+          "note": "安静 describes a low level of sound. It does not by itself say that a place is protected from danger."
+        },
+        {
+          "word": "平安",
+          "pinyin": "píng'ān",
+          "meaning": "safe and sound",
+          "note": "平安 is the safe-and-sound word used after travel or in a short report home. The apostrophe keeps an from merging into the previous syllable."
+        },
+        {
+          "word": "安心",
+          "pinyin": "ānxīn",
+          "meaning": "relieved, with the mind at ease",
+          "note": "安心 is a settled feeling after a worry is resolved. It is not the same claim as public safety or national peace."
+        }
+      ],
+      "sentences": [
+        {
+          "sentence": "这条马路晚上车多，过马路不太安全。",
+          "pinyin": "Zhè tiáo mǎlù wǎnshang chē duō, guò mǎlù bú tài ānquán.",
+          "translation": "This road is busy at night, so crossing it is not very safe.",
+          "note": "安全 here is a traffic judgment. 不 becomes bú before the fourth tone of 太, and 晚上 leaves the second syllable unstressed."
+        },
+        {
+          "sentence": "宝宝睡了，客厅要保持安静。",
+          "pinyin": "Bǎobao shuì le, kètīng yào bǎochí ānjìng.",
+          "translation": "The baby is asleep, so the living room needs to stay quiet.",
+          "note": "安静 is only about noise. The sentence does not say the room is free from every kind of harm."
+        },
+        {
+          "sentence": "他到家以后给妈妈报平安。",
+          "pinyin": "Tā dào jiā yǐhòu gěi māma bào píng'ān.",
+          "translation": "After he got home, he told his mom he was safe.",
+          "note": "报平安 is a fixed way to send a safe-and-sound message. 妈妈 has a neutral second syllable, and 安 stays first tone."
+        },
+        {
+          "sentence": "手术做完了，家人才安心。",
+          "pinyin": "Shǒushù zuò wán le, jiārén cái ānxīn.",
+          "translation": "Only after the operation was finished could the family relax.",
+          "note": "安心 starts when the worry ends. 才 marks that the feeling did not arrive earlier."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Which kind of settled does 安 mean?",
+          "paragraphs": [
+            "The page reading is ān, first tone. In learner vocabulary it gathers calm, safe, secure, and at ease. Those English words are neighbors, not copies of one another, so the character cannot translate every sentence that contains peace or safe.",
+            "和平 is the usual word when the topic is peace between groups or countries. 平安 is personal and often follows a journey. 安全 is protection from harm. 安静 is sound. 安心 is a mind that has stopped bracing. One symbol does not cover that whole map. A treaty headline needs 和平. A short message after landing needs 平安. A library rule about noise needs 安静. If you answer all three with the same English word peace, you have erased the choice the character is asking you to make."
+          ]
+        },
+        {
+          "heading": "Same character, different jobs in the four words",
+          "paragraphs": [
+            "On a road, 安全 answers whether you can cross without being hit. In a living room, 安静 answers whether the television is still too loud. You can have one without the other: a silent stairwell may still be dark and unsafe.",
+            "平安 travels well in messages home. 安心 needs a completed worry, such as news after surgery. If you learn only the gloss peaceful, all four will collapse into a mood word and the traffic sentence will sound vague."
+          ]
+        },
+        {
+          "heading": "A roof picture you may use, and then drop",
+          "paragraphs": [
+            "As a memory aid only, picture a roof over a room that has settled down. The cover can remind you of shelter, quiet, or a mind that is no longer scanning for trouble.",
+            "Do not promote that picture into a history, and do not read the lower part of the character as a claim about women. Other characters share strokes with 安 and still mean different things. The four words above are the evidence to trust."
+          ]
+        },
+        {
+          "heading": "Senses that do not belong in these examples",
+          "paragraphs": [
+            "The locked dictionary entry also records install or fit, as in 安装, plus a technical use as the ampere abbreviation, a surname, and several bound literary senses. None of the four sentences uses those jobs. Fitting a lock or a machine is the install sense, so a safety gloss would mistranslate it. The ampere reading is a unit label on equipment, not a mood and not a promise that a place is protected. Leave those senses parked until the sentence actually contains them.",
+            "A practical miss is to answer 这里很安静 with a comment about crime, or to translate a peace treaty with 安心. Check the noun next to 安 before you choose an English word. First tone should stay high and level, not fall like a fourth tone."
+          ]
+        },
+        {
+          "heading": "Name the worry before you pick the word",
+          "paragraphs": [
+            "Give yourself four prompts that are not the sample sentences. Night traffic, a sleeping baby, a text after a train ride, and a family waiting outside an operating room each need a different word.",
+            "Write the Chinese word, then a five-word reason: harm, noise, arrival, or relief. If the reason is a treaty or a ceasefire, stop and use 和平 instead of forcing one of these four."
+          ]
+        }
+      ],
+      "comparison": {
+        "glyphs": [
+          "安",
+          "家"
+        ],
+        "heading": "Safe is not the same word as home",
+        "explanation": "安 in 安全, 安静, 平安, and 安心 is about harm, noise, a safe arrival, or a settled mind. 家 is home, family, or household. You can reach home and still call the stairs unsafe, and a quiet room is not automatically a home. A shared-looking roof is only a memory picture, not an origin and not a reason to treat the two characters as one idea."
+      },
+      "quiz": {
+        "question": "A library is 安静. Does that sentence also say the building is 安全?",
+        "answer": "No. 安静 says the library is quiet. 安全 would be a separate claim about danger, such as the exit, the street, or the structure."
+      },
+      "sources": [
+        {
+          "title": "Site dictionary sources and licenses",
+          "url": "/data-sources/",
+          "scope": "Readings and lexical senses; examples and explanations are original teaching material."
+        }
+      ]
+    },
+    {
+      "glyph": "家",
+      "readingNumeric": "jia1",
+      "words": [
+        {
+          "word": "家人",
+          "pinyin": "jiārén",
+          "meaning": "family members",
+          "note": "家人 means the people in a family. It does not name the building, and it does not mean everyone in the room."
+        },
+        {
+          "word": "回家",
+          "pinyin": "huíjiā",
+          "meaning": "to go or come home",
+          "note": "回家 is a movement back to one's household. It is a verb phrase, not a noun you can put after 我的."
+        },
+        {
+          "word": "大家",
+          "pinyin": "dàjiā",
+          "meaning": "everyone",
+          "note": "The dictionary reading is dàjiā, with 家 on the first tone, for the sense everyone. It is not the phrase big family. A separate sense, great expert, uses the same tones and is told apart by context."
+        },
+        {
+          "word": "家乡",
+          "pinyin": "jiāxiāng",
+          "meaning": "hometown",
+          "note": "家乡 is the place you come from. It can be far from the apartment you return to tonight."
+        }
+      ],
+      "sentences": [
+        {
+          "sentence": "过年的时候，家人都回到老房子吃饭。",
+          "pinyin": "Guònián de shíhou, jiārén dōu huídào lǎo fángzi chīfàn.",
+          "translation": "At New Year, the family all go back to the old house for a meal.",
+          "note": "家人 are the people who travel back. 时候 has a neutral second syllable, and 房子 leaves 子 unstressed."
+        },
+        {
+          "sentence": "地铁停了，她只好走路回家。",
+          "pinyin": "Dìtiě tíng le, tā zhǐhǎo zǒulù huíjiā.",
+          "translation": "The subway stopped, so she had no choice but to walk home.",
+          "note": "回家 is the result of a transport problem. Citation tones are written on 只好; in speech the first of those two third tones moves toward a second tone."
+        },
+        {
+          "sentence": "老师请大家先把名字写在纸上。",
+          "pinyin": "Lǎoshī qǐng dàjiā xiān bǎ míngzi xiě zài zhǐ shàng.",
+          "translation": "The teacher asked everyone to write their names on the paper first.",
+          "note": "大家 means the whole class, not a large household. 家 stays first tone in dàjiā, matching the dictionary reading of the word."
+        },
+        {
+          "sentence": "他离开家乡十年了，今年第一次回去。",
+          "pinyin": "Tā líkāi jiāxiāng shí nián le, jīnnián dì-yī cì huíqù.",
+          "translation": "He has been away from his hometown for ten years and is going back for the first time this year.",
+          "note": "家乡 is the place he has been away from. 了 marks the ten years already spent away, and 回去 is the return still ahead. This is not the verb 回家 and not the people called 家人."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Home, household, or the people in it?",
+          "paragraphs": [
+            "The citation reading is jiā, first tone. On the published page the learner gloss is home, family, or house. Those three English nouns split apart as soon as you meet a real word, so the character is a stem more often than a full sentence.",
+            "家人 points at people. 回家 points at movement. 家乡 points at a place of origin. 大家, pronounced dàjiā, points at everyone present. If you gloss every example as home, the classroom sentence and the hometown sentence both go wrong. You can name the apartment with 家 and still need 回家 for the trip back to it. The people who eat there are 家人 even when they are not in the building. The town they grew up in can be 家乡 while tonight's bed is somewhere else."
+          ]
+        },
+        {
+          "heading": "Why 大家 does not mean a big family here",
+          "paragraphs": [
+            "大家 in these teaching lines means everyone, and the dictionary reading keeps both tones: dàjiā. 家 does not go neutral in this word. A different sense, great expert, shares that pronunciation and is separated by context, not by dropping the tone on 家.",
+            "The everyone word does not contain a size claim about a household, even though 大 sits in front of 家. Asking 大家 to write a name means the group, including people who are not relatives. Save 家人 for the relatives."
+          ]
+        },
+        {
+          "heading": "A memory aid that stops at the roof",
+          "paragraphs": [
+            "As a memory aid, picture a roof and the people who eat under it. The roof can help you file the character with households rather than with roads or weather.",
+            "Stop there. The scene is not a historical account of the lower part of the character, and it does not explain 大家, where the group may be classmates or strangers on a tour. Use the picture to recall jiā, then read the word in front of you."
+          ]
+        },
+        {
+          "heading": "Tone and word-class mistakes to catch",
+          "paragraphs": [
+            "我的回家 is not how you name your home. 回家 needs a subject who moves: 她走路回家. The place itself can be 家 or, more specifically, 老房子. 家乡 is the town you came from, which may be a train ride away from tonight's 家.",
+            "Keep 家 high and level in 家人, 回家, 家乡, and also in 大家. The locked form dàjiā does not drop 家. The great-expert sense is a different use of the same tones, usually a title or a reputation, and it is not what a teacher means when asking the class to write. Hearing 大 in front of 家 is not enough; the verb around it tells you which sense is awake."
+          ]
+        },
+        {
+          "heading": "Four prompts that do not share a pronoun",
+          "paragraphs": [
+            "Try a reunion meal, a broken subway, a teacher addressing a class, and a person who has been away for a decade. Each prompt should force a different word. Do not reuse the sample lines; change the city, the meal, or the vehicle.",
+            "After you choose, label the word people, movement, group, or origin. If the label does not match, the English noun home has done too much work. That label is the check, not a new set of cards."
+          ]
+        }
+      ],
+      "comparison": {
+        "glyphs": [
+          "家",
+          "安"
+        ],
+        "heading": "A household is not a safety report",
+        "explanation": "家 names people, a return home, everyone in the word 大家, or a hometown. 安 names safety, quiet, a safe arrival, or relief. 报平安 is news sent to family; it does not turn 安 into 家. You can 回家 and still find the stairwell short of 安全. Any shared roof shape is a memory aid, not an etymology."
+      },
+      "quiz": {
+        "question": "In 请大家写名字, who is 大家, and what tone does 家 take?",
+        "answer": "大家 means everyone in the group, not a big family. The dictionary reading is dàjiā, so 家 stays first tone. It does not become a neutral syllable in this word."
+      },
+      "sources": [
+        {
+          "title": "Site dictionary sources and licenses",
+          "url": "/data-sources/",
+          "scope": "Readings and lexical senses; examples and explanations are original teaching material."
+        }
+      ]
+    },
+    {
+      "glyph": "女",
+      "readingNumeric": "nv3",
+      "words": [
+        {
+          "word": "女人",
+          "pinyin": "nǚrén",
+          "meaning": "woman",
+          "note": "女人 refers to an adult woman. It names a person, not a personality type, a hobby, or a tone of voice."
+        },
+        {
+          "word": "女儿",
+          "pinyin": "nǚ’ér",
+          "meaning": "daughter",
+          "note": "女儿 means someone’s daughter. 儿 is a separate second-tone syllable ér here. This differs from the rhotic suffix in a word such as 花儿, huār."
+        },
+        {
+          "word": "女生",
+          "pinyin": "nǚshēng",
+          "meaning": "female student, or girl student",
+          "note": "女生 is common for a school or university context. It classifies a student group; it does not describe how anyone behaves."
+        },
+        {
+          "word": "女孩",
+          "pinyin": "nǚhái",
+          "meaning": "girl",
+          "note": "女孩 usually points to a child or a young girl. It is a poor substitute for 女人 when the person is an adult shop owner."
+        }
+      ],
+      "sentences": [
+        {
+          "sentence": "那位女人开了一家面包店。",
+          "pinyin": "Nà wèi nǚrén kāi le yì jiā miànbāo diàn.",
+          "translation": "That woman opened a bakery.",
+          "note": "女人 here is an adult and a shop owner. 一家 uses yì because 家 is first tone. Nothing in the sentence claims a typical interest."
+        },
+        {
+          "sentence": "他们的女儿在实验室记录数据。",
+          "pinyin": "Tāmen de nǚ’ér zài shíyànshì jìlù shùjù.",
+          "translation": "Their daughter records data in the lab.",
+          "note": "女儿 identifies a family relationship, then the rest of the sentence gives an ordinary job. The apostrophe in nǚ’ér keeps ér separate."
+        },
+        {
+          "sentence": "这所大学的女生宿舍在东门旁边。",
+          "pinyin": "Zhè suǒ dàxué de nǚshēng sùshè zài dōngmén pángbiān.",
+          "translation": "The women's dormitory at this university is beside the east gate.",
+          "note": "女生 here sorts a dorm by who lives there. It is a campus label, not a description of character."
+        },
+        {
+          "sentence": "女孩用积木搭了一座桥。",
+          "pinyin": "Nǚhái yòng jīmù dā le yí zuò qiáo.",
+          "translation": "The girl built a bridge with blocks.",
+          "note": "女孩 fits a child doing a concrete task. 一座 takes yí because 座 is fourth tone."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Identify an adult, a relationship or a student role",
+          "paragraphs": [
+            "The reading nǚ has a third tone. In the four words here, 女 helps refer to an adult woman, a daughter, a female student or a girl. The complete word supplies the more precise relationship or role. The character is useful for reference; it does not tell you a person’s interests, abilities or occupation.",
+            "Begin by deciding what information your listener needs. If the important fact is a family relationship, 女儿 can fit regardless of the daughter’s age. If the setting is a campus notice, 女生 may be appropriate. An adult woman running a business and a child playing with blocks invite different noun choices."
+          ]
+        },
+        {
+          "heading": "Do not use the four words as interchangeable labels",
+          "paragraphs": [
+            "女人 generally refers to an adult woman, while 女孩 usually refers to a girl or young female person in a suitable context. 女儿 specifically identifies someone as a daughter. A daughter can also be an adult, a student or a business owner, but the family relationship is what the word itself contributes.",
+            "女生 is particularly common in school and university contexts. A dormitory label can use it to identify a student group. It does not automatically tell you that everyone in a group is a child, and it does not create a family relationship. Keep age, setting and relationship separate when deciding which whole word to use."
+          ]
+        },
+        {
+          "heading": "Give 女儿 two distinct syllables",
+          "paragraphs": [
+            "The word 女儿 is shown as nǚ’ér. The apostrophe marks the syllable boundary before ér. Read 女 and 儿 as separate syllables in this word. The second syllable is not simply decoration and is not automatically an optional ending that can be dropped without changing the expression.",
+            "Compare 花儿, often transcribed huār, where 儿 can mark a rhotic ending rather than a separate ér syllable. These are different pronunciation patterns. Calling every written 儿 a neutral syllable confuses those patterns. Learn the pronunciation with the whole word and check the particular expression rather than applying one rule everywhere."
+          ]
+        },
+        {
+          "heading": "Use third tone in a real phrase",
+          "paragraphs": [
+            "Third tone often sounds relatively low in connected speech rather than making a full isolated dipping-and-rising contour every time. The marked form nǚ still identifies the lexical third tone in the examples. Listen to the whole expression, such as 女孩 or 女生, instead of trying to give every syllable an exaggerated dictionary performance.",
+            "An older reading rǔ occurs in other linguistic contexts, but it is not the reading of these four beginner word examples. If a source lists several readings for 女, keep the particular sense and expression attached to each one. A familiar written shape does not authorize importing an unrelated reading into an ordinary family sentence."
+          ]
+        },
+        {
+          "heading": "Notice the written form without inventing a social story",
+          "paragraphs": [
+            "As a memory aid, imagine a seated figure to help recall the modern outline of 女. The picture is an invented association, not an account of ancient writing or a statement about how anyone should behave. Inspect the actual strokes and proportions in the writing tool rather than reconstructing the character from the scene.",
+            "For review, prepare four fictional situations: an adult customer, someone introducing a daughter, a university notice and a child building a toy bridge. Choose the appropriate noun and explain what it contributes. A character containing the visible 女 component must still be learned on its own terms; its whole meaning does not follow from a gender assumption."
+          ]
+        }
+      ],
+      "comparison": {
+        "glyphs": [
+          "女",
+          "子"
+        ],
+        "heading": "Female reference is not the child suffix",
+        "explanation": "女 on this page is nǚ and, in the four words, helps name a woman, a daughter, a female student, or a girl. 子 in its linked guide is a child, a seed, or a noun suffix, often neutral. 女儿 uses 儿, a different character, pronounced ér here. A character that merely contains the shape 女, such as 安, is not thereby a statement about women."
+      },
+      "quiz": {
+        "question": "Does the 儿 in 女儿 work like the rhotic ending in 花儿?",
+        "answer": "No. 女儿 is nǚ’ér, with a separate second-tone ér syllable. In a form such as 花儿, huār, 儿 can mark a rhotic ending. Learn each whole expression instead of treating every written 儿 as the same pronunciation pattern."
+      },
+      "sources": [
+        {
+          "title": "Site dictionary sources and licenses",
+          "url": "/data-sources/",
+          "scope": "Readings and lexical senses; examples and explanations are original teaching material."
+        }
+      ]
+    },
+    {
+      "glyph": "茶",
+      "readingNumeric": "cha2",
+      "words": [
+        {
+          "word": "茶叶",
+          "pinyin": "cháyè",
+          "meaning": "tea leaves",
+          "note": "茶叶 means the leaves themselves. A cup already poured is 茶, not a pile of 茶叶, unless you are talking about what went into the pot."
+        },
+        {
+          "word": "红茶",
+          "pinyin": "hóngchá",
+          "meaning": "black tea",
+          "note": "The Chinese word says red, while ordinary English calls this black tea. Translate the drink, not the color word in isolation."
+        },
+        {
+          "word": "绿茶",
+          "pinyin": "lǜchá",
+          "meaning": "green tea",
+          "note": "绿茶 is green tea. 绿 is lǜ, with ü and a fourth tone, so the syllable is not lù or a rising lǘ."
+        },
+        {
+          "word": "奶茶",
+          "pinyin": "nǎichá",
+          "meaning": "milk tea",
+          "note": "奶茶 is tea mixed with milk, often a café drink. It is still named as tea, but it is not plain 茶叶 in hot water."
+        }
+      ],
+      "sentences": [
+        {
+          "sentence": "茶叶受潮以后就不好喝了。",
+          "pinyin": "Cháyè shòucháo yǐhòu jiù bù hǎo hē le.",
+          "translation": "Once the tea leaves get damp, they no longer taste good.",
+          "note": "The topic is storage of leaves, not a cup on the table. 好喝 stays on the taste of what those leaves will make."
+        },
+        {
+          "sentence": "早餐店的红茶是用茶包做的。",
+          "pinyin": "Zǎocān diàn de hóngchá shì yòng chábāo zuò de.",
+          "translation": "The black tea at the breakfast shop is made with a tea bag.",
+          "note": "红茶 names the drink English calls black tea. 茶包 shows the form of the leaves without changing the drink's name."
+        },
+        {
+          "sentence": "泡绿茶的水不要太烫。",
+          "pinyin": "Pào lǜchá de shuǐ bú yào tài tàng.",
+          "translation": "The water for brewing green tea should not be too hot.",
+          "note": "水 is an ingredient and 绿茶 is the tea. 不要 takes bú because 要 is fourth tone."
+        },
+        {
+          "sentence": "电影院门口有人在卖奶茶。",
+          "pinyin": "Diànyǐngyuàn ménkǒu yǒu rén zài mài nǎichá.",
+          "translation": "Someone is selling milk tea at the cinema entrance.",
+          "note": "奶茶 here is a product for sale, not a lesson about tea plants. 茶 still holds the second tone chá."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Tea the plant, the leaf, and the cup",
+          "paragraphs": [
+            "The reading is chá, second tone. The dictionary senses used on this page are tea and the tea plant, with cup or pot as measure words for the drink. 茶 does not mean hot water, and it does not mean every beverage.",
+            "Start with the object in front of you. Dry goods in a tin are often 茶叶. A pot of black tea is 红茶. A pot of green tea is 绿茶. A mixed café drink can be 奶茶. All four contain the same chá and still refuse to be synonyms. The locked entry lists 杯 and 壶 as measure words for the drink: a cup is one serving, a pot is the shared vessel. Ordering 一杯茶 still leaves the color or the milk unspecified, and ordering 水 does not quietly become tea."
+          ]
+        },
+        {
+          "heading": "Why 红茶 is black tea in English",
+          "paragraphs": [
+            "红 means red, but the drink named 红茶 is what English menus call black tea. A word-for-word red tea sends a learner looking for a different product. Translate the conventional drink name, then remember the Chinese color word as a warning, not as the English order.",
+            "绿茶 does line up with green tea, so the pair is uneven on purpose. 奶茶 adds milk and often sugar or ice; calling it tea is correct in Chinese, while describing it as plain brewed leaves is not. 茶叶 is the ingredient those drinks start from."
+          ]
+        },
+        {
+          "heading": "A leaf reminder you should label as memory",
+          "paragraphs": [
+            "As a memory aid, let the plant-like top of the character remind you of leaves that meet hot water. The rest of the shape can stay a picture of a steeping vessel if that helps you file chá with the kitchen rather than with the weather.",
+            "Say out loud that this is a memory aid, not a history of the character and not proof that every plant radical names a drink. 茶 is specific. Nearby characters with the same top name grasses and herbs that you would not pour for a guest."
+          ]
+        },
+        {
+          "heading": "Water, tone, and the ü in 绿",
+          "paragraphs": [
+            "泡绿茶的水 treats 水 as the liquid and 茶 as the leaf type. If you say only 水, you have asked for water. If you say 茶 without 绿 or 红, a host may still ask which kind. The comparison character 水 stays necessary and separate.",
+            "chá rises and stays. A falling fourth tone will be heard as a different syllable. In 绿茶, lǜ needs the ü vowel; writing lu sends the word toward 路. In 奶茶, nǎi is third tone before a second tone, so it does not undergo the two-third-tone change. Damp leaves, a tea bag, water that is too hot, and a counter sale are four different objects even though each line contains 茶. Name the object before you translate, or the English will collapse them into a single cup."
+          ]
+        },
+        {
+          "heading": "Shop, tin, kettle, and counter",
+          "paragraphs": [
+            "Build four new moments: a damp tin, a breakfast tea bag, a kettle that is too hot, and a counter at a cinema. Assign 茶叶, 红茶, 绿茶, and 奶茶 once each. Keep chá in every line.",
+            "Then translate only 红茶 into English and check that you said black tea. If you said red tea, the color word won and the drink name lost. That single check is more useful here than a generic review slogan."
+          ]
+        }
+      ],
+      "comparison": {
+        "glyphs": [
+          "茶",
+          "水"
+        ],
+        "heading": "The drink is not the water it is brewed in",
+        "explanation": "茶 is the tea plant or the drink made from its leaves. 水 is water. Brewing uses 水, and the result can still be called 茶, 红茶, 绿茶, or 奶茶. A glass of water is not 茶, and a request for 水 does not order milk tea. The plant-top memory aid for 茶 is not an origin story and does not apply to 水."
+      },
+      "quiz": {
+        "question": "A breakfast shop lists 红茶. What drink name should you use in ordinary English?",
+        "answer": "Black tea. 红 means red inside the Chinese word, but the conventional English name of 红茶 is black tea. Green tea is the separate word 绿茶."
+      },
+      "sources": [
+        {
+          "title": "Site dictionary sources and licenses",
+          "url": "/data-sources/",
+          "scope": "Readings and lexical senses; examples and explanations are original teaching material."
+        }
+      ]
+    },
+    {
+      "glyph": "友",
+      "readingNumeric": "you3",
+      "words": [
+        {
+          "word": "朋友",
+          "pinyin": "péngyou",
+          "meaning": "friend",
+          "note": "朋友 is the ordinary noun. The citation tone of 友 is yǒu, but in this word the second syllable is neutral."
+        },
+        {
+          "word": "友好",
+          "pinyin": "yǒuhǎo",
+          "meaning": "friendly, or on good terms",
+          "note": "友好 describes a relationship or an attitude. Citation tones are both third; in speech the first third tone moves toward a second tone."
+        },
+        {
+          "word": "网友",
+          "pinyin": "wǎngyǒu",
+          "meaning": "online friend or contact",
+          "note": "网友 is someone known through the internet. 友 keeps third tone. 网 is also third, so speech changes 网 toward a second tone."
+        },
+        {
+          "word": "室友",
+          "pinyin": "shìyǒu",
+          "meaning": "roommate",
+          "note": "室友 is a person who shares a room. 室 is fourth tone, so 友 stays a full third tone and does not become neutral."
+        }
+      ],
+      "sentences": [
+        {
+          "sentence": "老朋友从上海来，我们在车站见面。",
+          "pinyin": "Lǎo péngyou cóng Shànghǎi lái, wǒmen zài chēzhàn jiànmiàn.",
+          "translation": "An old friend is coming from Shanghai, and we are meeting at the station.",
+          "note": "朋友 stays the general noun even with 老 in front. The neutral you is still the syllable to expect."
+        },
+        {
+          "sentence": "导游对游客一直很友好。",
+          "pinyin": "Dǎoyóu duì yóukè yìzhí hěn yǒuhǎo.",
+          "translation": "The guide is consistently friendly toward the visitors.",
+          "note": "友好 judges conduct between roles, not a private childhood friendship. 一直 is yìzhí because 直 is second tone."
+        },
+        {
+          "sentence": "她先和网友视频，再决定见不见面。",
+          "pinyin": "Tā xiān hé wǎngyǒu shìpín, zài juédìng jiàn bu jiànmiàn.",
+          "translation": "She talks with the online contact by video first, then decides whether to meet.",
+          "note": "网友 is not automatically a close 朋友. The A-not-A pattern 见不见面 leaves 不 neutral."
+        },
+        {
+          "sentence": "室友值夜班，早上请把走廊的灯关掉。",
+          "pinyin": "Shìyǒu zhí yèbān, zǎoshang qǐng bǎ zǒuláng de dēng guān diào.",
+          "translation": "My roommate is on the night shift, so please turn the hall light off in the morning.",
+          "note": "室友 is defined by a shared room and a schedule. 友 is a full yǒu after the fourth tone of 室."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "友 names a tie, not every person",
+          "paragraphs": [
+            "The teaching reading is yǒu, third tone, glossed friend or companion. You will rarely use the character alone to mean a friend in beginner speech. 朋友 does that job, and its second syllable is the neutral you of the pronunciation shown here.",
+            "The other three words keep a relationship but change the terms. 友好 can describe nations, hosts, or strangers who are polite. 网友 starts online. 室友 starts with a lease or a dorm room. None of them is a synonym you can drop into a station reunion without a change in meaning."
+          ]
+        },
+        {
+          "heading": "Where the third tone survives",
+          "paragraphs": [
+            "In 朋友, do not restore a strong yǒu. The neutral syllable is part of the word, just as the citation form on the character page remains third tone for 友 in isolation and in 室友. Think of the neutral syllable as a property of that frequent noun, not as a new reading of the character. If you meet 友 in a less common compound, check the tone again instead of copying péngyou by habit.",
+            "友好 and 网友 are written here with citation third tones. Say them and the first third tone leans toward a rising tone because another third tone follows. 室友 does not do that: shì is fourth, and yǒu can finish as a full dip. Marking every 友 as neutral would erase that contrast."
+          ]
+        },
+        {
+          "heading": "A memory aid of two hands, labeled as aid",
+          "paragraphs": [
+            "As a memory aid, picture two hands reaching in from either side. The picture is only a hook for the friend sense so the shape does not blur into 又 or 左.",
+            "It is not an origin, and it does not mean every 友 is a handshake you have already had. A 网友 may still be a username. A 友好 sign can describe policy. Keep the hands in the margin of your notes, then learn the word."
+          ]
+        },
+        {
+          "heading": "Closeness is not guaranteed by the character",
+          "paragraphs": [
+            "The usual overreach is to hear 友 and assume a trusted friend. 网友 can be someone you have never met, which is why the sample line delays an in-person meeting. 室友 can be a stranger the landlord assigned. 友好 can be professional courtesy. A guide who is 友好 toward visitors is doing a job. A roommate on a night shift is sharing a hallway, not necessarily a long history. Keep the degree of closeness outside the character and inside the situation.",
+            "Another miss is tone. If you pronounce 朋友 with a full third tone on 友, it sounds spelled out rather than ordinary. If you neutralize 友 in 室友, you have imported the pattern from 朋友. Keep the page reading yǒu for the character, then apply the word's own stress."
+          ]
+        },
+        {
+          "heading": "Station, tour, screen, and hallway",
+          "paragraphs": [
+            "Invent four lines with those settings and use each target word once. The station line should still make sense if the person has known you for years. The screen line should still make sense if you have not met. Those two tests stop the words from collapsing.",
+            "Read the pinyin once with citation tones and a second time with the sandhi note for 友好 and 网友. You are checking stress, not collecting a new recording. The page reading remains you3."
+          ]
+        }
+      ],
+      "comparison": {
+        "glyphs": [
+          "友",
+          "人"
+        ],
+        "heading": "A person is not yet a friend",
+        "explanation": "人 names a human being. 友 names a relationship: 朋友 as the ordinary noun with a neutral second syllable, 友好 as friendly conduct, 网友 as an online contact, and 室友 as a roommate. Every friend is a person, but 人 does not say you share a friendship, a chat, or a room. The two-hand picture for 友 is a memory aid, not an etymology."
+      },
+      "quiz": {
+        "question": "Which of these keeps a full third tone on 友 rather than a neutral syllable: 朋友 or 室友?",
+        "answer": "室友, pronounced shìyǒu. In 朋友 the teaching pronunciation makes 友 neutral: péngyou. The character's citation reading is still yǒu."
+      },
+      "sources": [
+        {
+          "title": "Site dictionary sources and licenses",
+          "url": "/data-sources/",
+          "scope": "Readings and lexical senses; examples and explanations are original teaching material."
+        }
+      ]
+    },
+    {
+      "glyph": "大",
+      "readingNumeric": "da4",
+      "words": [
+        {
+          "word": "大学",
+          "pinyin": "dàxué",
+          "meaning": "university",
+          "note": "大学 names the institution. It is not a free phrase meaning a school that happens to be large, and the reading is dà, not dài."
+        },
+        {
+          "word": "大家",
+          "pinyin": "dàjiā",
+          "meaning": "everyone",
+          "note": "大家 means everyone in this lesson. The dictionary reading is dàjiā, so 家 stays first tone. Do not parse it as a big family. A separate sense, great expert, is not the one used here."
+        },
+        {
+          "word": "大楼",
+          "pinyin": "dàlóu",
+          "meaning": "a large building",
+          "note": "大楼 is a multi-story building. 大 here really does size work, unlike 大学, which has become the name of a kind of school."
+        },
+        {
+          "word": "长大",
+          "pinyin": "zhǎngdà",
+          "meaning": "to grow up or grow bigger",
+          "note": "长 is zhǎng, to grow, not cháng, long. 大 is the result, become big or mature, and it stays dà."
+        }
+      ],
+      "sentences": [
+        {
+          "sentence": "哥哥今年从大学毕业了。",
+          "pinyin": "Gēge jīnnián cóng dàxué bìyè le.",
+          "translation": "My older brother graduated from university this year.",
+          "note": "大学 is the institution he left. The sentence says nothing about the campus being physically huge. 哥哥 has a neutral second syllable."
+        },
+        {
+          "sentence": "大家把椅子摆成一个圆。",
+          "pinyin": "Dàjiā bǎ yǐzi bǎi chéng yí gè yuán.",
+          "translation": "Everyone arranged the chairs into a circle.",
+          "note": "大家 is the group doing the work. 一个 is yí gè because 个 is fourth tone."
+        },
+        {
+          "sentence": "风太大，大楼前面的牌子掉了。",
+          "pinyin": "Fēng tài dà, dàlóu qiánmiàn de páizi diào le.",
+          "translation": "The wind was too strong, and the sign in front of the building fell.",
+          "note": "太大 uses dà as degree, and 大楼 uses it as size. Both stay on the page reading da4."
+        },
+        {
+          "sentence": "小树在院子里慢慢长大。",
+          "pinyin": "Xiǎoshù zài yuànzi lǐ mànmàn zhǎngdà.",
+          "translation": "The sapling is slowly growing up in the yard.",
+          "note": "长大 here is literal growth of a tree, so the word is not limited to children. 长 must be zhǎng."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Size is only one of the jobs of dà",
+          "paragraphs": [
+            "This page teaches dà, fourth tone: big, large, great, and in some words older or eldest. The four headwords show how uneven that gloss is. 大楼 is size you can see. 太大 is degree. 大学 is an institution. 长大 is a process. 大家 is a group.",
+            "A different reading, dài, shows up in a handful of words such as 大夫 and 大王. Do not import it into 大学, 大家, 大楼, or 长大. If a doctor title seems to rhyme with 带, you have left the reading this page is practicing."
+          ]
+        },
+        {
+          "heading": "Words that refuse a literal big",
+          "paragraphs": [
+            "大学 is not assembled in speech as big plus study. Asking whether the campus is big is a separate sentence with 很大. Graduation from 大学 only says it was a university. 大家 is likewise not big family when the chairs are being moved; the locked form is dàjiā, and the meaning is everyone. You can stand in front of a 大楼 and use 大 for visible size, then turn around and use 大学 without claiming the campus is large. The character is shared. The claim is not.",
+            "大楼 still allows the size reading: a large building, not a house. 长大 needs zhǎng. Reading it cháng dà turns growth into long and big, which misses both the verb and the result. The tree in the yard is getting bigger over time, not being described as a long object."
+          ]
+        },
+        {
+          "heading": "Outstretched arms are a memory aid only",
+          "paragraphs": [
+            "As a memory aid, picture a person with arms stretched wide so the shape feels larger than 人. The existing memory note uses that kind of picture. Keep the label memory aid on it.",
+            "The picture is not an origin and not a rule that every 大 word describes a body. 大学 does not depict a person. 大家 does not measure width. Use the image to protect the reading dà, then let the word supply the meaning."
+          ]
+        },
+        {
+          "heading": "dài, cháng, and the literal trap",
+          "paragraphs": [
+            "The costly mix-up is dài. It belongs to other words and other tones. Every sample sentence on this page stays on dà, including 太大 and 大楼. If you are reading a medical title, stop and confirm the word before you reuse this page's tone. 长大 adds a second trap because 长 is zhǎng, to grow, not the long reading. A sapling or a child can 长大; an improving skill normally needs a different expression. A long corridor cannot, unless you switch words entirely.",
+            "The second mix-up is treating every 大 as visible size. That works for 大楼 and fails for 大学 and 大家. The third is the pronunciation of 长 in 长大. Third tone zhǎng plus falling dà is the growth word. Second tone cháng is a different character reading and the wrong one here."
+          ]
+        },
+        {
+          "heading": "Campus, circle, wind, and yard",
+          "paragraphs": [
+            "Write one new line for a graduation, one for a group arranging a room, one for weather damaging a sign on a tower, and one for a plant over several years. Check that each 大 is dà.",
+            "Underline any 大 you could replace with very big and still keep the truth. You should be able to do that with 太大 and 大楼, and you should refuse to do it with 大学 and 大家. That refusal is the point of the set."
+          ]
+        }
+      ],
+      "comparison": {
+        "glyphs": [
+          "大",
+          "人"
+        ],
+        "heading": "A size word is not the word for a person",
+        "explanation": "人 names a human being. 大 on this page is dà and, across the four words, marks a university, everyone, a large building, or growth. An outstretched-arm picture can help you remember the shape beside 人, but it is a memory aid, not an origin. 大学 is not a large person, and dài in words such as 大夫 is a different reading that these examples do not use."
+      },
+      "quiz": {
+        "question": "Does 她从大学毕业 say that the school building is large, and which reading of 大 does it use?",
+        "answer": "No. 大学 means university, an institution, not a comment on size. The reading is dà. The reading dài belongs to other words, such as 大夫, and is not used here."
+      },
+      "sources": [
+        {
+          "title": "Site dictionary sources and licenses",
+          "url": "/data-sources/",
+          "scope": "Readings and lexical senses; examples and explanations are original teaching material."
+        }
+      ]
+    },
+    {
+      "glyph": "书",
+      "readingNumeric": "shu1",
+      "words": [
+        {
+          "word": "书本",
+          "pinyin": "shūběn",
+          "meaning": "books as physical volumes",
+          "note": "书本 emphasizes the physical copies. Everyday speech often just says 书 for a book; 书本 sounds a little more like the stack of objects."
+        },
+        {
+          "word": "书包",
+          "pinyin": "shūbāo",
+          "meaning": "schoolbag or book bag",
+          "note": "书包 is the bag, not the books inside it. You can empty the bag and it is still a 书包."
+        },
+        {
+          "word": "图书",
+          "pinyin": "túshū",
+          "meaning": "books or library materials",
+          "note": "图书 is a more formal word for books and appears in 图书馆. It is not required when you simply mean the novel on a bedside table."
+        },
+        {
+          "word": "读书",
+          "pinyin": "dúshū",
+          "meaning": "to read, or to study in school",
+          "note": "读书 can mean reading a book or attending school, depending on context. 读 is dú, second tone, and 书 stays shū."
+        }
+      ],
+      "sentences": [
+        {
+          "sentence": "新书本的纸很白，边上还没有笔记。",
+          "pinyin": "Xīn shūběn de zhǐ hěn bái, biānshang hái méiyǒu bǐjì.",
+          "translation": "The paper in the new book is very white, and there are no notes in the margins yet.",
+          "note": "书本 is treated as a physical object whose pages can be clean. 边上 leaves 上 unstressed."
+        },
+        {
+          "sentence": "书包太重，他把水杯拿了出来。",
+          "pinyin": "Shūbāo tài zhòng, tā bǎ shuǐbēi ná le chūlái.",
+          "translation": "The schoolbag was too heavy, so he took the water cup out.",
+          "note": "The weight belongs to the bag and what is in it. Removing a cup does not rename the 书包."
+        },
+        {
+          "sentence": "公共图书馆周一闭馆。",
+          "pinyin": "Gōnggòng túshūguǎn zhōuyī bìguǎn.",
+          "translation": "The public library is closed on Mondays.",
+          "note": "图书 here sits inside the institution name. The sentence is about hours, not about one person reading."
+        },
+        {
+          "sentence": "爸爸睡前读书，读到第十页就困了。",
+          "pinyin": "Bàba shuì qián dúshū, dú dào dì-shí yè jiù kùn le.",
+          "translation": "Dad reads before sleep and gets sleepy by page ten.",
+          "note": "读书 here is the act of reading, proved by the page number. The same word can mean being a student in a different sentence. 爸爸 has a neutral second syllable."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "A book, a bag, a library, a habit",
+          "paragraphs": [
+            "The teaching reading is shū, first tone. The starting gloss includes book, and also letter and to write. The four words stay with books as objects, a bag, library materials, and reading or schooling. A letter in the mail and the verb write need other words, such as 书信 or 书写, and they are not the examples here.",
+            "Traditional 書 is the same teaching syllable. Simplifying the shape does not create a new pronunciation. What changes from line to line is the word around 书, not the tone. A clean margin, a heavy bag, a closed public building, and a sleepy reader are four containers for the same shū. Only the last one is an action, and even that action splits into reading a page or being enrolled once the surrounding words change."
+          ]
+        },
+        {
+          "heading": "When 读书 means a page, and when it means school",
+          "paragraphs": [
+            "爸爸睡前读书 is pinned down by 第十页, so it is reading. 他在国外读书, in another conversation, can mean he is a student abroad. The character did not change. The companion words did. If you always translate 读书 as read a book, you will miss the school sense; if you always translate it as attend school, you will miss the bedside sense.",
+            "书本 leans physical and slightly formal next to a bare 书. 书包 can be heavy even when the books are not the point, as the water cup shows. 图书 often lives in signs and official names. Using 图书 for a comic on the sofa can sound stiff."
+          ]
+        },
+        {
+          "heading": "A stack-of-pages memory aid",
+          "paragraphs": [
+            "As a memory aid, picture a small stack of pages held together, the top stroke like the cover edge. Use it to keep shū with reading matter rather than with bags in general or with school as an idea.",
+            "Label it a memory aid, not a history of the traditional form and not a claim that every 书 word is paper. 书包 is cloth or nylon. 读书 can be a student's status. The stack is a hook for the first tone and the book sense, then you look at the second character."
+          ]
+        },
+        {
+          "heading": "Letter, write, and the bare character",
+          "paragraphs": [
+            "Because the gloss list includes letter and to write, learners sometimes force 书 to mean an email or the verb write. 我书 is not I write. 写 is the ordinary verb for writing characters. A personal letter is specified with compounds, not with the four headwords on this page.",
+            "Tone is easier here than in the neutral-syllable pages, but first tone still has to stay high. A falling shù collides with other syllables and will not be recognized as this character. In 书包 both syllables are first tone, so the word should not droop in the middle."
+          ]
+        },
+        {
+          "heading": "Object, container, building, activity",
+          "paragraphs": [
+            "Make a four-row note: clean paper, a heavy bag, a closed public building, and someone getting sleepy at page ten. Assign one headword to each row. Then add a fifth imaginary line, 他在读书, and write two English versions: he is reading, and he is in school.",
+            "Decide which version your fifth line supports. If you cannot decide, the line is too short and you have rediscovered the ambiguity instead of solving it. Add a page number or a country, and the word will settle."
+          ]
+        }
+      ],
+      "comparison": {
+        "glyphs": [
+          "书",
+          "学"
+        ],
+        "heading": "The object you read is not the act of learning",
+        "explanation": "书 in these words is a physical volume, a bag for books, library material, or the thing being read. 学 is learning or study. 读书 can mean reading or attending school, so the activity and the object meet in that word without becoming the same character. A page-stack picture for 书 is a memory aid, not an origin, and it does not define 学."
+      },
+      "quiz": {
+        "question": "爸爸读到第十页就困了 uses 读书. Is that the school-enrollment sense?",
+        "answer": "No. The page number shows he is reading. 读书 can mean being a student in other sentences, but 第十页 fixes this one as the act of reading a book."
+      },
+      "sources": [
+        {
+          "title": "Site dictionary sources and licenses",
+          "url": "/data-sources/",
+          "scope": "Readings and lexical senses; examples and explanations are original teaching material."
+        }
+      ]
+    },
+    {
+      "glyph": "钱",
+      "readingNumeric": "qian2",
+      "words": [
+        {
+          "word": "钱包",
+          "pinyin": "qiánbāo",
+          "meaning": "wallet",
+          "note": "钱包 is the container for money. Losing it is not the same statement as spending the money or earning it."
+        },
+        {
+          "word": "花钱",
+          "pinyin": "huāqián",
+          "meaning": "to spend money",
+          "note": "花钱 is the outflow. It does not say where the cash is stored and does not name the currency unit."
+        },
+        {
+          "word": "零钱",
+          "pinyin": "língqián",
+          "meaning": "small change, loose cash",
+          "note": "零钱 is coins or small bills on hand. It is not the name of the yuan unit, which is 元 on another page."
+        },
+        {
+          "word": "赚钱",
+          "pinyin": "zhuànqián",
+          "meaning": "to earn money",
+          "note": "赚 is zhuàn, fourth tone, the verb to earn. Do not read it as zhuǎn, the turn reading of a different character."
+        }
+      ],
+      "sentences": [
+        {
+          "sentence": "钱包放在外套内侧的口袋里。",
+          "pinyin": "Qiánbāo fàng zài wàitào nèicè de kǒudài lǐ.",
+          "translation": "The wallet is in the inside pocket of the coat.",
+          "note": "The sentence locates an object. It never says how much money is inside or whether it will be spent."
+        },
+        {
+          "sentence": "这个月花钱太多，下周开始自己带午饭。",
+          "pinyin": "Zhège yuè huāqián tài duō, xiàzhōu kāishǐ zìjǐ dài wǔfàn.",
+          "translation": "I spent too much this month, so next week I will start bringing my own lunch.",
+          "note": "花钱 is the habit being cut back. 这个月 groups 这 with a neutral 个, the usual teaching form."
+        },
+        {
+          "sentence": "自动售货机不找零钱，请准备正好的硬币。",
+          "pinyin": "Zìdòng shòuhuòjī bù zhǎo língqián, qǐng zhǔnbèi zhènghǎo de yìngbì.",
+          "translation": "The vending machine does not give change, so please have the exact coins.",
+          "note": "找零钱 is the collocation for making change. 零钱 is physical small cash, not a price written in 元."
+        },
+        {
+          "sentence": "他暑假在书店打工赚钱。",
+          "pinyin": "Tā shǔjià zài shūdiàn dǎgōng zhuànqián.",
+          "translation": "He is working at a bookshop over summer break to earn money.",
+          "note": "赚钱 is the purpose of the job. The place happens to be a bookshop; 书 is not the target of this page."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Money in general, not a unit and not a surname",
+          "paragraphs": [
+            "The teaching reading is qián, second tone. Learner senses are coin and money. The same entry also records a surname Qian and an old weight, one tenth of a tael. Those are real, and they are not what 钱包, 花钱, 零钱, or 赚钱 are doing in the sample lines.",
+            "Traditional 錢 shares this reading. A classifier you will meet for a sum is 笔, as in a sum of money, but none of the four headwords needs it because they are not counting a transfer. They name a container, an outflow, loose cash, and earning."
+          ]
+        },
+        {
+          "heading": "Container, spending, small cash and earning",
+          "paragraphs": [
+            "A wallet can be in a pocket whether it is full or empty, so 钱包 is not proof that someone is rich. 花钱 becomes visible in a monthly total and a change of habit, such as bringing lunch. The word does not specify cash, card, or transfer.",
+            "零钱 is the awkward physical remainder: coins a machine will not return, or small bills for a bus. 赚钱 looks at the other direction, money coming in from work. Spend and earn are opposites that both contain 钱, which is why the verb in front has to be read carefully. zhuàn is earn; a rising or dipping syllable is the wrong verb."
+          ]
+        },
+        {
+          "heading": "Coins as a memory aid beside the metal radical",
+          "paragraphs": [
+            "As a memory aid, let the metal radical on the left remind you of coins. That is the same kind of reminder already used in the short memory note, and it stays a reminder.",
+            "It is not a history, and it does not make every metal-radical character a money word. It also does not cover the old weight sense or the surname. When the word is 赚钱, the right-hand phonetic is doing more work than the coin picture. Use the picture to recall qián, then read 赚."
+          ]
+        },
+        {
+          "heading": "元, the weight, and the wrong 转",
+          "paragraphs": [
+            "元 is the unit on its own published page. A sign that says twenty 元 is a price. 零钱 is not that unit; it is the small money you hold. Replacing 零钱 with 元 in the vending-machine line would ask for the currency name instead of change. A wallet can be lost while the money was already spent, and a summer job can pay you without ever putting coins in that wallet. Track the container, the outflow, and the inflow as three separate questions.",
+            "The weight sense will appear in older or technical text and should not be forced onto a summer job. The surname uses the same qián but needs a personal name pattern. And 赚钱 must not be rewritten with the pronunciation of 转. Second tone on 钱 itself should rise cleanly in all four words."
+          ]
+        },
+        {
+          "heading": "Pocket, month, machine, and shift",
+          "paragraphs": [
+            "Place the wallet, the monthly total, the vending machine, and the summer job in four new sentences. Ask of each one: is the money in a container, leaving, sitting in coins, or coming in from work?",
+            "If the sentence is only a price, you may need 元 or a number plus 块, not these four words. That boundary keeps 钱 as money in general and stops the page from pretending to be a full lesson on currency names."
+          ]
+        }
+      ],
+      "comparison": {
+        "glyphs": [
+          "钱",
+          "元"
+        ],
+        "heading": "Cash in general is not the yuan unit",
+        "explanation": "钱 is money or a coin in the learner senses: a wallet, spending, loose change, or earning. 元 in its linked guide is the yuan unit, and it also carries the separate meaning first or primary. Twenty 元 states a price. 零钱 is the small cash used to make that price exact. The coin picture for the metal radical of 钱 is a memory aid, not an origin, and it does not define 元."
+      },
+      "quiz": {
+        "question": "A vending machine will not 找零钱. Does this describe a price unit or giving change?",
+        "answer": "It describes giving change. 零钱 can include coins or small-denomination notes, while 元 is a currency unit. The machine example specifically asks for exact coins, but the general word 零钱 is not restricted to coins."
+      },
+      "sources": [
+        {
+          "title": "Site dictionary sources and licenses",
+          "url": "/data-sources/",
+          "scope": "Readings and lexical senses; examples and explanations are original teaching material."
+        }
+      ]
+    },
+    {
+      "glyph": "天",
+      "readingNumeric": "tian1",
+      "words": [
+        {
+          "word": "今天",
+          "pinyin": "jīntiān",
+          "meaning": "today",
+          "note": "今天 identifies today. 天 keeps its first-tone dictionary pronunciation in the pinyin shown here; the whole word names a day, not the sky."
+        },
+        {
+          "word": "明天",
+          "pinyin": "míngtiān",
+          "meaning": "tomorrow",
+          "note": "明天 identifies tomorrow. Its ordinary dictionary form is míngtiān, and the word refers to the next day relative to the speaker."
+        },
+        {
+          "word": "天气",
+          "pinyin": "tiānqì",
+          "meaning": "weather",
+          "note": "天气 names weather. The displayed reading is tiānqì: first-tone 天 followed by fourth-tone 气."
+        },
+        {
+          "word": "每天",
+          "pinyin": "měitiān",
+          "meaning": "every day",
+          "note": "每天 means every day or each day in a routine. The displayed dictionary form is měitiān, with first-tone 天."
+        }
+      ],
+      "sentences": [
+        {
+          "sentence": "天很蓝，今天适合晒被子。",
+          "pinyin": "Tiān hěn lán, jīntiān shìhé shài bèizi.",
+          "translation": "The sky is blue, so today is a good day to air the quilts in the sun.",
+          "note": "The first 天 means sky, while 今天 names the current day. Both use first-tone tiān in this transcription; the surrounding words distinguish their meanings."
+        },
+        {
+          "sentence": "明天的航班改到晚上七点。",
+          "pinyin": "Míngtiān de hángbān gǎi dào wǎnshang qī diǎn.",
+          "translation": "The flight tomorrow has been moved to seven in the evening.",
+          "note": "明天 identifies the day, while 晚上七点 identifies a time within it. The sentence gives a changed schedule rather than a weather description."
+        },
+        {
+          "sentence": "海边的天气变得很快，上午出太阳，下午就下雨了。",
+          "pinyin": "Hǎibiān de tiānqì biàn de hěn kuài, shàngwǔ chū tàiyáng, xiàwǔ jiù xiàyǔ le.",
+          "translation": "The weather on the coast changes quickly: it is sunny in the morning and rains by the afternoon.",
+          "note": "The two parts contrast morning and afternoon in this imagined scene. 天气 names the weather; 得 and 了 are unstressed grammatical syllables here."
+        },
+        {
+          "sentence": "我每天坐两站地铁，然后走路。",
+          "pinyin": "Wǒ měitiān zuò liǎng zhàn dìtiě, ránhòu zǒulù.",
+          "translation": "Every day I ride the subway for two stops and then walk.",
+          "note": "每天 builds a routine. It does not describe the color of the sky or a single date the way 明天 does."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Choose sky, day or weather from the whole expression",
+          "paragraphs": [
+            "The first-tone reading tiān participates in several different everyday meanings. 天 can refer to the sky, and it also appears in words naming a day. With 气 it forms 天气, weather. The character alone gives you a starting connection, but the complete expression tells you which idea belongs in the sentence.",
+            "Begin with three pictures: a blue sky, a calendar and a weather scene. Match each picture with a suitable word or phrase. If you describe the color of the sky, you are doing a different task from arranging something for tomorrow. One familiar written form can help with both tasks without making their meanings identical."
+          ]
+        },
+        {
+          "heading": "Read today, tomorrow and every day as calendar expressions",
+          "paragraphs": [
+            "今天 is today, 明天 is tomorrow and 每天 is every day. The first two depend on the day from which the speaker is talking. 每天 describes repetition rather than identifying one particular date. Decide whether you are locating an event or describing a routine before choosing the expression.",
+            "For a fictional schedule, put one activity under today, another under tomorrow and a repeated activity beside every day. Read the complete phrases and explain their different jobs. Tomorrow is not a fixed weekday or a permanent date: when the speaker’s reference day changes, the date referred to by 明天 changes too."
+          ]
+        },
+        {
+          "heading": "Keep the dictionary tones visible",
+          "paragraphs": [
+            "The pinyin here uses jīntiān, míngtiān and měitiān, with first-tone 天. 天气 is shown as tiānqì. These are the dictionary forms used for the word examples. Do not label 天 as neutral while simultaneously displaying a first-tone mark; those are different claims about the written pronunciation.",
+            "Connected speech can vary in emphasis and rhythm. That does not make every less prominent syllable a lexical neutral tone. Learn the full word and listen to an actual phrase, while keeping the tone marks consistent with the form being taught. A quiet or short delivery alone is not a reason to remove a tone mark."
+          ]
+        },
+        {
+          "heading": "Compare calendar language with weather language",
+          "paragraphs": [
+            "天很蓝 describes the sky. 天气很好 evaluates the weather more broadly. A blue-sky observation does not by itself specify the temperature or every other weather condition. Translate the actual claim rather than adding a forecast that the Chinese sentence never gives.",
+            "日 can also concern a day or the sun in other expressions. You will encounter 星期日 and 星期天 for Sunday, but that does not license replacing 天 with 日 in 今天 or 天气. Learn the complete expression and its normal spelling. Shared English meanings do not make two Chinese characters interchangeable."
+          ]
+        },
+        {
+          "heading": "Use a simple visual prompt, then check the meaning",
+          "paragraphs": [
+            "Imagine a level line above a person-like figure as a memory association for the modern 天 form. It can remind you of something overhead. Label it as a learning picture rather than a historical origin. Compare the actual 天 model with 大 before copying, because the extra upper horizontal stroke matters.",
+            "For review, alternate between a flight schedule, a daily commute and a sky description. Choose the complete expression for each task and explain what information it adds. Heaven is a possible contextual gloss for 天 elsewhere, but it is not a useful translation for the routine calendar and weather words on this page."
+          ]
+        }
+      ],
+      "comparison": {
+        "glyphs": [
+          "天",
+          "大"
+        ],
+        "heading": "A day or a sky is not a size",
+        "explanation": "天 and 大 differ by an additional upper horizontal stroke in 天. 天 can concern the sky or a day, while 大 concerns size and other meanings in its own words. Compare the complete models and retain tiān versus dà; a shared person-like outline does not make the characters interchangeable."
+      },
+      "quiz": {
+        "question": "In 今天天气很好, does the first 天 mean the sky or belong to the word today?",
+        "answer": "It belongs to 今天, today. The second 天 belongs to 天气, weather. Read the complete words jīntiān and tiānqì; both show first-tone tiān here, while the companion characters distinguish the meanings."
+      },
+      "sources": [
+        {
+          "title": "Site dictionary sources and licenses",
+          "url": "/data-sources/",
+          "scope": "Readings and lexical senses; examples and explanations are original teaching material."
+        }
+      ]
+    }
+  ]
+}

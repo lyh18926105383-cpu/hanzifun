@@ -1,0 +1,34 @@
+{
+  "existingArticles": "All six existing article objects unchanged",
+  "reviewDecisions": "Entire existing decision object unchanged",
+  "site/release.json": "SHA256 unchanged",
+  "data/editorial/review-decisions.json": "SHA256 unchanged",
+  "site/adsense-revision.mjs": "SHA256 unchanged",
+  "site/character-flow.mjs": "SHA256 unchanged",
+  "outputs": {
+    "baseline": 3663,
+    "current": 3677,
+    "unchanged": 3662,
+    "changed": [
+      "route-manifest.json"
+    ],
+    "missing": [],
+    "added": [
+      "blog/chinese-name-meaning/index.html",
+      "blog/chinese-zodiac-elements/index.html",
+      "blog/how-to-find-your-chinese-zodiac-element/index.html",
+      "blog/year-of-the-goat-2027/index.html",
+      "site-assets/blog/tool-guides/find-zodiac.png",
+      "site-assets/blog/tool-guides/find-zodiac.svg",
+      "site-assets/blog/tool-guides/goat-2027.png",
+      "site-assets/blog/tool-guides/goat-2027.svg",
+      "site-assets/blog/tool-guides/name-meaning.png",
+      "site-assets/blog/tool-guides/name-meaning.svg",
+      "site-assets/blog/tool-guides/zodiac-elements.png",
+      "site-assets/blog/tool-guides/zodiac-elements.svg",
+      "site-assets/character-depth-layout.v1.css",
+      "site-assets/tool-guides.v1.css"
+    ],
+    "sitemap": "Byte-identical to baseline; 412 URLs"
+  }
+}

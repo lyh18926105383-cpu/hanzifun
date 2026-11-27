@@ -1,0 +1,12 @@
+{
+  "sourceReleaseId": "cedict",
+  "archiveSha256": "e6e14c761ebc1e66ae2ad7b08fc4c577d6927472bb059d70db6111f0c06abee9",
+  "scope": "Dictionary-attested contextual neutral reading omitted from the small existing HSK word slice; source attribution /data-sources/.",
+  "entries": [
+    {
+      "word": "回来",
+      "numeric": "hui2 lai5",
+      "sourceLocator": "cedict_ts.u8:line:23904"
+    }
+  ]
+}

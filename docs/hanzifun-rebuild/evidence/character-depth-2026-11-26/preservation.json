@@ -1,0 +1,44 @@
+{
+  "date": "2026-11-26",
+  "unchangedFromBatchStart": [
+    "site/character-flow.mjs",
+    "scripts/build-site.js",
+    "content/editorial/articles.json",
+    "data/editorial/review-decisions.json",
+    "site/release.json"
+  ],
+  "existingCharacterApprovalsUnchanged": 339,
+  "productionFilesUnchanged": 3663,
+  "productionSitemapCount": 412,
+  "humanReview": "pending; no new teaching/audio signoff",
+  "gitAndDeployment": "no commit/push/deployment performed",
+  "curatedWordSlots": 92,
+  "curatedSentenceSlots": 92,
+  "priorKidsAndBlogPreviewBytesUnchanged": [
+    "/kids/",
+    "/blog/shuo-jiang-tan-chinese/",
+    "/blog/lai-qu-chinese-direction/"
+  ],
+  "sourceHashes": [
+    {
+      "file": "content/character-depth/codex.json",
+      "sha256": "b321a13379834f90fdabb595a20e7c188ae5de010e35b816b83e1c2b33724938"
+    },
+    {
+      "file": "content/character-depth/cursor.json",
+      "sha256": "9cc6e4e56a3e396ce32fb9e7a081adcdc646d2d3ad8c2477f2a309c6b44b39ca"
+    },
+    {
+      "file": "content/character-depth/reading-contexts.json",
+      "sha256": "740800c76e29851ec21900ea9f96759b05c7cf10ba603f6cb920fedba5545d70"
+    },
+    {
+      "file": "site/character-depth.mjs",
+      "sha256": "95ffb2ee1e7e13cb5a6cafe446a704782ca662c1f255f2ae4655ce6add936f64"
+    },
+    {
+      "file": "site/adsense-revision.mjs",
+      "sha256": "3e507fbafb9d5acd020aafe455a55c4a16dabf2e9630f6ea2f4f4a3ec93f95b9"
+    }
+  ]
+}

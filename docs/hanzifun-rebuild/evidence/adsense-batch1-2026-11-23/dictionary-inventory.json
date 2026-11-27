@@ -1,0 +1,1358 @@
+[
+  {
+    "route": "/dictionary/脖/",
+    "englishWords": 166
+  },
+  {
+    "route": "/dictionary/臂/",
+    "englishWords": 167
+  },
+  {
+    "route": "/dictionary/睛/",
+    "englishWords": 170
+  },
+  {
+    "route": "/dictionary/规/",
+    "englishWords": 176
+  },
+  {
+    "route": "/dictionary/夜/",
+    "englishWords": 177
+  },
+  {
+    "route": "/dictionary/眉/",
+    "englishWords": 177
+  },
+  {
+    "route": "/dictionary/腿/",
+    "englishWords": 177
+  },
+  {
+    "route": "/dictionary/蚕/",
+    "englishWords": 177
+  },
+  {
+    "route": "/dictionary/嘴/",
+    "englishWords": 178
+  },
+  {
+    "route": "/dictionary/姐/",
+    "englishWords": 178
+  },
+  {
+    "route": "/dictionary/孩/",
+    "englishWords": 181
+  },
+  {
+    "route": "/dictionary/插/",
+    "englishWords": 181
+  },
+  {
+    "route": "/dictionary/军/",
+    "englishWords": 183
+  },
+  {
+    "route": "/dictionary/惊/",
+    "englishWords": 183
+  },
+  {
+    "route": "/dictionary/孙/",
+    "englishWords": 184
+  },
+  {
+    "route": "/dictionary/叔/",
+    "englishWords": 185
+  },
+  {
+    "route": "/dictionary/姓/",
+    "englishWords": 185
+  },
+  {
+    "route": "/dictionary/浪/",
+    "englishWords": 185
+  },
+  {
+    "route": "/dictionary/四/",
+    "englishWords": 186
+  },
+  {
+    "route": "/dictionary/椅/",
+    "englishWords": 186
+  },
+  {
+    "route": "/dictionary/雪/",
+    "englishWords": 186
+  },
+  {
+    "route": "/dictionary/饼/",
+    "englishWords": 186
+  },
+  {
+    "route": "/dictionary/鼻/",
+    "englishWords": 186
+  },
+  {
+    "route": "/dictionary/力/",
+    "englishWords": 187
+  },
+  {
+    "route": "/dictionary/朗/",
+    "englishWords": 188
+  },
+  {
+    "route": "/dictionary/秋/",
+    "englishWords": 188
+  },
+  {
+    "route": "/dictionary/妈/",
+    "englishWords": 189
+  },
+  {
+    "route": "/dictionary/蛋/",
+    "englishWords": 189
+  },
+  {
+    "route": "/dictionary/千/",
+    "englishWords": 190
+  },
+  {
+    "route": "/dictionary/怕/",
+    "englishWords": 190
+  },
+  {
+    "route": "/dictionary/旁/",
+    "englishWords": 191
+  },
+  {
+    "route": "/dictionary/问/",
+    "englishWords": 191
+  },
+  {
+    "route": "/dictionary/害/",
+    "englishWords": 192
+  },
+  {
+    "route": "/dictionary/昨/",
+    "englishWords": 192
+  },
+  {
+    "route": "/dictionary/欢/",
+    "englishWords": 192
+  },
+  {
+    "route": "/dictionary/茶/",
+    "englishWords": 192
+  },
+  {
+    "route": "/dictionary/光/",
+    "englishWords": 193
+  },
+  {
+    "route": "/dictionary/妹/",
+    "englishWords": 193
+  },
+  {
+    "route": "/dictionary/禾/",
+    "englishWords": 193
+  },
+  {
+    "route": "/dictionary/钱/",
+    "englishWords": 193
+  },
+  {
+    "route": "/dictionary/呆/",
+    "englishWords": 194
+  },
+  {
+    "route": "/dictionary/她/",
+    "englishWords": 194
+  },
+  {
+    "route": "/dictionary/果/",
+    "englishWords": 194
+  },
+  {
+    "route": "/dictionary/百/",
+    "englishWords": 194
+  },
+  {
+    "route": "/dictionary/三/",
+    "englishWords": 195
+  },
+  {
+    "route": "/dictionary/二/",
+    "englishWords": 195
+  },
+  {
+    "route": "/dictionary/保/",
+    "englishWords": 195
+  },
+  {
+    "route": "/dictionary/候/",
+    "englishWords": 195
+  },
+  {
+    "route": "/dictionary/事/",
+    "englishWords": 196
+  },
+  {
+    "route": "/dictionary/命/",
+    "englishWords": 196
+  },
+  {
+    "route": "/dictionary/眼/",
+    "englishWords": 196
+  },
+  {
+    "route": "/dictionary/饺/",
+    "englishWords": 196
+  },
+  {
+    "route": "/dictionary/冷/",
+    "englishWords": 197
+  },
+  {
+    "route": "/dictionary/朋/",
+    "englishWords": 197
+  },
+  {
+    "route": "/dictionary/瓜/",
+    "englishWords": 197
+  },
+  {
+    "route": "/dictionary/谁/",
+    "englishWords": 197
+  },
+  {
+    "route": "/dictionary/半/",
+    "englishWords": 198
+  },
+  {
+    "route": "/dictionary/然/",
+    "englishWords": 198
+  },
+  {
+    "route": "/dictionary/主/",
+    "englishWords": 199
+  },
+  {
+    "route": "/dictionary/双/",
+    "englishWords": 199
+  },
+  {
+    "route": "/dictionary/泉/",
+    "englishWords": 199
+  },
+  {
+    "route": "/dictionary/爸/",
+    "englishWords": 199
+  },
+  {
+    "route": "/dictionary/哥/",
+    "englishWords": 200
+  },
+  {
+    "route": "/dictionary/早/",
+    "englishWords": 200
+  },
+  {
+    "route": "/dictionary/林/",
+    "englishWords": 200
+  },
+  {
+    "route": "/dictionary/狗/",
+    "englishWords": 200
+  },
+  {
+    "route": "/dictionary/睡/",
+    "englishWords": 200
+  },
+  {
+    "route": "/dictionary/友/",
+    "englishWords": 202
+  },
+  {
+    "route": "/dictionary/国/",
+    "englishWords": 202
+  },
+  {
+    "route": "/dictionary/左/",
+    "englishWords": 202
+  },
+  {
+    "route": "/dictionary/肚/",
+    "englishWords": 202
+  },
+  {
+    "route": "/dictionary/久/",
+    "englishWords": 203
+  },
+  {
+    "route": "/dictionary/忙/",
+    "englishWords": 203
+  },
+  {
+    "route": "/dictionary/招/",
+    "englishWords": 204
+  },
+  {
+    "route": "/dictionary/步/",
+    "englishWords": 204
+  },
+  {
+    "route": "/dictionary/鸡/",
+    "englishWords": 204
+  },
+  {
+    "route": "/dictionary/七/",
+    "englishWords": 205
+  },
+  {
+    "route": "/dictionary/饭/",
+    "englishWords": 205
+  },
+  {
+    "route": "/dictionary/借/",
+    "englishWords": 206
+  },
+  {
+    "route": "/dictionary/医/",
+    "englishWords": 206
+  },
+  {
+    "route": "/dictionary/夏/",
+    "englishWords": 206
+  },
+  {
+    "route": "/dictionary/很/",
+    "englishWords": 206
+  },
+  {
+    "route": "/dictionary/怎/",
+    "englishWords": 206
+  },
+  {
+    "route": "/dictionary/群/",
+    "englishWords": 206
+  },
+  {
+    "route": "/dictionary/遍/",
+    "englishWords": 206
+  },
+  {
+    "route": "/dictionary/九/",
+    "englishWords": 207
+  },
+  {
+    "route": "/dictionary/我/",
+    "englishWords": 207
+  },
+  {
+    "route": "/dictionary/裁/",
+    "englishWords": 207
+  },
+  {
+    "route": "/dictionary/晚/",
+    "englishWords": 208
+  },
+  {
+    "route": "/dictionary/八/",
+    "englishWords": 209
+  },
+  {
+    "route": "/dictionary/苹/",
+    "englishWords": 209
+  },
+  {
+    "route": "/dictionary/院/",
+    "englishWords": 209
+  },
+  {
+    "route": "/dictionary/找/",
+    "englishWords": 210
+  },
+  {
+    "route": "/dictionary/木/",
+    "englishWords": 210
+  },
+  {
+    "route": "/dictionary/课/",
+    "englishWords": 210
+  },
+  {
+    "route": "/dictionary/卖/",
+    "englishWords": 211
+  },
+  {
+    "route": "/dictionary/团/",
+    "englishWords": 211
+  },
+  {
+    "route": "/dictionary/尖/",
+    "englishWords": 211
+  },
+  {
+    "route": "/dictionary/工/",
+    "englishWords": 211
+  },
+  {
+    "route": "/dictionary/月/",
+    "englishWords": 211
+  },
+  {
+    "route": "/dictionary/歌/",
+    "englishWords": 211
+  },
+  {
+    "route": "/dictionary/法/",
+    "englishWords": 211
+  },
+  {
+    "route": "/dictionary/男/",
+    "englishWords": 211
+  },
+  {
+    "route": "/dictionary/他/",
+    "englishWords": 212
+  },
+  {
+    "route": "/dictionary/右/",
+    "englishWords": 212
+  },
+  {
+    "route": "/dictionary/天/",
+    "englishWords": 212
+  },
+  {
+    "route": "/dictionary/宜/",
+    "englishWords": 212
+  },
+  {
+    "route": "/dictionary/原/",
+    "englishWords": 213
+  },
+  {
+    "route": "/dictionary/圆/",
+    "englishWords": 213
+  },
+  {
+    "route": "/dictionary/客/",
+    "englishWords": 213
+  },
+  {
+    "route": "/dictionary/清/",
+    "englishWords": 213
+  },
+  {
+    "route": "/dictionary/脑/",
+    "englishWords": 213
+  },
+  {
+    "route": "/dictionary/豆/",
+    "englishWords": 213
+  },
+  {
+    "route": "/dictionary/黑/",
+    "englishWords": 213
+  },
+  {
+    "route": "/dictionary/请/",
+    "englishWords": 214
+  },
+  {
+    "route": "/dictionary/川/",
+    "englishWords": 216
+  },
+  {
+    "route": "/dictionary/师/",
+    "englishWords": 216
+  },
+  {
+    "route": "/dictionary/您/",
+    "englishWords": 216
+  },
+  {
+    "route": "/dictionary/时/",
+    "englishWords": 216
+  },
+  {
+    "route": "/dictionary/桌/",
+    "englishWords": 216
+  },
+  {
+    "route": "/dictionary/西/",
+    "englishWords": 216
+  },
+  {
+    "route": "/dictionary/样/",
+    "englishWords": 217
+  },
+  {
+    "route": "/dictionary/租/",
+    "englishWords": 217
+  },
+  {
+    "route": "/dictionary/进/",
+    "englishWords": 217
+  },
+  {
+    "route": "/dictionary/它/",
+    "englishWords": 218
+  },
+  {
+    "route": "/dictionary/所/",
+    "englishWords": 218
+  },
+  {
+    "route": "/dictionary/些/",
+    "englishWords": 219
+  },
+  {
+    "route": "/dictionary/们/",
+    "englishWords": 219
+  },
+  {
+    "route": "/dictionary/公/",
+    "englishWords": 219
+  },
+  {
+    "route": "/dictionary/奶/",
+    "englishWords": 219
+  },
+  {
+    "route": "/dictionary/五/",
+    "englishWords": 220
+  },
+  {
+    "route": "/dictionary/十/",
+    "englishWords": 220
+  },
+  {
+    "route": "/dictionary/外/",
+    "englishWords": 220
+  },
+  {
+    "route": "/dictionary/山/",
+    "englishWords": 220
+  },
+  {
+    "route": "/dictionary/杯/",
+    "englishWords": 220
+  },
+  {
+    "route": "/dictionary/火/",
+    "englishWords": 220
+  },
+  {
+    "route": "/dictionary/肉/",
+    "englishWords": 220
+  },
+  {
+    "route": "/dictionary/谢/",
+    "englishWords": 220
+  },
+  {
+    "route": "/dictionary/休/",
+    "englishWords": 221
+  },
+  {
+    "route": "/dictionary/房/",
+    "englishWords": 221
+  },
+  {
+    "route": "/dictionary/拍/",
+    "englishWords": 221
+  },
+  {
+    "route": "/dictionary/视/",
+    "englishWords": 221
+  },
+  {
+    "route": "/dictionary/北/",
+    "englishWords": 222
+  },
+  {
+    "route": "/dictionary/唱/",
+    "englishWords": 222
+  },
+  {
+    "route": "/dictionary/小/",
+    "englishWords": 222
+  },
+  {
+    "route": "/dictionary/士/",
+    "englishWords": 223
+  },
+  {
+    "route": "/dictionary/学/",
+    "englishWords": 223
+  },
+  {
+    "route": "/dictionary/常/",
+    "englishWords": 223
+  },
+  {
+    "route": "/dictionary/太/",
+    "englishWords": 224
+  },
+  {
+    "route": "/dictionary/岁/",
+    "englishWords": 224
+  },
+  {
+    "route": "/dictionary/影/",
+    "englishWords": 224
+  },
+  {
+    "route": "/dictionary/现/",
+    "englishWords": 224
+  },
+  {
+    "route": "/dictionary/语/",
+    "englishWords": 224
+  },
+  {
+    "route": "/dictionary/市/",
+    "englishWords": 225
+  },
+  {
+    "route": "/dictionary/人/",
+    "englishWords": 226
+  },
+  {
+    "route": "/dictionary/店/",
+    "englishWords": 226
+  },
+  {
+    "route": "/dictionary/汉/",
+    "englishWords": 226
+  },
+  {
+    "route": "/dictionary/司/",
+    "englishWords": 227
+  },
+  {
+    "route": "/dictionary/热/",
+    "englishWords": 227
+  },
+  {
+    "route": "/dictionary/前/",
+    "englishWords": 228
+  },
+  {
+    "route": "/dictionary/安/",
+    "englishWords": 228
+  },
+  {
+    "route": "/dictionary/米/",
+    "englishWords": 228
+  },
+  {
+    "route": "/dictionary/能/",
+    "englishWords": 228
+  },
+  {
+    "route": "/dictionary/菜/",
+    "englishWords": 228
+  },
+  {
+    "route": "/dictionary/名/",
+    "englishWords": 229
+  },
+  {
+    "route": "/dictionary/明/",
+    "englishWords": 229
+  },
+  {
+    "route": "/dictionary/真/",
+    "englishWords": 229
+  },
+  {
+    "route": "/dictionary/话/",
+    "englishWords": 229
+  },
+  {
+    "route": "/dictionary/今/",
+    "englishWords": 230
+  },
+  {
+    "route": "/dictionary/做/",
+    "englishWords": 230
+  },
+  {
+    "route": "/dictionary/办/",
+    "englishWords": 230
+  },
+  {
+    "route": "/dictionary/文/",
+    "englishWords": 230
+  },
+  {
+    "route": "/dictionary/贵/",
+    "englishWords": 230
+  },
+  {
+    "route": "/dictionary/商/",
+    "englishWords": 231
+  },
+  {
+    "route": "/dictionary/字/",
+    "englishWords": 231
+  },
+  {
+    "route": "/dictionary/爱/",
+    "englishWords": 231
+  },
+  {
+    "route": "/dictionary/身/",
+    "englishWords": 231
+  },
+  {
+    "route": "/dictionary/口/",
+    "englishWords": 232
+  },
+  {
+    "route": "/dictionary/吃/",
+    "englishWords": 232
+  },
+  {
+    "route": "/dictionary/向/",
+    "englishWords": 232
+  },
+  {
+    "route": "/dictionary/多/",
+    "englishWords": 232
+  },
+  {
+    "route": "/dictionary/零/",
+    "englishWords": 232
+  },
+  {
+    "route": "/dictionary/周/",
+    "englishWords": 233
+  },
+  {
+    "route": "/dictionary/床/",
+    "englishWords": 233
+  },
+  {
+    "route": "/dictionary/不/",
+    "englishWords": 234
+  },
+  {
+    "route": "/dictionary/午/",
+    "englishWords": 234
+  },
+  {
+    "route": "/dictionary/儿/",
+    "englishWords": 235
+  },
+  {
+    "route": "/dictionary/认/",
+    "englishWords": 235
+  },
+  {
+    "route": "/dictionary/南/",
+    "englishWords": 236
+  },
+  {
+    "route": "/dictionary/挂/",
+    "englishWords": 236
+  },
+  {
+    "route": "/dictionary/方/",
+    "englishWords": 236
+  },
+  {
+    "route": "/dictionary/你/",
+    "englishWords": 237
+  },
+  {
+    "route": "/dictionary/后/",
+    "englishWords": 237
+  },
+  {
+    "route": "/dictionary/才/",
+    "englishWords": 237
+  },
+  {
+    "route": "/dictionary/机/",
+    "englishWords": 237
+  },
+  {
+    "route": "/dictionary/病/",
+    "englishWords": 237
+  },
+  {
+    "route": "/dictionary/题/",
+    "englishWords": 237
+  },
+  {
+    "route": "/dictionary/一/",
+    "englishWords": 238
+  },
+  {
+    "route": "/dictionary/买/",
+    "englishWords": 238
+  },
+  {
+    "route": "/dictionary/件/",
+    "englishWords": 238
+  },
+  {
+    "route": "/dictionary/块/",
+    "englishWords": 238
+  },
+  {
+    "route": "/dictionary/壳/",
+    "englishWords": 238
+  },
+  {
+    "route": "/dictionary/新/",
+    "englishWords": 238
+  },
+  {
+    "route": "/dictionary/条/",
+    "englishWords": 238
+  },
+  {
+    "route": "/dictionary/第/",
+    "englishWords": 238
+  },
+  {
+    "route": "/dictionary/日/",
+    "englishWords": 239
+  },
+  {
+    "route": "/dictionary/超/",
+    "englishWords": 239
+  },
+  {
+    "route": "/dictionary/水/",
+    "englishWords": 240
+  },
+  {
+    "route": "/dictionary/亮/",
+    "englishWords": 242
+  },
+  {
+    "route": "/dictionary/喜/",
+    "englishWords": 242
+  },
+  {
+    "route": "/dictionary/是/",
+    "englishWords": 242
+  },
+  {
+    "route": "/dictionary/飞/",
+    "englishWords": 242
+  },
+  {
+    "route": "/dictionary/住/",
+    "englishWords": 244
+  },
+  {
+    "route": "/dictionary/叫/",
+    "englishWords": 244
+  },
+  {
+    "route": "/dictionary/在/",
+    "englishWords": 244
+  },
+  {
+    "route": "/dictionary/女/",
+    "englishWords": 244
+  },
+  {
+    "route": "/dictionary/息/",
+    "englishWords": 244
+  },
+  {
+    "route": "/dictionary/期/",
+    "englishWords": 245
+  },
+  {
+    "route": "/dictionary/东/",
+    "englishWords": 246
+  },
+  {
+    "route": "/dictionary/同/",
+    "englishWords": 246
+  },
+  {
+    "route": "/dictionary/说/",
+    "englishWords": 246
+  },
+  {
+    "route": "/dictionary/年/",
+    "englishWords": 247
+  },
+  {
+    "route": "/dictionary/里/",
+    "englishWords": 247
+  },
+  {
+    "route": "/dictionary/门/",
+    "englishWords": 247
+  },
+  {
+    "route": "/dictionary/习/",
+    "englishWords": 248
+  },
+  {
+    "route": "/dictionary/书/",
+    "englishWords": 248
+  },
+  {
+    "route": "/dictionary/钟/",
+    "englishWords": 248
+  },
+  {
+    "route": "/dictionary/两/",
+    "englishWords": 249
+  },
+  {
+    "route": "/dictionary/元/",
+    "englishWords": 249
+  },
+  {
+    "route": "/dictionary/下/",
+    "englishWords": 250
+  },
+  {
+    "route": "/dictionary/喝/",
+    "englishWords": 250
+  },
+  {
+    "route": "/dictionary/猫/",
+    "englishWords": 250
+  },
+  {
+    "route": "/dictionary/用/",
+    "englishWords": 250
+  },
+  {
+    "route": "/dictionary/什/",
+    "englishWords": 251
+  },
+  {
+    "route": "/dictionary/呼/",
+    "englishWords": 251
+  },
+  {
+    "route": "/dictionary/有/",
+    "englishWords": 251
+  },
+  {
+    "route": "/dictionary/边/",
+    "englishWords": 251
+  },
+  {
+    "route": "/dictionary/牛/",
+    "englishWords": 252
+  },
+  {
+    "route": "/dictionary/知/",
+    "englishWords": 252
+  },
+  {
+    "route": "/dictionary/答/",
+    "englishWords": 252
+  },
+  {
+    "route": "/dictionary/冠/",
+    "englishWords": 253
+  },
+  {
+    "route": "/dictionary/荷/",
+    "englishWords": 254
+  },
+  {
+    "route": "/dictionary/坐/",
+    "englishWords": 255
+  },
+  {
+    "route": "/dictionary/写/",
+    "englishWords": 256
+  },
+  {
+    "route": "/dictionary/高/",
+    "englishWords": 256
+  },
+  {
+    "route": "/dictionary/气/",
+    "englishWords": 257
+  },
+  {
+    "route": "/dictionary/玩/",
+    "englishWords": 257
+  },
+  {
+    "route": "/dictionary/想/",
+    "englishWords": 258
+  },
+  {
+    "route": "/dictionary/给/",
+    "englishWords": 259
+  },
+  {
+    "route": "/dictionary/家/",
+    "englishWords": 260
+  },
+  {
+    "route": "/dictionary/少/",
+    "englishWords": 260
+  },
+  {
+    "route": "/dictionary/龟/",
+    "englishWords": 260
+  },
+  {
+    "route": "/dictionary/发/",
+    "englishWords": 261
+  },
+  {
+    "route": "/dictionary/听/",
+    "englishWords": 261
+  },
+  {
+    "route": "/dictionary/对/",
+    "englishWords": 261
+  },
+  {
+    "route": "/dictionary/到/",
+    "englishWords": 263
+  },
+  {
+    "route": "/dictionary/电/",
+    "englishWords": 263
+  },
+  {
+    "route": "/dictionary/也/",
+    "englishWords": 264
+  },
+  {
+    "route": "/dictionary/老/",
+    "englishWords": 265
+  },
+  {
+    "route": "/dictionary/识/",
+    "englishWords": 265
+  },
+  {
+    "route": "/dictionary/这/",
+    "englishWords": 265
+  },
+  {
+    "route": "/dictionary/先/",
+    "englishWords": 266
+  },
+  {
+    "route": "/dictionary/雨/",
+    "englishWords": 266
+  },
+  {
+    "route": "/dictionary/再/",
+    "englishWords": 267
+  },
+  {
+    "route": "/dictionary/非/",
+    "englishWords": 268
+  },
+  {
+    "route": "/dictionary/地/",
+    "englishWords": 269
+  },
+  {
+    "route": "/dictionary/弟/",
+    "englishWords": 269
+  },
+  {
+    "route": "/dictionary/都/",
+    "englishWords": 269
+  },
+  {
+    "route": "/dictionary/没/",
+    "englishWords": 270
+  },
+  {
+    "route": "/dictionary/班/",
+    "englishWords": 272
+  },
+  {
+    "route": "/dictionary/京/",
+    "englishWords": 273
+  },
+  {
+    "route": "/dictionary/包/",
+    "englishWords": 273
+  },
+  {
+    "route": "/dictionary/正/",
+    "englishWords": 273
+  },
+  {
+    "route": "/dictionary/本/",
+    "englishWords": 274
+  },
+  {
+    "route": "/dictionary/大/",
+    "englishWords": 276
+  },
+  {
+    "route": "/dictionary/校/",
+    "englishWords": 276
+  },
+  {
+    "route": "/dictionary/生/",
+    "englishWords": 277
+  },
+  {
+    "route": "/dictionary/个/",
+    "englishWords": 279
+  },
+  {
+    "route": "/dictionary/还/",
+    "englishWords": 280
+  },
+  {
+    "route": "/dictionary/便/",
+    "englishWords": 281
+  },
+  {
+    "route": "/dictionary/间/",
+    "englishWords": 281
+  },
+  {
+    "route": "/dictionary/几/",
+    "englishWords": 282
+  },
+  {
+    "route": "/dictionary/手/",
+    "englishWords": 282
+  },
+  {
+    "route": "/dictionary/以/",
+    "englishWords": 283
+  },
+  {
+    "route": "/dictionary/相/",
+    "englishWords": 283
+  },
+  {
+    "route": "/dictionary/面/",
+    "englishWords": 283
+  },
+  {
+    "route": "/dictionary/出/",
+    "englishWords": 284
+  },
+  {
+    "route": "/dictionary/衣/",
+    "englishWords": 284
+  },
+  {
+    "route": "/dictionary/系/",
+    "englishWords": 285
+  },
+  {
+    "route": "/dictionary/见/",
+    "englishWords": 285
+  },
+  {
+    "route": "/dictionary/回/",
+    "englishWords": 286
+  },
+  {
+    "route": "/dictionary/关/",
+    "englishWords": 287
+  },
+  {
+    "route": "/dictionary/起/",
+    "englishWords": 287
+  },
+  {
+    "route": "/dictionary/只/",
+    "englishWords": 288
+  },
+  {
+    "route": "/dictionary/喂/",
+    "englishWords": 290
+  },
+  {
+    "route": "/dictionary/比/",
+    "englishWords": 290
+  },
+  {
+    "route": "/dictionary/读/",
+    "englishWords": 291
+  },
+  {
+    "route": "/dictionary/漂/",
+    "englishWords": 292
+  },
+  {
+    "route": "/dictionary/白/",
+    "englishWords": 293
+  },
+  {
+    "route": "/dictionary/来/",
+    "englishWords": 296
+  },
+  {
+    "route": "/dictionary/道/",
+    "englishWords": 297
+  },
+  {
+    "route": "/dictionary/开/",
+    "englishWords": 298
+  },
+  {
+    "route": "/dictionary/中/",
+    "englishWords": 299
+  },
+  {
+    "route": "/dictionary/觉/",
+    "englishWords": 299
+  },
+  {
+    "route": "/dictionary/作/",
+    "englishWords": 300
+  },
+  {
+    "route": "/dictionary/可/",
+    "englishWords": 300
+  },
+  {
+    "route": "/dictionary/去/",
+    "englishWords": 301
+  },
+  {
+    "route": "/dictionary/上/",
+    "englishWords": 302
+  },
+  {
+    "route": "/dictionary/服/",
+    "englishWords": 302
+  },
+  {
+    "route": "/dictionary/要/",
+    "englishWords": 304
+  },
+  {
+    "route": "/dictionary/点/",
+    "englishWords": 305
+  },
+  {
+    "route": "/dictionary/穿/",
+    "englishWords": 305
+  },
+  {
+    "route": "/dictionary/长/",
+    "englishWords": 305
+  },
+  {
+    "route": "/dictionary/为/",
+    "englishWords": 309
+  },
+  {
+    "route": "/dictionary/吗/",
+    "englishWords": 309
+  },
+  {
+    "route": "/dictionary/兴/",
+    "englishWords": 311
+  },
+  {
+    "route": "/dictionary/车/",
+    "englishWords": 311
+  },
+  {
+    "route": "/dictionary/么/",
+    "englishWords": 313
+  },
+  {
+    "route": "/dictionary/子/",
+    "englishWords": 315
+  },
+  {
+    "route": "/dictionary/会/",
+    "englishWords": 319
+  },
+  {
+    "route": "/dictionary/当/",
+    "englishWords": 321
+  },
+  {
+    "route": "/dictionary/打/",
+    "englishWords": 322
+  },
+  {
+    "route": "/dictionary/分/",
+    "englishWords": 324
+  },
+  {
+    "route": "/dictionary/呢/",
+    "englishWords": 324
+  },
+  {
+    "route": "/dictionary/吧/",
+    "englishWords": 329
+  },
+  {
+    "route": "/dictionary/过/",
+    "englishWords": 329
+  },
+  {
+    "route": "/dictionary/号/",
+    "englishWords": 334
+  },
+  {
+    "route": "/dictionary/好/",
+    "englishWords": 334
+  },
+  {
+    "route": "/dictionary/称/",
+    "englishWords": 337
+  },
+  {
+    "route": "/dictionary/那/",
+    "englishWords": 337
+  },
+  {
+    "route": "/dictionary/哪/",
+    "englishWords": 343
+  },
+  {
+    "route": "/dictionary/看/",
+    "englishWords": 343
+  },
+  {
+    "route": "/dictionary/了/",
+    "englishWords": 370
+  },
+  {
+    "route": "/dictionary/得/",
+    "englishWords": 408
+  },
+  {
+    "route": "/dictionary/的/",
+    "englishWords": 421
+  },
+  {
+    "route": "/dictionary/和/",
+    "englishWords": 482
+  },
+  {
+    "route": "/dictionary/快/",
+    "englishWords": 1044
+  },
+  {
+    "route": "/dictionary/星/",
+    "englishWords": 1143
+  },
+  {
+    "route": "/dictionary/六/",
+    "englishWords": 1181
+  }
+]

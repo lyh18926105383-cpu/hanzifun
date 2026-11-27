@@ -1,0 +1,406 @@
+{
+  "researched": "2026-11-26",
+  "surface": "Existing logged-in Chrome GeFei SEO Agent web app; website gift credits",
+  "sourceUrl": "https://seo.web.cafe/chat/c/66d95124de9e4fe886527fdab501b5d7",
+  "method": "Agent displayed real keyword_volume tool results, described as Google Ads Keyword Planner estimates; not independently accessed Google Ads",
+  "region": "us",
+  "language": "en",
+  "period": "12-month average; monthly data through 2026-10; rounded estimates",
+  "queriesChecked": 38,
+  "websiteCreditsUsed": 18,
+  "websiteGiftCreditsRemainingObserved": 409,
+  "selected": [
+    {
+      "glyph": "力",
+      "query": "chinese character for strength",
+      "monthlyAverage": 1600,
+      "latestMonth": 1300,
+      "caveat": "Query/close-variant group estimate; not exclusive traffic for 力; do not add symbol variant."
+    },
+    {
+      "glyph": "安",
+      "query": "chinese character for peace",
+      "monthlyAverage": 480,
+      "latestMonth": 390,
+      "caveat": "Peace also matches 和/平; explain calm/safe in context; do not claim exclusive demand."
+    },
+    {
+      "glyph": "家",
+      "query": "chinese character for home",
+      "monthlyAverage": 260,
+      "latestMonth": 210,
+      "caveat": "Home/family intent."
+    },
+    {
+      "glyph": "女",
+      "query": "chinese character for woman",
+      "monthlyAverage": 210,
+      "latestMonth": 210,
+      "caveat": "Woman/female; teach context and neutral language."
+    },
+    {
+      "glyph": "茶",
+      "query": "chinese character for tea",
+      "monthlyAverage": 210,
+      "latestMonth": 210,
+      "caveat": "Tea character, everyday drink words."
+    },
+    {
+      "glyph": "友",
+      "query": "chinese character for friend",
+      "monthlyAverage": 210,
+      "latestMonth": 140,
+      "caveat": "Friend may mean 朋友 as a whole word; explain 友 as a component/word part."
+    },
+    {
+      "glyph": "大",
+      "query": "chinese character for big",
+      "monthlyAverage": 170,
+      "latestMonth": 170,
+      "caveat": "Big/large; contextual growth reading in 长大 uses dà."
+    },
+    {
+      "glyph": "书",
+      "query": "chinese character for book",
+      "monthlyAverage": 170,
+      "latestMonth": 210,
+      "caveat": "Book/written material; avoid dictionary versus handwritten title confusion."
+    },
+    {
+      "glyph": "钱",
+      "query": "chinese character for money",
+      "monthlyAverage": 170,
+      "latestMonth": 140,
+      "caveat": "Money; learning examples only, no financial advice."
+    },
+    {
+      "glyph": "天",
+      "query": "chinese character for heaven",
+      "monthlyAverage": 110,
+      "latestMonth": 90,
+      "caveat": "Also chinese character for sky=90/month; do not add overlapping queries; explain sky/day and contextual heaven."
+    }
+  ],
+  "excluded": {
+    "马": "no published dictionary route; no new pages in this task",
+    "中/国": "china query can mean entire 中国 word",
+    "是/吃": "ambiguous pinyin-query volumes cannot be assigned exclusively to one character",
+    "饭": "rice query may mean 米; exclude this weak mapping"
+  },
+  "claimsNotMade": [
+    "These are not literal single-character search volumes",
+    "No conversion, ranking or AdSense approval promise",
+    "Keyword overlap not summed"
+  ],
+  "allQueryResults": [
+    {
+      "query": "chinese character for big",
+      "possibleGlyphs": "大",
+      "monthlyAverage": 170,
+      "latestMonth": 170,
+      "dataThrough": "2026-10",
+      "batch": 1
+    },
+    {
+      "query": "chinese character for small",
+      "possibleGlyphs": "小",
+      "monthlyAverage": 70,
+      "latestMonth": 70,
+      "dataThrough": "2026-10",
+      "batch": 1
+    },
+    {
+      "query": "chinese character for china",
+      "possibleGlyphs": "中/国",
+      "monthlyAverage": 480,
+      "latestMonth": 390,
+      "dataThrough": "2026-10",
+      "batch": 1
+    },
+    {
+      "query": "zhong meaning in chinese",
+      "possibleGlyphs": "中",
+      "monthlyAverage": 30,
+      "latestMonth": 20,
+      "dataThrough": "2026-10",
+      "batch": 1
+    },
+    {
+      "query": "guo meaning in chinese",
+      "possibleGlyphs": "国",
+      "monthlyAverage": 40,
+      "latestMonth": 50,
+      "dataThrough": "2026-10",
+      "batch": 1
+    },
+    {
+      "query": "wo meaning in chinese",
+      "possibleGlyphs": "我",
+      "monthlyAverage": 50,
+      "latestMonth": 70,
+      "dataThrough": "2026-10",
+      "batch": 1
+    },
+    {
+      "query": "ni meaning in chinese",
+      "possibleGlyphs": "你",
+      "monthlyAverage": 90,
+      "latestMonth": 140,
+      "dataThrough": "2026-10",
+      "batch": 1
+    },
+    {
+      "query": "chinese character for sky",
+      "possibleGlyphs": "天",
+      "monthlyAverage": 90,
+      "latestMonth": 110,
+      "dataThrough": "2026-10",
+      "batch": 1
+    },
+    {
+      "query": "chinese character for heaven",
+      "possibleGlyphs": "天",
+      "monthlyAverage": 110,
+      "latestMonth": 90,
+      "dataThrough": "2026-10",
+      "batch": 1
+    },
+    {
+      "query": "chinese character for home",
+      "possibleGlyphs": "家",
+      "monthlyAverage": 260,
+      "latestMonth": 210,
+      "dataThrough": "2026-10",
+      "batch": 1
+    },
+    {
+      "query": "chinese character for book",
+      "possibleGlyphs": "书",
+      "monthlyAverage": 170,
+      "latestMonth": 210,
+      "dataThrough": "2026-10",
+      "batch": 1
+    },
+    {
+      "query": "chinese character for hand",
+      "possibleGlyphs": "手",
+      "monthlyAverage": 40,
+      "latestMonth": 50,
+      "dataThrough": "2026-10",
+      "batch": 1
+    },
+    {
+      "query": "chinese character for mouth",
+      "possibleGlyphs": "口",
+      "monthlyAverage": 70,
+      "latestMonth": 90,
+      "dataThrough": "2026-10",
+      "batch": 1
+    },
+    {
+      "query": "sheng meaning in chinese",
+      "possibleGlyphs": "生",
+      "monthlyAverage": 10,
+      "latestMonth": 20,
+      "dataThrough": "2026-10",
+      "batch": 1
+    },
+    {
+      "query": "chinese character for woman",
+      "possibleGlyphs": "女",
+      "monthlyAverage": 210,
+      "latestMonth": 210,
+      "dataThrough": "2026-10",
+      "batch": 1
+    },
+    {
+      "query": "chinese character for child",
+      "possibleGlyphs": "子",
+      "monthlyAverage": 0,
+      "latestMonth": 0,
+      "dataThrough": "2026-09",
+      "batch": 1
+    },
+    {
+      "query": "chi meaning in chinese",
+      "possibleGlyphs": "吃",
+      "monthlyAverage": 390,
+      "latestMonth": 320,
+      "dataThrough": "2026-10",
+      "batch": 1
+    },
+    {
+      "query": "qu meaning in chinese",
+      "possibleGlyphs": "去",
+      "monthlyAverage": 10,
+      "latestMonth": 10,
+      "dataThrough": "2026-10",
+      "batch": 1
+    },
+    {
+      "query": "hui meaning in chinese",
+      "possibleGlyphs": "回",
+      "monthlyAverage": 30,
+      "latestMonth": 30,
+      "dataThrough": "2026-10",
+      "batch": 1
+    },
+    {
+      "query": "kan meaning in chinese",
+      "possibleGlyphs": "看",
+      "monthlyAverage": 10,
+      "latestMonth": 10,
+      "dataThrough": "2026-10",
+      "batch": 1
+    },
+    {
+      "query": "ting meaning in chinese",
+      "possibleGlyphs": "听",
+      "monthlyAverage": 70,
+      "latestMonth": 110,
+      "dataThrough": "2026-10",
+      "batch": 1
+    },
+    {
+      "query": "chinese character for money",
+      "possibleGlyphs": "钱",
+      "monthlyAverage": 170,
+      "latestMonth": 140,
+      "dataThrough": "2026-10",
+      "batch": 1
+    },
+    {
+      "query": "chinese character for tea",
+      "possibleGlyphs": "茶",
+      "monthlyAverage": 210,
+      "latestMonth": 210,
+      "dataThrough": "2026-10",
+      "batch": 1
+    },
+    {
+      "query": "chinese character for rice",
+      "possibleGlyphs": "饭/米",
+      "monthlyAverage": 210,
+      "latestMonth": 260,
+      "dataThrough": "2026-10",
+      "batch": 1
+    },
+    {
+      "query": "chinese character for horse",
+      "possibleGlyphs": "马",
+      "monthlyAverage": 880,
+      "latestMonth": 390,
+      "dataThrough": "2026-10",
+      "batch": 1
+    },
+    {
+      "query": "shi meaning in chinese",
+      "possibleGlyphs": "是/other homophones",
+      "monthlyAverage": 480,
+      "latestMonth": 590,
+      "dataThrough": "2026-10",
+      "batch": 1
+    },
+    {
+      "query": "you meaning in chinese",
+      "possibleGlyphs": "有/other homophones",
+      "monthlyAverage": 50,
+      "latestMonth": 70,
+      "dataThrough": "2026-10",
+      "batch": 1
+    },
+    {
+      "query": "bu meaning in chinese",
+      "possibleGlyphs": "不/other homophones",
+      "monthlyAverage": 20,
+      "latestMonth": 10,
+      "dataThrough": "2026-10",
+      "batch": 1
+    },
+    {
+      "query": "de meaning in chinese",
+      "possibleGlyphs": "的/other homophones",
+      "monthlyAverage": 40,
+      "latestMonth": 90,
+      "dataThrough": "2026-10",
+      "batch": 1
+    },
+    {
+      "query": "le meaning in chinese",
+      "possibleGlyphs": "了/other homophones",
+      "monthlyAverage": 90,
+      "latestMonth": 140,
+      "dataThrough": "2026-10",
+      "batch": 1
+    },
+    {
+      "query": "chinese character for strength",
+      "possibleGlyphs": "力/related characters",
+      "monthlyAverage": 1600,
+      "latestMonth": 1300,
+      "dataThrough": "2026-10",
+      "batch": 2
+    },
+    {
+      "query": "chinese symbol for strength",
+      "possibleGlyphs": "力/related characters",
+      "monthlyAverage": 1600,
+      "latestMonth": 1300,
+      "dataThrough": "2026-10",
+      "batch": 2
+    },
+    {
+      "query": "chinese character for peace",
+      "possibleGlyphs": "安/和/平",
+      "monthlyAverage": 480,
+      "latestMonth": 390,
+      "dataThrough": "2026-10",
+      "batch": 2
+    },
+    {
+      "query": "chinese symbol for peace",
+      "possibleGlyphs": "安/和/平",
+      "monthlyAverage": 1900,
+      "latestMonth": 2400,
+      "dataThrough": "2026-10",
+      "batch": 2
+    },
+    {
+      "query": "chinese character for life",
+      "possibleGlyphs": "生/命",
+      "monthlyAverage": 50,
+      "latestMonth": 70,
+      "dataThrough": "2026-10",
+      "batch": 2
+    },
+    {
+      "query": "chinese symbol for life",
+      "possibleGlyphs": "生/命",
+      "monthlyAverage": 320,
+      "latestMonth": 320,
+      "dataThrough": "2026-10",
+      "batch": 2
+    },
+    {
+      "query": "chinese character for friend",
+      "possibleGlyphs": "友/朋友",
+      "monthlyAverage": 210,
+      "latestMonth": 140,
+      "dataThrough": "2026-10",
+      "batch": 2
+    },
+    {
+      "query": "chinese character for joy",
+      "possibleGlyphs": "喜/乐/欢",
+      "monthlyAverage": 110,
+      "latestMonth": 110,
+      "dataThrough": "2026-10",
+      "batch": 2
+    }
+  ],
+  "interpretationNotes": [
+    "The agent initially said all 30 queries had volume, but its child row was zero; retain zero as returned, not as proof of no demand.",
+    "The reported 344 dictionary URLs include dictionary hubs; project data verifies 339 actual single-character pages.",
+    "Same estimates on strength variants do not establish additive volume; keep the overlapping/possibly grouped demand separate from exclusive character traffic."
+  ]
+}

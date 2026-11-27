@@ -1,5 +1,41 @@
 # HanziFun 施工任务总表
 
+## 23字页＋四篇工具博客统一发布（2026-11-27；线上已发布，GitHub同步待恢复写权限）
+
+- [x] Owner明确授权27页上线、GitHub同步、更新任务/进度。另两篇动词专题与Kids扩写明确暂缓。
+- [x] 精确内容hash审批；227/227、两次3723文件构建一致、416 Sitemap；27页/95资源及390旧站检查、92字页布局/46axe与16博客布局/8axe通过；回滚演练通过。
+- [x] Cloudflare实际部署至100%流量；正式域名390项旧站、27页/95资源与字页/博客浏览器验收通过。版本`1c66ec04-5d61-420b-b468-516ccc9aa2c4`，回滚版本`b3115332-ba22-4e18-9337-7ddd92340bb4`；见实际[部署回执](releases/character-tools-release-2026-11-27/deployment.json)。
+- [ ] GitHub同步：Codex GitHub插件重连后内容写入仍返回403 `Resource not accessible by integration`；本机Git也无有效凭据。需恢复此仓库Contents写权限或Git凭据，再推送并核对远端SHA。线上发布不受此项影响。
+
+## HF-08 23字页视觉修订（2026-11-27；已纳入线上发布）
+
+- [x] Owner确认三项方案；Codex完成23记忆插图，实际Cursor完成标题/H1统一、左右交替图文、H3留白及手机单栏，保留4词4句。
+- [x] 225/225、双构建/SEO；92布局/46axe/23禁JS键盘/184发声调度及收藏笔顺通过，原教学审批/23生产字页保全。
+- [x] [本次审阅与证据](CHARACTER-VISUAL-REVIEW-2026-11-27.md)、任务卡/图片来源/真实测试日志/12截图已保存。
+- [x] Owner后续明确授权将这23页纳入统一发布；生产版本、回滚和验收见上方发布记录与部署回执。字页仅此次精确批准范围放行。
+
+## HF-13 四篇工具博客（2026-11-27；已发布，GitHub同步待恢复写权限）
+
+- [x] Owner确认四篇计划；Codex两篇（生肖查询方法／中文名字含义）＋实际Antigravity两篇（2027羊年／生肖五行），要求SEO、图文、真实工具展示与CTA。Antigravity任务已真实发送并观察执行。
+- [x] 任务卡、原文件基线、完整接力入口保存在[本批HANDOFF](collaboration/tool-blogs-2026-11-26/HANDOFF.md)；生产前置构建完成。Owner要求博客转新任务，当前对话继续23字页验收。
+- [x] 四篇经Owner授权后纳入本次发布；正式域名16视口、8次axe、12个CTA、4个工具表单及禁JS/键盘检查通过。两篇动词专题草稿和Kids扩写按Owner要求保持未发布。
+
+## HF-08 单字页23页并行扩写（2026-11-26；已审阅授权并于11-27发布）
+
+- [x] 按Owner新增要求：Codex完成原定爱／好／人／水／火／木／山／月／日／学及说／先／来13页；通过Chrome已登录哥飞Agent实查38词，筛选力／安／家／女／茶／友／大／书／钱／天10页并实际派发Cursor，回收后独立校准集成。
+- [x] 23页均在原模块呈现4个不同组词、4个不同例句，含拼音／英文／用法；每页996–1235英文词、两张既有SVG对比、自测与来源；新教学内容只在local/staging，未签收草稿不进入生产。
+- [x] 218/218、双模式构建／SEO通过；92档布局无溢出、46次全页axe零违规，23页禁JS／键盘答案、184发声调度、收藏刷新／说页笔顺／目录实际导航通过。生产3663文件与本轮开工SHA完全相同，Sitemap412及339原批准保全。
+- [x] [统一审阅报告](CHARACTER-DEPTH-REVIEW-2026-11-26.md)、协作任务／实际Cursor交付／查询口径／证据与TASKS／PROGRESS／HF08已同步。网页研究使用18赠送积分，无购买。未commit/push/部署。
+- [x] Owner随后明确批准这23页和视觉修订统一上线；正式版本及线上验收见本页顶部发布块、PROGRESS记录77与回执。此次只覆盖这23字页。
+
+## HF-08 AdSense 整改第一批（2026-11-23；Local Completed / PASS，待 Owner 审阅）
+
+- [x] Owner 确认先计划后实施；完成 Kids 与说／先／来四页扩写、本地两篇说讲谈／来去专题草稿，六页统一静态正文计数 892–1056 英文词；记忆故事、例句、拼音、语境、自测与真实内链齐全。
+- [x] 隐私补充精确定位、广告 PII、非个性化 Cookie 与儿童受众边界；核对现有页脚及 ads.txt 生成能力，真实 pub-ID 仍空，未接广告或 CMP。18 个 Unknown 的自查步骤、官方来源、分级后续与复检清单见[本批审阅包](ADSENSE-BATCH1-2026-11-23.md)。
+- [x] 214/214；双模式 3663 文件／423 英文页／SEO 通过；生产 Sitemap 412 字节不变；七页 28 档布局／14 次 axe、键盘／收藏刷新／打印／禁 JS／12 例句调度通过。339 原逐字决定、四篇旧文章及原音频批准保全。
+- [x] 教学新稿限定 local/staging，生产四页原文保持，新文章保持 draft/pending 且无正式发现入口。源码、证据、TASKS／PROGRESS／HF08 同步，未 commit/push/部署。
+- [ ] Owner 审阅本地六页；账号／所有权／实际广告设置仍待站长确认。后续文案修订、其他字页、导航、noindex、广告接入或发布，每次先给计划并等待 Owner 确认，不复用历史授权。
+
 ## Pinyin五页与深圳Blog统一发布（2026-11-18；Deployed / PASS）
 
 - [x] 六项Pinyin视觉批注、本地214/214及响应式/无障碍/真实交互通过，见[修订验收](PINYIN-VISUAL-REVISION-2026-11-17.md)与PROGRESS记录70。
@@ -481,3 +517,19 @@ localStorage 确定性 Repository、特性检测/共享写者协调/乐观校验
 - 审计、文件范围与验证边界见 [正文清理验证](HF-08-LEARNER-COPY-VERIFICATION.md)。
 
 - [ ] Git提交受环境阻断：`.git/index.lock` 写入报 Operation not permitted，改动保留main工作目录，尚未提交。
+
+
+## HF-13 工具博客实现检查点（2026-11-26；进行中，换模型可接力）
+
+- [x] 四draft注册、工具文章layout/schema、两自写正文/两SVG、真实tool结果与CTA完成；Antigravity五文件首版已实际回收，合并事实/视觉反馈已发同一会话。
+- [x] 专项19/19及初步local构建通过；旧六篇article对象、四published签名与release/decisions/字页源码保全核对通过。
+- [ ] 回收Antigravity最终修订、复核外部两篇/图并重生成PNG；全量测试、最终双构建/SEO/production逐文件保全、桌面手机/axe/禁JS/真实CTA验收、四页审阅入口及最终报告仍待完成。
+- [ ] Owner统一审阅；当前四篇仍draft/pending/published=null，无Git或部署。精确接力顺序见[HANDOFF末节](collaboration/tool-blogs-2026-11-26/HANDOFF.md)。4193保持；4194尚未启动。
+
+
+## HF-13 四篇工具博客本地交付（2026-11-27）
+
+- [x] 四篇正文／原创SVG与PNG／真实工具示例／12CTA／SEO及草稿门控完成，真实Antigravity修订已回收并独立审读。
+- [x] 全量224/224＋最终专项19/19、双构建／SEO、生产412Sitemap与旧页面保全、16布局／8axe／4真实工具复现／禁JS与搜索通过。
+- [x] 四页统一入口 http://127.0.0.1:4194/review-tool-blogs.html；报告[四篇博客审阅包](TOOL-BLOGS-REVIEW-2026-11-26.md)，详细证据同目录evidence/tool-blogs-2026-11-26/。
+- [ ] Owner正文与图形统一审阅。四篇仍draft/pending/published=null；未commit/push/部署，发布需另行授权。4193字页预览保持。

@@ -1,0 +1,1229 @@
+{
+  "sourceArchiveSha256": "e6e14c761ebc1e66ae2ad7b08fc4c577d6927472bb059d70db6111f0c06abee9",
+  "scope": "Independent source cross-check of 92 authored word slots; not human language or audio approval",
+  "slots": [
+    {
+      "owner": "codex",
+      "glyph": "爱",
+      "word": "爱好",
+      "displayPinyin": "àihào",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "ai4 hao4",
+          "sourceLocator": "cedict_ts.u8:line:42793"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "爱",
+      "word": "可爱",
+      "displayPinyin": "kě’ài",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "ke3 ai4",
+          "sourceLocator": "cedict_ts.u8:line:19227"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "爱",
+      "word": "热爱",
+      "displayPinyin": "rè’ài",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "re4 ai4",
+          "sourceLocator": "cedict_ts.u8:line:70819"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "爱",
+      "word": "爱心",
+      "displayPinyin": "àixīn",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "ai4 xin1",
+          "sourceLocator": "cedict_ts.u8:line:42812"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "好",
+      "word": "好看",
+      "displayPinyin": "hǎokàn",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "hao3 kan4",
+          "sourceLocator": "cedict_ts.u8:line:30181"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "好",
+      "word": "好吃",
+      "displayPinyin": "hǎochī",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "hao3 chi1",
+          "sourceLocator": "cedict_ts.u8:line:30111"
+        },
+        {
+          "numeric": "hao4 chi1",
+          "sourceLocator": "cedict_ts.u8:line:30112"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "好",
+      "word": "好人",
+      "displayPinyin": "hǎorén",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "hao3 ren2",
+          "sourceLocator": "cedict_ts.u8:line:30097"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "好",
+      "word": "友好",
+      "displayPinyin": "yǒuhǎo",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "You3 hao3",
+          "sourceLocator": "cedict_ts.u8:line:18263"
+        },
+        {
+          "numeric": "you3 hao3",
+          "sourceLocator": "cedict_ts.u8:line:18264"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "人",
+      "word": "人们",
+      "displayPinyin": "rénmen",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "ren2 men5",
+          "sourceLocator": "cedict_ts.u8:line:5695"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "人",
+      "word": "家人",
+      "displayPinyin": "jiārén",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "jia1 ren2",
+          "sourceLocator": "cedict_ts.u8:line:32840"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "人",
+      "word": "工人",
+      "displayPinyin": "gōngrén",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "gong1 ren2",
+          "sourceLocator": "cedict_ts.u8:line:36401"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "人",
+      "word": "人口",
+      "displayPinyin": "rénkǒu",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "ren2 kou3",
+          "sourceLocator": "cedict_ts.u8:line:5714"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "水",
+      "word": "水果",
+      "displayPinyin": "shuǐguǒ",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "shui3 guo3",
+          "sourceLocator": "cedict_ts.u8:line:62407"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "水",
+      "word": "水杯",
+      "displayPinyin": "shuǐbēi",
+      "dictionaryWitnesses": [],
+      "status": "original-editorial-compound; no standalone headword asserted"
+    },
+    {
+      "owner": "codex",
+      "glyph": "水",
+      "word": "河水",
+      "displayPinyin": "héshuǐ",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "he2 shui3",
+          "sourceLocator": "cedict_ts.u8:line:63590"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "水",
+      "word": "开水",
+      "displayPinyin": "kāishuǐ",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "kai1 shui3",
+          "sourceLocator": "cedict_ts.u8:line:113754"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "火",
+      "word": "火山",
+      "displayPinyin": "huǒshān",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "huo3 shan1",
+          "sourceLocator": "cedict_ts.u8:line:69028"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "火",
+      "word": "火车",
+      "displayPinyin": "huǒchē",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "huo3 che1",
+          "sourceLocator": "cedict_ts.u8:line:69141"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "火",
+      "word": "火光",
+      "displayPinyin": "huǒguāng",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "huo3 guang1",
+          "sourceLocator": "cedict_ts.u8:line:69005"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "火",
+      "word": "着火",
+      "displayPinyin": "zháohuǒ",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "zhao2 huo3",
+          "sourceLocator": "cedict_ts.u8:line:95260"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "木",
+      "word": "木头",
+      "displayPinyin": "mùtou",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "mu4 tou5",
+          "sourceLocator": "cedict_ts.u8:line:55634"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "木",
+      "word": "树木",
+      "displayPinyin": "shùmù",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "shu4 mu4",
+          "sourceLocator": "cedict_ts.u8:line:59378"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "木",
+      "word": "木工",
+      "displayPinyin": "mùgōng",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "mu4 gong1",
+          "sourceLocator": "cedict_ts.u8:line:55553"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "木",
+      "word": "木马",
+      "displayPinyin": "mùmǎ",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "mu4 ma3",
+          "sourceLocator": "cedict_ts.u8:line:55636"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "山",
+      "word": "高山",
+      "displayPinyin": "gāoshān",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "gao1 shan1",
+          "sourceLocator": "cedict_ts.u8:line:121884"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "山",
+      "word": "山水",
+      "displayPinyin": "shānshuǐ",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "Shan1 shui3",
+          "sourceLocator": "cedict_ts.u8:line:35731"
+        },
+        {
+          "numeric": "shan1 shui3",
+          "sourceLocator": "cedict_ts.u8:line:35732"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "山",
+      "word": "山路",
+      "displayPinyin": "shānlù",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "shan1 lu4",
+          "sourceLocator": "cedict_ts.u8:line:35798"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "山",
+      "word": "火山",
+      "displayPinyin": "huǒshān",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "huo3 shan1",
+          "sourceLocator": "cedict_ts.u8:line:69028"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "月",
+      "word": "月亮",
+      "displayPinyin": "yuèliang",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "yue4 liang5",
+          "sourceLocator": "cedict_ts.u8:line:54826"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "月",
+      "word": "月光",
+      "displayPinyin": "yuèguāng",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "yue4 guang1",
+          "sourceLocator": "cedict_ts.u8:line:54837"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "月",
+      "word": "月饼",
+      "displayPinyin": "yuèbǐng",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "yue4 bing3",
+          "sourceLocator": "cedict_ts.u8:line:54917"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "月",
+      "word": "月份",
+      "displayPinyin": "yuèfèn",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "yue4 fen4",
+          "sourceLocator": "cedict_ts.u8:line:54830"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "日",
+      "word": "日子",
+      "displayPinyin": "rìzi",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "ri4 zi5",
+          "sourceLocator": "cedict_ts.u8:line:52641"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "日",
+      "word": "生日",
+      "displayPinyin": "shēngrì",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "sheng1 ri4",
+          "sourceLocator": "cedict_ts.u8:line:74476"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "日",
+      "word": "日历",
+      "displayPinyin": "rìlì",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "ri4 li4",
+          "sourceLocator": "cedict_ts.u8:line:52666"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "日",
+      "word": "日期",
+      "displayPinyin": "rìqī",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "ri4 qi1",
+          "sourceLocator": "cedict_ts.u8:line:52679"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "学",
+      "word": "学生",
+      "displayPinyin": "xuésheng",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "xue2 sheng5",
+          "sourceLocator": "cedict_ts.u8:line:31788"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "学",
+      "word": "学校",
+      "displayPinyin": "xuéxiào",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "xue2 xiao4",
+          "sourceLocator": "cedict_ts.u8:line:31771"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "学",
+      "word": "学习",
+      "displayPinyin": "xuéxí",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "xue2 xi2",
+          "sourceLocator": "cedict_ts.u8:line:31801"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "学",
+      "word": "同学",
+      "displayPinyin": "tóngxué",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "tong2 xue2",
+          "sourceLocator": "cedict_ts.u8:line:20082"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "说",
+      "word": "说话",
+      "displayPinyin": "shuōhuà",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "shuo1 hua4",
+          "sourceLocator": "cedict_ts.u8:line:101563"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "说",
+      "word": "说明",
+      "displayPinyin": "shuōmíng",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "shuo1 ming2",
+          "sourceLocator": "cedict_ts.u8:line:101538"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "说",
+      "word": "小说",
+      "displayPinyin": "xiǎoshuō",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "xiao3 shuo1",
+          "sourceLocator": "cedict_ts.u8:line:34793"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "说",
+      "word": "听说",
+      "displayPinyin": "tīngshuō",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "ting1 shuo1",
+          "sourceLocator": "cedict_ts.u8:line:89830"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "先",
+      "word": "先生",
+      "displayPinyin": "xiānsheng",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "xian1 sheng5",
+          "sourceLocator": "cedict_ts.u8:line:10563"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "先",
+      "word": "首先",
+      "displayPinyin": "shǒuxiān",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "shou3 xian1",
+          "sourceLocator": "cedict_ts.u8:line:120442"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "先",
+      "word": "先前",
+      "displayPinyin": "xiānqián",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "xian1 qian2",
+          "sourceLocator": "cedict_ts.u8:line:10524"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "先",
+      "word": "领先",
+      "displayPinyin": "lǐngxiān",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "ling3 xian1",
+          "sourceLocator": "cedict_ts.u8:line:118971"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "来",
+      "word": "回来",
+      "displayPinyin": "huílai",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "hui2 lai5",
+          "sourceLocator": "cedict_ts.u8:line:23904"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "来",
+      "word": "进来",
+      "displayPinyin": "jìnlái",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "jin4 lai2",
+          "sourceLocator": "cedict_ts.u8:line:108320"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "来",
+      "word": "过来",
+      "displayPinyin": "guòlái",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "guo4 lai2",
+          "sourceLocator": "cedict_ts.u8:line:108660"
+        },
+        {
+          "numeric": "guo4 lai5",
+          "sourceLocator": "cedict_ts.u8:line:108661"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "codex",
+      "glyph": "来",
+      "word": "原来",
+      "displayPinyin": "yuánlái",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "yuan2 lai2",
+          "sourceLocator": "cedict_ts.u8:line:17921"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "cursor",
+      "glyph": "力",
+      "word": "力量",
+      "displayPinyin": "lìliang",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "li4 liang5",
+          "sourceLocator": "cedict_ts.u8:line:15139"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "cursor",
+      "glyph": "力",
+      "word": "努力",
+      "displayPinyin": "nǔlì",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "nu3 li4",
+          "sourceLocator": "cedict_ts.u8:line:15447"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "cursor",
+      "glyph": "力",
+      "word": "力气",
+      "displayPinyin": "lìqi",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "li4 qi5",
+          "sourceLocator": "cedict_ts.u8:line:15126"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "cursor",
+      "glyph": "力",
+      "word": "用力",
+      "displayPinyin": "yònglì",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "yong4 li4",
+          "sourceLocator": "cedict_ts.u8:line:74751"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "cursor",
+      "glyph": "安",
+      "word": "安全",
+      "displayPinyin": "ānquán",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "an1 quan2",
+          "sourceLocator": "cedict_ts.u8:line:31958"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "cursor",
+      "glyph": "安",
+      "word": "安静",
+      "displayPinyin": "ānjìng",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "an1 jing4",
+          "sourceLocator": "cedict_ts.u8:line:32217"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "cursor",
+      "glyph": "安",
+      "word": "平安",
+      "displayPinyin": "píng'ān",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "Ping2 an1",
+          "sourceLocator": "cedict_ts.u8:line:37764"
+        },
+        {
+          "numeric": "ping2 an1",
+          "sourceLocator": "cedict_ts.u8:line:37765"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "cursor",
+      "glyph": "安",
+      "word": "安心",
+      "displayPinyin": "ānxīn",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "an1 xin1",
+          "sourceLocator": "cedict_ts.u8:line:32081"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "cursor",
+      "glyph": "家",
+      "word": "家人",
+      "displayPinyin": "jiārén",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "jia1 ren2",
+          "sourceLocator": "cedict_ts.u8:line:32840"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "cursor",
+      "glyph": "家",
+      "word": "回家",
+      "displayPinyin": "huíjiā",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "hui2 jia1",
+          "sourceLocator": "cedict_ts.u8:line:23942"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "cursor",
+      "glyph": "家",
+      "word": "大家",
+      "displayPinyin": "dàjiā",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "da4 jia1",
+          "sourceLocator": "cedict_ts.u8:line:27934"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "cursor",
+      "glyph": "家",
+      "word": "家乡",
+      "displayPinyin": "jiāxiāng",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "jia1 xiang1",
+          "sourceLocator": "cedict_ts.u8:line:32958"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "cursor",
+      "glyph": "女",
+      "word": "女人",
+      "displayPinyin": "nǚrén",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "nu:3 ren2",
+          "sourceLocator": "cedict_ts.u8:line:29881"
+        },
+        {
+          "numeric": "nu:3 ren5",
+          "sourceLocator": "cedict_ts.u8:line:29882"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "cursor",
+      "glyph": "女",
+      "word": "女儿",
+      "displayPinyin": "nǚ’ér",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "nu:3 er2",
+          "sourceLocator": "cedict_ts.u8:line:29892"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "cursor",
+      "glyph": "女",
+      "word": "女生",
+      "displayPinyin": "nǚshēng",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "nu:3 sheng1",
+          "sourceLocator": "cedict_ts.u8:line:29950"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "cursor",
+      "glyph": "女",
+      "word": "女孩",
+      "displayPinyin": "nǚhái",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "nu:3 hai2",
+          "sourceLocator": "cedict_ts.u8:line:29918"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "cursor",
+      "glyph": "茶",
+      "word": "茶叶",
+      "displayPinyin": "cháyè",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "cha2 ye4",
+          "sourceLocator": "cedict_ts.u8:line:94079"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "cursor",
+      "glyph": "茶",
+      "word": "红茶",
+      "displayPinyin": "hóngchá",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "hong2 cha2",
+          "sourceLocator": "cedict_ts.u8:line:84856"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "cursor",
+      "glyph": "茶",
+      "word": "绿茶",
+      "displayPinyin": "lǜchá",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "lu:4 cha2",
+          "sourceLocator": "cedict_ts.u8:line:86274"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "cursor",
+      "glyph": "茶",
+      "word": "奶茶",
+      "displayPinyin": "nǎichá",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "nai3 cha2",
+          "sourceLocator": "cedict_ts.u8:line:30038"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "cursor",
+      "glyph": "友",
+      "word": "朋友",
+      "displayPinyin": "péngyou",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "peng2 you5",
+          "sourceLocator": "cedict_ts.u8:line:55285"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "cursor",
+      "glyph": "友",
+      "word": "友好",
+      "displayPinyin": "yǒuhǎo",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "You3 hao3",
+          "sourceLocator": "cedict_ts.u8:line:18263"
+        },
+        {
+          "numeric": "you3 hao3",
+          "sourceLocator": "cedict_ts.u8:line:18264"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "cursor",
+      "glyph": "友",
+      "word": "网友",
+      "displayPinyin": "wǎngyǒu",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "wang3 you3",
+          "sourceLocator": "cedict_ts.u8:line:86408"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "cursor",
+      "glyph": "友",
+      "word": "室友",
+      "displayPinyin": "shìyǒu",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "shi4 you3",
+          "sourceLocator": "cedict_ts.u8:line:32736"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "cursor",
+      "glyph": "大",
+      "word": "大学",
+      "displayPinyin": "dàxué",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "Da4 xue2",
+          "sourceLocator": "cedict_ts.u8:line:27916"
+        },
+        {
+          "numeric": "da4 xue2",
+          "sourceLocator": "cedict_ts.u8:line:27917"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "cursor",
+      "glyph": "大",
+      "word": "大家",
+      "displayPinyin": "dàjiā",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "da4 jia1",
+          "sourceLocator": "cedict_ts.u8:line:27934"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "cursor",
+      "glyph": "大",
+      "word": "大楼",
+      "displayPinyin": "dàlóu",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "da4 lou2",
+          "sourceLocator": "cedict_ts.u8:line:28126"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "cursor",
+      "glyph": "大",
+      "word": "长大",
+      "displayPinyin": "zhǎngdà",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "zhang3 da4",
+          "sourceLocator": "cedict_ts.u8:line:113133"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "cursor",
+      "glyph": "书",
+      "word": "书本",
+      "displayPinyin": "shūběn",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "shu1 ben3",
+          "sourceLocator": "cedict_ts.u8:line:54515"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "cursor",
+      "glyph": "书",
+      "word": "书包",
+      "displayPinyin": "shūbāo",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "shu1 bao1",
+          "sourceLocator": "cedict_ts.u8:line:54495"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "cursor",
+      "glyph": "书",
+      "word": "图书",
+      "displayPinyin": "túshū",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "tu2 shu1",
+          "sourceLocator": "cedict_ts.u8:line:24712"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "cursor",
+      "glyph": "书",
+      "word": "读书",
+      "displayPinyin": "dúshū",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "du2 shu1",
+          "sourceLocator": "cedict_ts.u8:line:102501"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "cursor",
+      "glyph": "钱",
+      "word": "钱包",
+      "displayPinyin": "qiánbāo",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "qian2 bao1",
+          "sourceLocator": "cedict_ts.u8:line:112291"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "cursor",
+      "glyph": "钱",
+      "word": "花钱",
+      "displayPinyin": "huāqián",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "hua1 qian2",
+          "sourceLocator": "cedict_ts.u8:line:93516"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "cursor",
+      "glyph": "钱",
+      "word": "零钱",
+      "displayPinyin": "língqián",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "ling2 qian2",
+          "sourceLocator": "cedict_ts.u8:line:116969"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "cursor",
+      "glyph": "钱",
+      "word": "赚钱",
+      "displayPinyin": "zhuànqián",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "zhuan4 qian2",
+          "sourceLocator": "cedict_ts.u8:line:104129"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "cursor",
+      "glyph": "天",
+      "word": "今天",
+      "displayPinyin": "jīntiān",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "jin1 tian1",
+          "sourceLocator": "cedict_ts.u8:line:6123"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "cursor",
+      "glyph": "天",
+      "word": "明天",
+      "displayPinyin": "míngtiān",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "ming2 tian1",
+          "sourceLocator": "cedict_ts.u8:line:53014"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "cursor",
+      "glyph": "天",
+      "word": "天气",
+      "displayPinyin": "tiānqì",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "tian1 qi4",
+          "sourceLocator": "cedict_ts.u8:line:28853"
+        }
+      ],
+      "status": "dictionary-attested"
+    },
+    {
+      "owner": "cursor",
+      "glyph": "天",
+      "word": "每天",
+      "displayPinyin": "měitiān",
+      "dictionaryWitnesses": [
+        {
+          "numeric": "mei3 tian1",
+          "sourceLocator": "cedict_ts.u8:line:61500"
+        }
+      ],
+      "status": "dictionary-attested"
+    }
+  ]
+}

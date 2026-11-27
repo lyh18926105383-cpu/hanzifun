@@ -1,0 +1,83 @@
+{
+  "date": "2026-11-23T13:49:25.569Z",
+  "scope": "Local/static verification; no deployment or human language approval",
+  "wordMetric": "English word tokens in static main, excluding nav/button/script/style/noscript and pinyin-marked elements; includes closed answer/reference text",
+  "pages": [
+    {
+      "route": "/kids/",
+      "englishWords": 1056,
+      "sha256": "e3df25ee80857e4919d82410e9dc4fe406b7eb00af951b1589b65f9c884f24e7",
+      "h2": 7
+    },
+    {
+      "route": "/dictionary/说/",
+      "englishWords": 892,
+      "sha256": "82668992a97e7b05d7d3ee5ded5b4e3213972823e67bfacfba75855c0af6470b",
+      "h2": 10
+    },
+    {
+      "route": "/dictionary/先/",
+      "englishWords": 962,
+      "sha256": "c41833fa6754770acd35cba39604fb76ed4b94ff1cdb6cce1251e79ee01f507f",
+      "h2": 9
+    },
+    {
+      "route": "/dictionary/来/",
+      "englishWords": 996,
+      "sha256": "6bb66c73b7286c046e01c2cdebb0e51e2db53c1d3b7d53614b738b7a601cc6f1",
+      "h2": 9
+    },
+    {
+      "route": "/blog/shuo-jiang-tan-chinese/",
+      "englishWords": 1045,
+      "sha256": "5242f0c88fee0e59211d77b1ac7072f39cf8898aca51f661921cf1faa7f723a8",
+      "h2": 8
+    },
+    {
+      "route": "/blog/lai-qu-chinese-direction/",
+      "englishWords": 1046,
+      "sha256": "4a22506a52d1dd971fdfa4094f7f3f1512c2401b51d6ac09bdd18e980de59367",
+      "h2": 9
+    }
+  ],
+  "checks": [
+    {
+      "build": "/private/tmp/hanzifun-adsense-local",
+      "englishPages": 423,
+      "corePages": 365,
+      "sitemap": 0,
+      "seoErrors": []
+    },
+    {
+      "build": "/private/tmp/hanzifun-adsense-production",
+      "englishPages": 423,
+      "corePages": 365,
+      "sitemap": 412,
+      "seoErrors": []
+    },
+    "Six full local pages, real internal links, four visible examples per character, production prose/discovery exclusion, unchanged production Sitemap, empty publisher ID produces no ads.txt"
+  ],
+  "pendingHumanReview": [
+    {
+      "route": "/blog/shuo-jiang-tan-chinese/",
+      "contentSha256": "4eb1574dceed75b5c38c09c4c1a7236268266fea2942df7c6d46a1b419d94c5a"
+    },
+    {
+      "route": "/blog/lai-qu-chinese-direction/",
+      "contentSha256": "158d7d2d8d5e2801e549ace97e6fa9900845d8200ff8ae2b093612b834e00c59"
+    }
+  ],
+  "dictionaryInventory": {
+    "count": 339,
+    "min": 166,
+    "median": 230,
+    "max": 1181,
+    "below250": 229,
+    "below800": 336
+  },
+  "productionDifferences": [
+    "content-manifest.json",
+    "route-manifest.json",
+    "privacy/index.html"
+  ]
+}

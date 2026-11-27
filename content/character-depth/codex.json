@@ -1,0 +1,1475 @@
+{
+  "schemaVersion": "hf-character-depth-v1",
+  "entries": [
+    {
+      "glyph": "爱",
+      "readingNumeric": "ai4",
+      "words": [
+        {
+          "word": "爱好",
+          "pinyin": "àihào",
+          "meaning": "interest; hobby",
+          "note": "Learn the whole noun. The second character is read hào here, rather than the hǎo used for good."
+        },
+        {
+          "word": "可爱",
+          "pinyin": "kě’ài",
+          "meaning": "cute; lovable",
+          "note": "This describes an appealing person, animal or thing; it is not a declaration of romantic love."
+        },
+        {
+          "word": "热爱",
+          "pinyin": "rè’ài",
+          "meaning": "love deeply; be passionate about",
+          "note": "Often used for a sustained interest or commitment, such as music, learning or a particular activity."
+        },
+        {
+          "word": "爱心",
+          "pinyin": "àixīn",
+          "meaning": "care; a caring heart",
+          "note": "Use this word when discussing kindness or concern for others, rather than translating a heart shape automatically."
+        }
+      ],
+      "sentences": [
+        {
+          "sentence": "我爱我的家人。",
+          "pinyin": "Wǒ ài wǒ de jiārén.",
+          "translation": "I love my family.",
+          "note": "The object of 爱 is the whole phrase 我的家人. The sentence expresses affection without describing a habit or ability."
+        },
+        {
+          "sentence": "她爱看书。",
+          "pinyin": "Tā ài kàn shū.",
+          "translation": "She loves reading.",
+          "note": "An activity follows 爱 here. 看书 is reading books, so there is no need to insert an extra word meaning love."
+        },
+        {
+          "sentence": "这只小猫很可爱。",
+          "pinyin": "Zhè zhī xiǎo māo hěn kě’ài.",
+          "translation": "This little cat is very cute.",
+          "note": "可爱 functions as a description. Learn its meaning as a whole word rather than reading the two characters as a sentence."
+        },
+        {
+          "sentence": "我的爱好是画画。",
+          "pinyin": "Wǒ de àihào shì huàhuà.",
+          "translation": "My hobby is drawing.",
+          "note": "爱好 names an interest and appears before 是. Notice the different reading of 好 and the activity used to identify the hobby."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Connect 爱 with a relationship or activity",
+          "paragraphs": [
+            "Begin by deciding what you care about: a person, a place or something you enjoy doing. 爱 can connect a subject directly with that object. In a family sentence, it expresses affection; before an activity, it can express liking or a strong preference. Those uses share a character, but the situation determines the strength and kind of feeling.",
+            "An English speaker may use love casually for a snack, a song or a favorite color. Do not assume every such sentence needs 爱 in Chinese. 喜欢 is another useful expression for liking. Compare the complete sentence and the relationship involved before choosing a word, especially when speaking directly to another person."
+          ]
+        },
+        {
+          "heading": "Make a memory scene without claiming an origin",
+          "paragraphs": [
+            "Imagine a card labeled 爱 placed beside a photograph of someone you care about. Add another card with an activity you enjoy. This connects the written form with two concrete situations, rather than leaving it attached to one abstract English gloss. The photograph scene is an invented memory aid, not an explanation of the historical construction of 爱.",
+            "Use the existing stroke tool to inspect the simplified form carefully. The traditional form 愛 differs visibly; learning that form is a separate copying task. Do not add or remove a component merely because a story about love seems convincing. Check the actual model and the script being used."
+          ]
+        },
+        {
+          "heading": "Keep a noun separate from a description",
+          "paragraphs": [
+            "爱好 is a noun you can identify or discuss: a hobby or interest. 可爱 is often a description: cute or lovable. If you confuse them, draw two spaces on paper, one headed interest and one headed description. Put an activity under the first and a cute animal under the second. Then match each Chinese expression to the appropriate space.",
+            "热爱 adds a sense of strong attachment or enthusiasm in many contexts, while 爱心 focuses on care. None of these words is interchangeable just because they contain 爱. Remember the companion character and the task the complete word performs in a sentence."
+          ]
+        },
+        {
+          "heading": "Choose a useful personal example",
+          "paragraphs": [
+            "For a private practice note, choose a fictional family and one everyday activity. Say who loves whom, then say what someone enjoys doing. Keep names and personal details out of a shared screenshot or public learning note. The language task works equally well with invented people and does not require disclosing a real relationship.",
+            "Read your sentence aloud before copying it. If the intended meaning is simply an ordinary preference, compare a version with 喜欢. The useful outcome is being able to explain your choice, rather than treating a stronger emotional verb as automatically more fluent."
+          ]
+        },
+        {
+          "heading": "Notice what the English translation leaves out",
+          "paragraphs": [
+            "Cute, hobby and love are different English labels. Their connection in Chinese is visible in 爱, but their grammar comes from the complete expression. When reviewing, cover only the English line and decide whether the Chinese line names something, describes something or reports an action. This is a practical way to recover meaning from context.",
+            "Finish with one example you can change meaningfully. Replace reading with drawing, or a cat with another familiar animal, while checking the surrounding phrase. Avoid changing several unfamiliar words at once: you want to know whether the new sentence still expresses the relationship you intended."
+          ]
+        }
+      ],
+      "comparison": {
+        "glyphs": [
+          "爱",
+          "好"
+        ],
+        "heading": "Love and good are not one reading rule",
+        "explanation": "爱 and 好 can combine in 爱好, but 好 changes reading to hào in that word. Compare it with the hǎo in 好看 on the 好 page. Seeing a familiar character does not guarantee that its usual beginner reading applies in every compound."
+      },
+      "quiz": {
+        "question": "Does 可爱 mean the same thing as 爱好?",
+        "answer": "No. 可爱 describes something as cute or lovable; 爱好 names a hobby or interest. Explain the scene and grammatical role before choosing either expression."
+      },
+      "sources": [
+        {
+          "title": "Dictionary sources and licenses",
+          "url": "/data-sources/",
+          "scope": "Locked readings and lexical senses; activities, examples and memory associations are original HanziFun material."
+        }
+      ]
+    },
+    {
+      "glyph": "好",
+      "readingNumeric": "hao3",
+      "words": [
+        {
+          "word": "好看",
+          "pinyin": "hǎokàn",
+          "meaning": "good-looking; enjoyable to watch",
+          "note": "The description can concern appearance or an enjoyable film or book; use the object to decide the English wording."
+        },
+        {
+          "word": "好吃",
+          "pinyin": "hǎochī",
+          "meaning": "tasty; good to eat",
+          "note": "This evaluates food. It does not simply mean that someone is skilled at the activity of eating."
+        },
+        {
+          "word": "好人",
+          "pinyin": "hǎorén",
+          "meaning": "a good person",
+          "note": "This is a noun phrase referring to a person. Avoid assuming it describes the appearance of that person."
+        },
+        {
+          "word": "友好",
+          "pinyin": "yǒuhǎo",
+          "meaning": "friendly",
+          "note": "A useful description of behavior or relations, rather than a count of how many friends someone has."
+        }
+      ],
+      "sentences": [
+        {
+          "sentence": "这本书很好看。",
+          "pinyin": "Zhè běn shū hěn hǎokàn.",
+          "translation": "This book is enjoyable to read.",
+          "note": "好看 refers to the reading experience in this context. A literal translation about the book looking attractive could miss the intended evaluation."
+        },
+        {
+          "sentence": "这个苹果很好吃。",
+          "pinyin": "Zhè ge píngguǒ hěn hǎochī.",
+          "translation": "This apple tastes good.",
+          "note": "The object is food, so 好吃 is a natural evaluation. The sentence tells you about taste rather than whether the apple is easy to eat."
+        },
+        {
+          "sentence": "她对我们很友好。",
+          "pinyin": "Tā duì wǒmen hěn yǒuhǎo.",
+          "translation": "She is very friendly to us.",
+          "note": "对 introduces the people receiving the friendly treatment. Keep that relationship in the sentence instead of treating 友好 as a verb meaning befriend."
+        },
+        {
+          "sentence": "你准备好了吗？",
+          "pinyin": "Nǐ zhǔnbèi hǎo le ma?",
+          "translation": "Are you ready?",
+          "note": "好 follows 准备 to indicate a satisfactory completed state. It is a different pattern from simply describing a person or thing as good."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Ask what good means in this situation",
+          "paragraphs": [
+            "好 is often introduced as good, but English good covers many different evaluations. Food can be tasty, a story enjoyable and a person kind. Learn 好 with its companion word so that your translation identifies the actual quality. The same character gives you a recognizable clue without making all these descriptions identical.",
+            "Begin with a concrete object and ask what you want to evaluate. If it is an apple, taste may matter; if it is a film, enjoyment may matter. Then choose the complete expression. This small decision helps you avoid using a general English label where the Chinese sentence is more specific."
+          ]
+        },
+        {
+          "heading": "Separate hǎo from hào",
+          "paragraphs": [
+            "The four word examples here use hǎo. In 爱好, a hobby or interest, 好 is read hào. That contrast belongs to the word, not to a rule that all positive meanings use the third tone. When learning a new compound, check its pronunciation as a unit and write the tone marks with it.",
+            "You do not need to master every historical or uncommon reading to use these examples. Keep a short note showing one clear pair, 好看 and 爱好, with their readings. Compare the changed tone at the same time as the changed meaning; either detail alone would leave the word incomplete."
+          ]
+        },
+        {
+          "heading": "A greeting is a complete expression",
+          "paragraphs": [
+            "你好 is a greeting, rather than a literal description meaning you are good. It is useful to recognize the individual characters while also learning what the whole expression does in an interaction. A greeting opens contact; 好吃 evaluates food. They should not be practiced as if they performed the same task.",
+            "In ordinary speech, the two third-tone syllables of 你好 involve a tone change. Written dictionary-tone pinyin and spoken tone realization serve different purposes. Follow an actual Mandarin model for pronunciation and avoid assuming that every third tone must be a large isolated dipping-and-rising movement."
+          ]
+        },
+        {
+          "heading": "Compare a description with a result",
+          "paragraphs": [
+            "In 准备好, 好 describes reaching a ready state after preparing. The character appears after the action rather than at the start of a descriptive word such as 好看. Pay attention to its position. Moving a familiar character to another position can change how the whole expression works.",
+            "Try two scene cards: one shows a completed preparation task, the other shows an enjoyable book. Label them with 准备好 and 好看. Explain which card concerns a result and which evaluates a reading experience. You are learning two useful patterns rather than one translation with several arbitrary exceptions."
+          ]
+        },
+        {
+          "heading": "Use a memory association with clear limits",
+          "paragraphs": [
+            "Imagine a green check mark beside a situation that works well. Use it as a reminder of a positive evaluation associated with 好. The check mark is your invented memory picture, not a historical explanation of the character. The visible components do not justify claims about how any person should behave.",
+            "Review by sorting expressions into greeting, evaluation and result. Read the whole phrase, identify its role and then translate naturally. If you cannot explain a choice, return to its short scene before adding another expression. This keeps the review focused on actual meaning rather than a string of similar positive adjectives."
+          ]
+        }
+      ],
+      "comparison": {
+        "glyphs": [
+          "好",
+          "女"
+        ],
+        "heading": "Notice the form without inventing a social rule",
+        "explanation": "Compare 好 with the visible 女 form. The written overlap is a shape clue, not evidence that woman means good or that a character encodes a rule about gender. Use the full 好 model for writing and the actual sentence for meaning."
+      },
+      "quiz": {
+        "question": "Which expression evaluates taste: 好吃 or 好看?",
+        "answer": "好吃 evaluates food as tasty. 好看 can evaluate appearance or an enjoyable viewing or reading experience. The object and context help determine the most natural English translation."
+      },
+      "sources": [
+        {
+          "title": "Dictionary sources and licenses",
+          "url": "/data-sources/",
+          "scope": "Locked readings and lexical senses; activities, examples and memory associations are original HanziFun material."
+        }
+      ]
+    },
+    {
+      "glyph": "人",
+      "readingNumeric": "ren2",
+      "words": [
+        {
+          "word": "人们",
+          "pinyin": "rénmen",
+          "meaning": "people",
+          "note": "们 is unstressed in this word. It refers to people as a group rather than providing an exact count."
+        },
+        {
+          "word": "家人",
+          "pinyin": "jiārén",
+          "meaning": "family members",
+          "note": "This names members of a family, while 家 by itself can refer to home or family in context."
+        },
+        {
+          "word": "工人",
+          "pinyin": "gōngrén",
+          "meaning": "worker",
+          "note": "A role word. Do not assume it is the general translation for every person who has any kind of job."
+        },
+        {
+          "word": "人口",
+          "pinyin": "rénkǒu",
+          "meaning": "population",
+          "note": "Learn this as a whole word for population, not as a phrase describing a particular person’s mouth."
+        }
+      ],
+      "sentences": [
+        {
+          "sentence": "这里有很多人。",
+          "pinyin": "Zhèlǐ yǒu hěn duō rén.",
+          "translation": "There are many people here.",
+          "note": "很多 describes an indefinite number. The character 人 does not need 们 merely because the English translation uses a plural noun."
+        },
+        {
+          "sentence": "我的家人住在这里。",
+          "pinyin": "Wǒ de jiārén zhù zài zhèlǐ.",
+          "translation": "My family lives here.",
+          "note": "家人 identifies the people being discussed. It does not mean that a house or building is itself performing the action of living somewhere."
+        },
+        {
+          "sentence": "那位工人在休息。",
+          "pinyin": "Nà wèi gōngrén zài xiūxi.",
+          "translation": "That worker is resting.",
+          "note": "位 counts a person respectfully in this scene. 在 before 休息 presents the activity as taking place at the moment described."
+        },
+        {
+          "sentence": "这个城市的人口很多。",
+          "pinyin": "Zhè ge chéngshì de rénkǒu hěn duō.",
+          "translation": "This city has a large population.",
+          "note": "人口 is the population of the city. English naturally uses large here, while the Chinese sentence evaluates the number using 多."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Start with a person, then identify the group",
+          "paragraphs": [
+            "人 can refer to a person or people without changing its written form. English often marks singular and plural explicitly, so beginners may expect a matching change every time. Chinese instead relies on number expressions and context. Identify whether the sentence is about one person, a group or people generally before adding anything to the noun.",
+            "Point to one imagined visitor and then several visitors. You can use 一个人 for one person and 很多人 for many people. The important difference is in the number expression. Remembering this contrast is more useful than automatically attaching a plural-looking suffix whenever the English translation ends in s."
+          ]
+        },
+        {
+          "heading": "People words tell you different things",
+          "paragraphs": [
+            "家人 identifies a family relationship. 工人 identifies a kind of work role. 人口 identifies the population of a place. The recurring 人 makes the forms easier to recognize, but the whole words do different jobs. A word about population cannot simply replace a word about relatives because both involve people.",
+            "When making a vocabulary note, record which question the word answers. Who belongs to the family? What kind of worker is this? How many people live in a place? Those concrete questions provide contexts for three different compounds without requiring a long list of isolated English synonyms."
+          ]
+        },
+        {
+          "heading": "Be careful with 们",
+          "paragraphs": [
+            "人们 can refer to people as a group, and its second syllable is normally unstressed. It is not a compulsory plural ending after every reference to several people. A phrase already giving a number, such as 三个人, normally does not need 们 added to 人. Learn the whole phrase and what makes the number clear.",
+            "Compare a general scene involving people with a counting task involving three visitors. In the first, 人们 may fit the intended group reference. In the second, the number phrase performs the counting job. This distinction helps you read naturally without treating Chinese nouns as English nouns wearing different letters."
+          ]
+        },
+        {
+          "heading": "A walking picture is only a memory aid",
+          "paragraphs": [
+            "Imagine two legs taking a step and use that image to recall the modern outline of 人. Then inspect the actual two-stroke model in the tool. The image is an invented learning association. It does not establish the historical origin of the character or mean that any two diagonal strokes can be substituted for its accepted form.",
+            "In handwriting, notice how the two strokes meet and how widely they spread. Compare the complete character with the narrow side form 亻 in a real character such as 休. A component variant and a full standalone character are related written forms, but they are not interchangeable shapes in every position."
+          ]
+        },
+        {
+          "heading": "Read the whole sentence before choosing English",
+          "paragraphs": [
+            "A Chinese sentence using 人 may sound most natural in English as someone, people or a particular role phrase. Translate the situation rather than insisting on the same English word each time. The lexical clue person helps you begin, while the number and surrounding words tell you how to finish.",
+            "For practice, sketch a family, a worker and a crowd. Match each sketch with an appropriate word from the examples and write a short sentence about it. Change the scene rather than only changing the pronoun. You will then test whether you can choose the correct people word for a different purpose."
+          ]
+        }
+      ],
+      "comparison": {
+        "glyphs": [
+          "人",
+          "大"
+        ],
+        "heading": "Find the added horizontal stroke",
+        "explanation": "人 and 大 are easy to confuse at a glance. 大 contains a horizontal stroke across its upper area; 人 does not. Compare the actual models rather than relying on the English meanings person and big to tell you how to write either form."
+      },
+      "quiz": {
+        "question": "Must 很多人 end with 们 because it means many people?",
+        "answer": "No. 很多 already expresses an indefinite plural quantity. 人们 is a useful group word, but 们 is not automatically required after every Chinese noun translated as an English plural."
+      },
+      "sources": [
+        {
+          "title": "Dictionary sources and licenses",
+          "url": "/data-sources/",
+          "scope": "Locked readings and lexical senses; activities, examples and memory associations are original HanziFun material."
+        }
+      ]
+    },
+    {
+      "glyph": "水",
+      "readingNumeric": "shui3",
+      "words": [
+        {
+          "word": "水果",
+          "pinyin": "shuǐguǒ",
+          "meaning": "fruit",
+          "note": "Learn the whole food category. The meanings water and fruit do not make this a name for a drink."
+        },
+        {
+          "word": "水杯",
+          "pinyin": "shuǐbēi",
+          "meaning": "drinking cup",
+          "note": "This names a cup used for drinking water, rather than necessarily stating that the cup is currently full."
+        },
+        {
+          "word": "河水",
+          "pinyin": "héshuǐ",
+          "meaning": "river water",
+          "note": "河 specifies the source or setting of the water. It does not tell you whether it is safe to drink."
+        },
+        {
+          "word": "开水",
+          "pinyin": "kāishuǐ",
+          "meaning": "boiled water",
+          "note": "This refers to water that has been boiled; the context determines its current temperature, so do not assume it is always hot."
+        }
+      ],
+      "sentences": [
+        {
+          "sentence": "请给我一杯水。",
+          "pinyin": "Qǐng gěi wǒ yì bēi shuǐ.",
+          "translation": "Please give me a glass of water.",
+          "note": "杯 counts the serving in this request. The pinyin yì reflects the spoken tone of 一 before the first-tone syllable bēi."
+        },
+        {
+          "sentence": "这个水杯是我的。",
+          "pinyin": "Zhè ge shuǐbēi shì wǒ de.",
+          "translation": "This drinking cup is mine.",
+          "note": "The sentence identifies ownership of a container. It does not assert that water is inside it at the time of speaking."
+        },
+        {
+          "sentence": "我每天吃水果。",
+          "pinyin": "Wǒ měi tiān chī shuǐguǒ.",
+          "translation": "I eat fruit every day.",
+          "note": "水果 names food, so 吃 is appropriate here. Translating 水 alone as water would lead you toward the wrong activity."
+        },
+        {
+          "sentence": "河水很清。",
+          "pinyin": "Héshuǐ hěn qīng.",
+          "translation": "The river water is clear.",
+          "note": "清 describes visible clarity in this scene. Clear-looking water is not thereby proven safe to drink; the sentence makes no safety claim."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Connect the substance with a practical request",
+          "paragraphs": [
+            "水 is useful because it appears in both a simple drink request and many longer words. Begin with a cup of water and the complete phrase 一杯水. The serving word 杯 tells you what is being counted. You are counting cups or glasses of the substance rather than treating water itself as a separate countable object.",
+            "A learner may know the character but still hesitate when ordering a drink. Practise the full request, including politeness and the serving phrase. Then identify which part you would change to ask for another drink. This connects recognition with a useful spoken task without suggesting that one sentence covers every restaurant situation."
+          ]
+        },
+        {
+          "heading": "The companion character changes the word",
+          "paragraphs": [
+            "水果 is fruit, while 水杯 is a drinking cup. In one word, the result names a food category; in the other, it names an object. Do not force both into a literal water-plus-object translation. A component gloss can help you recognize the written form, but the accepted meaning belongs to the whole word.",
+            "河水 and 开水 describe water in different ways. One identifies a river source, while the other concerns boiling. Neither tells you everything about present safety or temperature. Keep the actual claim small and specific when translating: a useful word is not a complete description of the object in every circumstance."
+          ]
+        },
+        {
+          "heading": "Distinguish 水 from its side component",
+          "paragraphs": [
+            "You will encounter a narrow water component 氵 in characters such as 河. Recognizing that written relationship can make a new shape less unfamiliar. It does not guarantee that every character with the component names a liquid, and it does not tell you how the whole character is pronounced. Check the particular word and reading.",
+            "For a memory scene, imagine a stream branching around a rock and attach that picture to the modern 水 form. Treat it as an invented visual aid. Use the actual stroke sequence for writing, because the imaginary stream does not specify the number, order or shape of the accepted strokes."
+          ]
+        },
+        {
+          "heading": "Listen to the third tone in a phrase",
+          "paragraphs": [
+            "The dictionary reading shuǐ has a third tone. In connected speech, a third tone often stays relatively low rather than making the full isolated dipping-and-rising contour. The surrounding syllables matter. Listen to a whole phrase such as 水杯 rather than expecting every occurrence to sound like a slowly pronounced dictionary demonstration.",
+            "Pinyin marks identify the lexical tone, but they are not a full musical score for every sentence. If a device voice sounds unfamiliar, compare with a teacher or fluent speaker. The examples here provide a sentence context; they do not automatically grade your pronunciation or certify a particular spoken performance."
+          ]
+        },
+        {
+          "heading": "Make a small sorting activity",
+          "paragraphs": [
+            "Write four labels for a fruit bowl, a drinking cup, a river and boiled water. Match the word to the object or drawing, then explain what the second character contributes. Keep 水果 separate from a fruit drink: the two are different things even if their English descriptions both mention fruit and liquid.",
+            "Finish by choosing one scene and producing a complete sentence. A request, an ownership statement and a simple description test different skills. Changing the purpose of the sentence is more useful than repeating the same request with four different people’s names. Return to the whole word whenever a literal translation becomes misleading."
+          ]
+        }
+      ],
+      "comparison": {
+        "glyphs": [
+          "水",
+          "清"
+        ],
+        "heading": "Standalone form and water component",
+        "explanation": "水 is the complete water character. 清 contains the narrower 氵 component on its left. Compare the existing models and keep the readings shuǐ and qīng separate. A shared visible component is a useful shape clue, not a guarantee of an identical meaning or pronunciation."
+      },
+      "quiz": {
+        "question": "Does 水果 mean a glass of fruit-flavored water?",
+        "answer": "No. 水果 is fruit. A drink would need a different expression. This is why the whole compound must be learned alongside the individual meaning of 水."
+      },
+      "sources": [
+        {
+          "title": "Dictionary sources and licenses",
+          "url": "/data-sources/",
+          "scope": "Locked readings and lexical senses; activities, examples and memory associations are original HanziFun material."
+        }
+      ]
+    },
+    {
+      "glyph": "火",
+      "readingNumeric": "huo3",
+      "words": [
+        {
+          "word": "火山",
+          "pinyin": "huǒshān",
+          "meaning": "volcano",
+          "note": "The whole word names a volcano. Not every mountain in a warm place is called a 火山."
+        },
+        {
+          "word": "火车",
+          "pinyin": "huǒchē",
+          "meaning": "train",
+          "note": "This is the ordinary word for a train. It does not mean that the vehicle currently contains an open fire."
+        },
+        {
+          "word": "火光",
+          "pinyin": "huǒguāng",
+          "meaning": "firelight",
+          "note": "The word concerns the light from a fire, not necessarily the size or temperature of the flames."
+        },
+        {
+          "word": "着火",
+          "pinyin": "zháohuǒ",
+          "meaning": "catch fire; be on fire",
+          "note": "着 is pronounced zháo in this expression. Learn the whole event word rather than using the neutral particle reading zhe."
+        }
+      ],
+      "sentences": [
+        {
+          "sentence": "我们坐火车去学校。",
+          "pinyin": "Wǒmen zuò huǒchē qù xuéxiào.",
+          "translation": "We take the train to school.",
+          "note": "坐火车 identifies the means of transport. The sentence does not describe sitting inside a fire or a special historical kind of train."
+        },
+        {
+          "sentence": "这座山是一座火山。",
+          "pinyin": "Zhè zuò shān shì yí zuò huǒshān.",
+          "translation": "This mountain is a volcano.",
+          "note": "座 counts the mountain in this example. The complete word 火山 supplies the geological category rather than describing a temporary flame."
+        },
+        {
+          "sentence": "远处有火光。",
+          "pinyin": "Yuǎnchù yǒu huǒguāng.",
+          "translation": "There is firelight in the distance.",
+          "note": "The speaker reports visible light. The short sentence does not establish what is burning, how large the fire is or what caused it."
+        },
+        {
+          "sentence": "那个房间着火了。",
+          "pinyin": "Nà ge fángjiān zháohuǒ le.",
+          "translation": "That room is on fire.",
+          "note": "着火 describes a fire event, with 着 read zháo. Treat this as language recognition, not as instructions for handling an emergency."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "One character appears in different kinds of words",
+          "paragraphs": [
+            "火 means fire, but a word containing it may name an event, a natural feature or a familiar vehicle. Begin by sorting 火山, 火车, 火光 and 着火 into those categories. Their written overlap can support recognition, while their whole meanings tell you what is actually happening in a sentence.",
+            "A train is 火车 even when no flame is visible. This is a useful reminder that present-day word meanings are not always literal descriptions of their parts. You can notice a memorable connection without turning that connection into an explanation that every speaker consciously makes whenever using the word."
+          ]
+        },
+        {
+          "heading": "Keep the pronunciation attached to the whole word",
+          "paragraphs": [
+            "着火 provides an important reading contrast. The 着 in this word is pronounced zháo. You may have encountered a neutral zhe in other expressions, but it is not a universal pronunciation for every appearance of the same character. Write the complete word and its pinyin together when making a vocabulary note.",
+            "火 itself keeps the teaching reading huǒ in all four examples. Focus first on identifying the familiar target syllable, then examine the changing companion character. This separates one manageable reading task from the larger question of how a different character behaves in its other contexts."
+          ]
+        },
+        {
+          "heading": "Use a drawing rather than a real flame",
+          "paragraphs": [
+            "For a memory picture, draw a stylized flame with a central movement and marks on either side. Associate it with the complete modern 火 shape, then check the actual stroke sequence in the tool. The drawing is an invented mnemonic, not evidence of the character’s historical development or a substitute for the writing model.",
+            "You can practise 火山 with a mountain picture and 火车 with a train picture. No burning object is needed for this activity. Matching a written word to an ordinary image is enough to make the vocabulary concrete while keeping the task focused on language."
+          ]
+        },
+        {
+          "heading": "Compare what you can see with what you know",
+          "paragraphs": [
+            "火光 reports light associated with fire. It does not automatically give information about the cause, distance or seriousness of an event. A beginner translation should preserve that limited claim. Adding a dramatic explanation that is absent from the original sentence makes the translation less accurate rather than more helpful.",
+            "着火 describes catching fire or being on fire. It belongs to a different type of statement from seeing a light. Compare the two short examples and name the difference in what each reports. The exercise concerns recognizing vocabulary, not deciding how to act in a real emergency."
+          ]
+        },
+        {
+          "heading": "Move from a label to a useful sentence",
+          "paragraphs": [
+            "Once you can match the words with pictures, choose a sentence purpose: identify a volcano, describe transportation or report visible firelight. Use the appropriate whole expression and explain why the other words would change the meaning. Four labels containing the same character are not interchangeable answers.",
+            "Review later using the pictures without the English lines. Read the Chinese expression, identify its category and recover one sentence in which it fits. If you confuse the companion character, compare the full written forms side by side before copying another line. This keeps the correction specific and observable."
+          ]
+        }
+      ],
+      "comparison": {
+        "glyphs": [
+          "火",
+          "山"
+        ],
+        "heading": "A feature and the word that names it",
+        "explanation": "山 names a mountain; 火山 names a volcano. The 火 glyph and the 山 glyph remain separate characters in the complete word. Compare their distinct stroke patterns and avoid treating a memory drawing of a flame on a mountain as a historical account of either form."
+      },
+      "quiz": {
+        "question": "Does every 火车 have to contain a visible fire?",
+        "answer": "No. 火车 is the normal word for train. Its present-day meaning is learned as a complete word, so a literal reading of its two character glosses does not describe every train."
+      },
+      "sources": [
+        {
+          "title": "Dictionary sources and licenses",
+          "url": "/data-sources/",
+          "scope": "Locked readings and lexical senses; activities, examples and memory associations are original HanziFun material."
+        }
+      ]
+    },
+    {
+      "glyph": "木",
+      "readingNumeric": "mu4",
+      "words": [
+        {
+          "word": "木头",
+          "pinyin": "mùtou",
+          "meaning": "wood; a piece of wood",
+          "note": "头 is normally unstressed in this word. Use the complete expression rather than translating it as a wooden head."
+        },
+        {
+          "word": "树木",
+          "pinyin": "shùmù",
+          "meaning": "trees",
+          "note": "This word refers to trees collectively in many contexts. It is not a label for any object merely made from wood."
+        },
+        {
+          "word": "木工",
+          "pinyin": "mùgōng",
+          "meaning": "carpentry; carpenter",
+          "note": "Depending on context it can identify a craft or someone doing it. Read the surrounding sentence before choosing the English noun."
+        },
+        {
+          "word": "木马",
+          "pinyin": "mùmǎ",
+          "meaning": "wooden horse; rocking horse",
+          "note": "The everyday toy meaning fits the example below. Other specialized uses require their own context and should not replace this scene."
+        }
+      ],
+      "sentences": [
+        {
+          "sentence": "这块木头很轻。",
+          "pinyin": "Zhè kuài mùtou hěn qīng.",
+          "translation": "This piece of wood is light.",
+          "note": "块 counts a piece of material here. The description concerns its weight, while the word 木头 identifies the material being discussed."
+        },
+        {
+          "sentence": "公园里有很多树木。",
+          "pinyin": "Gōngyuán lǐ yǒu hěn duō shùmù.",
+          "translation": "There are many trees in the park.",
+          "note": "树木 names living trees in this scene. It does not describe a collection of wooden furniture placed in the park."
+        },
+        {
+          "sentence": "我爸爸是木工。",
+          "pinyin": "Wǒ bàba shì mùgōng.",
+          "translation": "My father is a carpenter.",
+          "note": "是 identifies a person’s occupation. The same word 木工 can refer to the craft in another context, so choose the translation from the sentence."
+        },
+        {
+          "sentence": "孩子坐在木马上。",
+          "pinyin": "Háizi zuò zài mùmǎ shàng.",
+          "translation": "The child is sitting on a rocking horse.",
+          "note": "The toy setting selects the ordinary horse-shaped object meaning. The word is not being used as a technical term in this sentence."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Distinguish a tree from a material",
+          "paragraphs": [
+            "木 connects with wood and trees, but the complete word determines the scene. 木头 often identifies wood or a piece of it. 树木 concerns trees. A park full of trees and a workshop full of wooden pieces are different settings even though 木 gives you a useful link between their written labels.",
+            "Begin with one drawing of a tree and one drawing of a board. Match 树木 and 木头 with those drawings, then explain the difference in English. You are learning how the modern words are used, rather than assuming that one character gloss supplies every detail of a physical object."
+          ]
+        },
+        {
+          "heading": "A simple form still needs a real model",
+          "paragraphs": [
+            "Imagine a trunk, branches and roots to remember the modern 木 outline. Label that picture as a memory association. It is not a claim that the present form can be reconstructed from an ancient drawing in precisely that way. Use the stroke tool for the actual sequence and proportions.",
+            "After watching once, write 木 from memory and compare it with the complete model. Check the central vertical and the way the side strokes spread. If you add a short stroke near the bottom, you may produce a different character. A small visible mark can matter more than the overall tree-like impression."
+          ]
+        },
+        {
+          "heading": "Read work and object words in context",
+          "paragraphs": [
+            "木工 can identify carpentry or a carpenter, so the surrounding structure matters. A sentence using 是 to identify a person naturally invites the occupation reading. A conversation about learning a craft may use the activity meaning. Do not choose one English translation and insist that it fit both settings.",
+            "木马 names a wooden horse or a familiar horse-shaped toy in an ordinary play scene. Specialized meanings exist elsewhere, but a beginner example need not introduce all of them at once. State the toy scene clearly so that the listener has enough context to select the intended meaning."
+          ]
+        },
+        {
+          "heading": "Notice neutral syllables without deleting characters",
+          "paragraphs": [
+            "In 木头, the second syllable is commonly unstressed, which is why the pinyin here writes mùtou. The character 头 is still written in full. A neutral syllable is not a missing character and does not mean that the second part has no role in recognizing the word.",
+            "Listen to the whole expression rather than stretching every syllable equally. If you are comparing a dictionary entry and a phrase pronunciation, first check whether they are showing different levels of detail. A whole-word example is often the most useful model for speaking naturally in a simple sentence."
+          ]
+        },
+        {
+          "heading": "Use the recurring component as a clue",
+          "paragraphs": [
+            "木 appears in other characters as a visible component. For example, 林 contains two tree-like components, and 休 includes a narrow person component beside 木. These patterns can help you remember modern forms. They do not justify assigning a literal tree meaning or a particular pronunciation to every character that contains 木.",
+            "For review, choose one compound word and one related character. Explain the difference between two characters forming a word, such as 木头, and components inside a single character, such as 林. Keeping those two levels separate prevents a useful visual observation from turning into an incorrect word-building rule."
+          ]
+        }
+      ],
+      "comparison": {
+        "glyphs": [
+          "木",
+          "本"
+        ],
+        "heading": "Find the small distinguishing stroke",
+        "explanation": "Compare 木 with 本. 本 contains an additional short horizontal stroke near the lower part of the central vertical. Look at the existing SVG models to locate it precisely. The forms are similar, but writing one when the other is intended changes the character."
+      },
+      "quiz": {
+        "question": "Are 木头 and 树木 interchangeable in a park sentence?",
+        "answer": "No. 树木 names trees in the park; 木头 would concern wood or wooden pieces. The shared 木 helps recognition, while the whole word determines the object being described."
+      },
+      "sources": [
+        {
+          "title": "Dictionary sources and licenses",
+          "url": "/data-sources/",
+          "scope": "Locked readings and lexical senses; activities, examples and memory associations are original HanziFun material."
+        }
+      ]
+    },
+    {
+      "glyph": "山",
+      "readingNumeric": "shan1",
+      "words": [
+        {
+          "word": "高山",
+          "pinyin": "gāoshān",
+          "meaning": "high mountain",
+          "note": "高 adds the property high. The word does not imply a particular named mountain or climbing route."
+        },
+        {
+          "word": "山水",
+          "pinyin": "shānshuǐ",
+          "meaning": "mountains and water; landscape",
+          "note": "The whole expression can describe scenery or a landscape subject in art, not necessarily a drink found on a mountain."
+        },
+        {
+          "word": "山路",
+          "pinyin": "shānlù",
+          "meaning": "mountain road; mountain path",
+          "note": "The word identifies the setting of the route. It does not by itself specify surface, distance or difficulty."
+        },
+        {
+          "word": "火山",
+          "pinyin": "huǒshān",
+          "meaning": "volcano",
+          "note": "This names a kind of mountain or geological feature. It is not a general label for every mountain seen near a fire."
+        }
+      ],
+      "sentences": [
+        {
+          "sentence": "远处有一座高山。",
+          "pinyin": "Yuǎnchù yǒu yí zuò gāoshān.",
+          "translation": "There is a high mountain in the distance.",
+          "note": "座 is the counting word used for the mountain. The sentence introduces a visible feature without naming it or stating its exact height."
+        },
+        {
+          "sentence": "这条山路很长。",
+          "pinyin": "Zhè tiáo shānlù hěn cháng.",
+          "translation": "This mountain path is long.",
+          "note": "条 counts the route, not the mountain itself. 长 describes length here and does not tell you whether walking it would be easy."
+        },
+        {
+          "sentence": "我喜欢这里的山水。",
+          "pinyin": "Wǒ xǐhuan zhèlǐ de shānshuǐ.",
+          "translation": "I like the scenery here.",
+          "note": "山水 refers to the landscape in this scene. A word-for-word mountains-and-water translation may sound less natural than scenery in English."
+        },
+        {
+          "sentence": "这座山不是火山。",
+          "pinyin": "Zhè zuò shān bú shì huǒshān.",
+          "translation": "This mountain is not a volcano.",
+          "note": "The sentence distinguishes a general mountain from a particular category. 不 is pronounced bú before fourth-tone 是 in the displayed spoken pinyin."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Begin with a visible landscape feature",
+          "paragraphs": [
+            "山 is a useful character for recognizing landscape words. Start with a mountain picture and the complete word 高山. The added 高 supplies height, while 山 gives the basic feature. Neither character identifies a particular location by itself. A named mountain requires its own complete name and relevant context.",
+            "A learner can recognize 山 on a sign without understanding every surrounding word. Use that as a starting point for observation, then inspect the whole phrase before deciding what it says. Recognizing one familiar character is helpful, but it is not enough to infer a route, destination or instruction from an unfamiliar sign."
+          ]
+        },
+        {
+          "heading": "Keep the mountain and its path separate",
+          "paragraphs": [
+            "山路 concerns a route in a mountain setting. You can describe it as long or short without describing the mountain itself in the same way. In the sentence examples, 座 counts a mountain and 条 counts a path. The object being counted determines which complete phrase you are learning.",
+            "Draw a mountain with a winding line across it. Point once to the mountain and once to the path, using the two labels separately. Then explain what changes if you move from 一座山 to 一条山路. This concrete contrast makes the counting expressions easier to remember than a detached list of classifiers."
+          ]
+        },
+        {
+          "heading": "A memory drawing is not a stroke diagram",
+          "paragraphs": [
+            "Imagine three peaks as a quick association for the modern 山 shape. This is a learning picture rather than an exact historical explanation. The actual character has a particular three-stroke sequence; counting the imaginary peaks does not tell you where one stroke bends or how the strokes connect.",
+            "Watch the writing tool and compare the relative heights of the vertical parts. Copy the model once before returning to the landscape drawing. Keeping the memory image and the writing model separate lets each serve its purpose: one prompts recognition, while the other gives the accepted written form."
+          ]
+        },
+        {
+          "heading": "Learn the whole meaning of 山水",
+          "paragraphs": [
+            "山水 can refer to mountains and waters as features, or to landscape and scenery more broadly in a suitable context. It can also identify a landscape subject in art. Look for the setting of the conversation before choosing the most natural English expression. A scene about a painting differs from a scene describing a walk.",
+            "Do not interpret 水 in this word as a promise of drinking water. A phrase describing scenery is not a statement about a water supply. This is another reason to learn compounds as usable expressions rather than stringing together every possible English gloss for each character."
+          ]
+        },
+        {
+          "heading": "Contrast the general category with a special one",
+          "paragraphs": [
+            "火山 is a volcano, whereas 山 is a general mountain word. Compare a sentence identifying a volcano with a sentence explicitly saying that a mountain is not one. The contrast tests the meaning of the whole compound rather than asking whether the character 火 can be translated independently.",
+            "For a short review, label a mountain, a path and a landscape picture. Choose one to describe in a complete sentence and identify which detail the description adds. Avoid inventing heights, distances or travel advice merely to make the sentence longer. The learning goal is a precise and understandable statement."
+          ]
+        }
+      ],
+      "comparison": {
+        "glyphs": [
+          "山",
+          "出"
+        ],
+        "heading": "Related-looking forms need separate attention",
+        "explanation": "Compare 山 with 出, the character used in words about going out. 出 has an additional upper shape, so a quick mountain-like impression is insufficient. Inspect both complete models and identify the actual difference before copying either character."
+      },
+      "quiz": {
+        "question": "Would 一条山路 count a mountain or a path?",
+        "answer": "It counts a mountain path. 山 tells you the setting, while 路 identifies the route itself. For a mountain, the example uses 一座山 instead."
+      },
+      "sources": [
+        {
+          "title": "Dictionary sources and licenses",
+          "url": "/data-sources/",
+          "scope": "Locked readings and lexical senses; activities, examples and memory associations are original HanziFun material."
+        }
+      ]
+    },
+    {
+      "glyph": "月",
+      "readingNumeric": "yue4",
+      "words": [
+        {
+          "word": "月亮",
+          "pinyin": "yuèliang",
+          "meaning": "moon",
+          "note": "亮 is normally unstressed in this word. The complete expression identifies the moon rather than a calendar unit."
+        },
+        {
+          "word": "月光",
+          "pinyin": "yuèguāng",
+          "meaning": "moonlight",
+          "note": "This names light from the moon. It does not mean that every use of 月 concerns light."
+        },
+        {
+          "word": "月饼",
+          "pinyin": "yuèbǐng",
+          "meaning": "mooncake",
+          "note": "Learn the whole food name. A food containing 饼 is not automatically a mooncake without the complete word and context."
+        },
+        {
+          "word": "月份",
+          "pinyin": "yuèfèn",
+          "meaning": "month; month of the year",
+          "note": "This is a calendar word, useful when identifying a month rather than describing an object in the night sky."
+        }
+      ],
+      "sentences": [
+        {
+          "sentence": "今晚的月亮很圆。",
+          "pinyin": "Jīnwǎn de yuèliang hěn yuán.",
+          "translation": "The moon is round tonight.",
+          "note": "The description concerns the visible moon. 今晚 supplies the time, while 月亮 identifies the object and 圆 describes its shape."
+        },
+        {
+          "sentence": "月光照进了房间。",
+          "pinyin": "Yuèguāng zhào jìn le fángjiān.",
+          "translation": "Moonlight shone into the room.",
+          "note": "月光 names the light entering the room. The sentence does not describe a calendar month entering a physical space."
+        },
+        {
+          "sentence": "我们一起吃月饼。",
+          "pinyin": "Wǒmen yìqǐ chī yuèbǐng.",
+          "translation": "We eat mooncakes together.",
+          "note": "月饼 identifies a food. The sentence says nothing about the current festival date, filling or how every household celebrates."
+        },
+        {
+          "sentence": "你喜欢哪个月份？",
+          "pinyin": "Nǐ xǐhuan nǎ ge yuèfèn?",
+          "translation": "Which month do you like?",
+          "note": "月份 makes the calendar meaning explicit. The question asks for a month, not for a choice between different moons or moon pictures."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Choose the sky meaning or the calendar meaning",
+          "paragraphs": [
+            "月 can concern the moon or a month. Those meanings are connected in a learner’s memory, but a sentence still needs the appropriate interpretation. A picture of the night sky suggests 月亮; a calendar question suggests 月份. Begin by naming the setting before translating the character into English.",
+            "A useful two-card exercise places a moon picture beside a calendar. Match complete expressions with the cards and explain why they fit. You are not learning two unrelated shapes: you are learning how one familiar character participates in different everyday tasks. The surrounding word or number provides a useful clue."
+          ]
+        },
+        {
+          "heading": "A numbered month is not automatically a duration",
+          "paragraphs": [
+            "五月 names May when used as a calendar month. 五个月 means five months as a duration or count, with 个 included. The small difference matters. An English speaker who translates only five and month may miss whether the sentence names a place on the calendar or a span of time.",
+            "Practise the contrast with a fictional schedule rather than an actual reservation. Point to May on a calendar, then draw a row covering five months. Label the two ideas separately and read the complete phrases. The exercise identifies a language distinction and does not claim any particular travel or event date."
+          ]
+        },
+        {
+          "heading": "Keep the moon and its light separate",
+          "paragraphs": [
+            "月亮 identifies the moon, while 月光 identifies moonlight. You can describe the moon as round and describe light as entering a room. Swapping the nouns would change the physical claim. Learn one useful description with each word instead of treating them as decorative alternatives for the same sentence.",
+            "In 月亮, the second syllable is commonly unstressed. The pinyin yuèliang records that ordinary whole-word pronunciation. The character 亮 remains part of the spelling, and its role in other words should be checked separately. A neutral syllable is not an instruction to omit a written character."
+          ]
+        },
+        {
+          "heading": "Learn a food word without generalizing a custom",
+          "paragraphs": [
+            "月饼 names mooncake. Recognizing 月 helps you remember the written word, but it does not tell you the ingredients, shape or filling of every example. When reading a package, treat the food name as one useful piece of information rather than assuming you can infer every detail from its two characters.",
+            "A shared eating sentence can use 月饼 without claiming that every family follows one custom or that a particular festival occurs on the same Gregorian date each year. Keep language examples limited to what they actually say. Cultural facts and calendar dates require their own sources and context."
+          ]
+        },
+        {
+          "heading": "A curved picture helps recall, not stroke accuracy",
+          "paragraphs": [
+            "Imagine a small moon picture beside the 月 model as a memory association. Do not let the picture replace the written form: 月 has a specific outline and internal strokes. Use the stroke tool to see how the accepted character is written, then compare your copy with the complete model.",
+            "For review, alternate between a moon scene, a calendar question and a food picture. Recover the appropriate whole word and explain what the added character contributes. This varies the meaning task instead of merely repeating the same moon sentence four times. If the context changes, your translation may need to change too."
+          ]
+        }
+      ],
+      "comparison": {
+        "glyphs": [
+          "月",
+          "日"
+        ],
+        "heading": "Compare two calendar-related characters",
+        "explanation": "月 and 日 both appear in date expressions, but their shapes and meanings differ. Inspect the narrower 月 form and its internal strokes beside 日. Do not turn a shared calendar setting into a rule that the two characters can be exchanged in words."
+      },
+      "quiz": {
+        "question": "Is 五月 the same expression as 五个月?",
+        "answer": "No. 五月 can name May, while 五个月 expresses five months. The classifier 个 helps distinguish the counted duration from the calendar month in these examples."
+      },
+      "sources": [
+        {
+          "title": "Dictionary sources and licenses",
+          "url": "/data-sources/",
+          "scope": "Locked readings and lexical senses; activities, examples and memory associations are original HanziFun material."
+        }
+      ]
+    },
+    {
+      "glyph": "日",
+      "readingNumeric": "ri4",
+      "words": [
+        {
+          "word": "日子",
+          "pinyin": "rìzi",
+          "meaning": "day; days; everyday life",
+          "note": "子 is normally unstressed. The complete word can refer to a particular day or to how life is going in context."
+        },
+        {
+          "word": "生日",
+          "pinyin": "shēngrì",
+          "meaning": "birthday",
+          "note": "This identifies a birthday. Its meaning is not recovered by translating the two characters independently into a sentence."
+        },
+        {
+          "word": "日历",
+          "pinyin": "rìlì",
+          "meaning": "calendar",
+          "note": "A calendar is an object or display for dates, rather than the date itself or every kind of daily schedule."
+        },
+        {
+          "word": "日期",
+          "pinyin": "rìqī",
+          "meaning": "date",
+          "note": "Use this word for a calendar date. English date can also refer to other things, which do not automatically translate as 日期."
+        }
+      ],
+      "sentences": [
+        {
+          "sentence": "今天是我的生日。",
+          "pinyin": "Jīntiān shì wǒ de shēngrì.",
+          "translation": "Today is my birthday.",
+          "note": "生日 identifies the occasion. The sentence does not give a birth year or require you to publish any personal information for the exercise."
+        },
+        {
+          "sentence": "请看一下日历。",
+          "pinyin": "Qǐng kàn yí xià rìlì.",
+          "translation": "Please take a look at the calendar.",
+          "note": "日历 names the display being checked. 一下 softens the short request and the spoken pinyin reflects 一 before fourth-tone 下."
+        },
+        {
+          "sentence": "请写上日期。",
+          "pinyin": "Qǐng xiě shàng rìqī.",
+          "translation": "Please write the date.",
+          "note": "The requested information is a calendar date. 日历 would name the calendar object rather than the information to enter on the form."
+        },
+        {
+          "sentence": "这是一个特别的日子。",
+          "pinyin": "Zhè shì yí ge tèbié de rìzi.",
+          "translation": "This is a special day.",
+          "note": "日子 identifies the day as an occasion. It is a whole expression, with an unstressed second syllable in this ordinary reading."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Recognize a day without forcing one translation",
+          "paragraphs": [
+            "日 can mean sun or day, and it participates in several familiar date words. In beginner calendar tasks, it is especially useful for recognizing days and dates. Read the whole expression before deciding whether an English translation should name a day, an occasion or a calendar object.",
+            "The four word examples divide those tasks clearly. 生日 identifies a birthday, 日历 a calendar, 日期 a date and 日子 a day or a period of life in suitable contexts. Their shared 日 is a recognition clue, not evidence that you can substitute one whole word for another."
+          ]
+        },
+        {
+          "heading": "Compare formal date writing with everyday speech",
+          "paragraphs": [
+            "You may see 日 after a numbered day in a written date. In everyday speech, 号 is also commonly used for the day of a month. Learn the setting in which an expression appears rather than assuming every written date must be read in only one conversational style.",
+            "Use a fictional date to practise identifying year, month and day. Keep the order visible on paper and point to the part you are reading. The task is recognizing a date pattern, not providing your actual birthday or copying personal details into a shared vocabulary note."
+          ]
+        },
+        {
+          "heading": "A calendar is not the information it displays",
+          "paragraphs": [
+            "日历 is the calendar you consult. 日期 is the date you might write on a form. Imagine someone handing you a calendar and then pointing to a blank date field. Use the two different words for those two things. This scene gives a practical reason for remembering the companion characters.",
+            "English date has meanings beyond a calendar entry, including an appointment or a fruit. 日期 is not a universal translation for all those meanings. When a familiar English word seems to create a strange Chinese sentence, check the intended situation before blaming the pronunciation of the character."
+          ]
+        },
+        {
+          "heading": "Keep the inside stroke visible",
+          "paragraphs": [
+            "The modern 日 form has an internal horizontal stroke. Compare it with the empty outline of 口 and name that visible difference before writing. A roughly box-shaped impression is not enough for accurate recognition. The position and presence of an internal stroke can distinguish complete characters.",
+            "For a memory association, imagine daylight divided into two parts by a line on a small card. It is an invented reminder of the shape, not an explanation of ancient writing. Use the stroke tool for the accepted four-stroke sequence rather than drawing a rectangle and guessing how to fill it."
+          ]
+        },
+        {
+          "heading": "Recover a word from a specific task",
+          "paragraphs": [
+            "Create four scene cards: a birthday, a wall calendar, a date field and a special day. Cover the Chinese labels and retrieve the complete expression for each. Then use one in a short sentence. Changing the task tests meaning more clearly than repeating a birthday sentence with four different names.",
+            "Listen to 日子 as a whole word and notice its neutral second syllable. Keep that pronunciation attached to the expression, while preserving the visible spelling. If your review mixes up 日历 and 日期, return to the calendar-versus-information scene and explain the distinction aloud before copying either word again."
+          ]
+        }
+      ],
+      "comparison": {
+        "glyphs": [
+          "日",
+          "口"
+        ],
+        "heading": "A small line changes the character",
+        "explanation": "日 has an inner horizontal stroke that 口 lacks. Compare the two existing models at the same size. Their meanings sun/day and mouth help you label the forms after noticing the difference, but meaning alone does not tell you where to place the stroke."
+      },
+      "quiz": {
+        "question": "Which word asks for the date on a form: 日历 or 日期?",
+        "answer": "日期 names the date to enter. 日历 is a calendar you might consult to find it. The two words are related by use, but they identify different things."
+      },
+      "sources": [
+        {
+          "title": "Dictionary sources and licenses",
+          "url": "/data-sources/",
+          "scope": "Locked readings and lexical senses; activities, examples and memory associations are original HanziFun material."
+        }
+      ]
+    },
+    {
+      "glyph": "学",
+      "readingNumeric": "xue2",
+      "words": [
+        {
+          "word": "学生",
+          "pinyin": "xuésheng",
+          "meaning": "student",
+          "note": "生 is normally unstressed here. The word identifies a learner, not the general activity of studying."
+        },
+        {
+          "word": "学校",
+          "pinyin": "xuéxiào",
+          "meaning": "school",
+          "note": "This names an institution or place in context. It is not the verb meaning to learn."
+        },
+        {
+          "word": "学习",
+          "pinyin": "xuéxí",
+          "meaning": "study; learn",
+          "note": "Learn this as a complete activity word. Its use is broader than merely looking at a textbook for a moment."
+        },
+        {
+          "word": "同学",
+          "pinyin": "tóngxué",
+          "meaning": "classmate; fellow student",
+          "note": "The shared school or class relationship matters. It is not automatically the correct word for every friend."
+        }
+      ],
+      "sentences": [
+        {
+          "sentence": "她是一名学生。",
+          "pinyin": "Tā shì yì míng xuésheng.",
+          "translation": "She is a student.",
+          "note": "名 counts the person by role here. 学生 names that role and has an ordinary unstressed second syllable."
+        },
+        {
+          "sentence": "我们在学校学习中文。",
+          "pinyin": "Wǒmen zài xuéxiào xuéxí Zhōngwén.",
+          "translation": "We study Chinese at school.",
+          "note": "学校 supplies the place, 学习 the activity and 中文 its subject. Similar-looking beginnings do not make the two words interchangeable."
+        },
+        {
+          "sentence": "我的同学住在这里。",
+          "pinyin": "Wǒ de tóngxué zhù zài zhèlǐ.",
+          "translation": "My classmate lives here.",
+          "note": "同学 identifies a relationship through study. The sentence does not tell you whether the classmate is also a close personal friend."
+        },
+        {
+          "sentence": "我想学画画。",
+          "pinyin": "Wǒ xiǎng xué huàhuà.",
+          "translation": "I want to learn to draw.",
+          "note": "学 precedes the activity being learned. This example shows why recognizing the character is useful beyond school-related nouns."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Separate a learner, a place and an activity",
+          "paragraphs": [
+            "学生, 学校 and 学习 all begin with 学, but they answer different questions. Who is learning? Where does it happen? What is the person doing? Assigning one concrete question to each word makes their roles easier to recover than memorizing a list of English definitions with similar beginnings.",
+            "Use a picture of a person, a school and an activity as three prompts. Match the complete words, then combine them in a simple scene. If you swap a place word into the position of an action word, the sentence changes fundamentally. The shared first character is helpful for recognition, not a license to interchange the words."
+          ]
+        },
+        {
+          "heading": "Learn something beyond the classroom",
+          "paragraphs": [
+            "学 can precede an activity such as drawing. It is not restricted to formal school attendance or examinations. Begin with a skill you can name clearly and place it after 学. Then decide whether you mean wanting to begin, currently learning or already having learned something; the surrounding words carry those distinctions.",
+            "学习 is a useful complete verb for studying or learning, while 学 appears in many short patterns. Do not assume that adding or removing 习 makes every possible sentence more natural. Learn the expression in its actual context and compare a concrete example rather than trying to create a universal substitution rule."
+          ]
+        },
+        {
+          "heading": "Identify the relationship in 同学",
+          "paragraphs": [
+            "同学 points to a shared student relationship, often a classmate or fellow student. 朋友 identifies a friend more generally. A person can be both, but one relationship does not prove the other. When describing someone, choose the word for the connection that matters to your listener in that situation.",
+            "For a fictional introduction, give a person a name and identify them once as a classmate and once as a friend. Explain which background detail each description supplies. The exercise avoids assuming that everyone at a school belongs to the same class or has the same personal relationship."
+          ]
+        },
+        {
+          "heading": "Treat the roof-like scene as a memory device",
+          "paragraphs": [
+            "Imagine a small learning space above a child-like figure to remember the modern 学 outline. This is a visual association for study, not evidence about the character’s historical creation or a claim that learning belongs only to children. Adult learners use the same words and written forms.",
+            "Compare the simplified 学 and traditional 學 as separate writing models. They share a lexical relationship but differ visibly. Use the current page’s stroke sequence for the simplified form and do not insert extra strokes from memory of the traditional one. Knowing that two forms correspond does not make their stroke counts identical."
+          ]
+        },
+        {
+          "heading": "Review the complete task, not only the first character",
+          "paragraphs": [
+            "When reviewing, cover the second character in 学生, 学校 and 学习 and ask what the whole word is meant to identify. Then uncover it and check your prediction. The activity draws attention to the information after 学 rather than rewarding a quick guess based only on a familiar beginning.",
+            "Finish by composing a sentence that includes a person, a place and an activity. Read it once for meaning and once for pronunciation. Keep 学生’s neutral second syllable separate from 学校’s fourth-tone 校. The written resemblance is useful, but it cannot replace hearing and learning each whole expression."
+          ]
+        }
+      ],
+      "comparison": {
+        "glyphs": [
+          "学",
+          "字"
+        ],
+        "heading": "A shared lower form does not make the words identical",
+        "explanation": "学 and 字 both have a visible lower 子-like form, but their upper parts differ. Inspect the two complete glyphs rather than recognizing only the lower portion. 学 relates to learning, while 字 appears in words about written characters; the distinction matters in 汉字."
+      },
+      "quiz": {
+        "question": "Can 学校 replace 学习 because both begin with 学?",
+        "answer": "No. 学校 names a school, while 学习 describes studying or learning. Identify whether the sentence needs a place or an activity before selecting the complete word."
+      },
+      "sources": [
+        {
+          "title": "Dictionary sources and licenses",
+          "url": "/data-sources/",
+          "scope": "Locked readings and lexical senses; activities, examples and memory associations are original HanziFun material."
+        }
+      ]
+    },
+    {
+      "glyph": "说",
+      "readingNumeric": "shuo1",
+      "words": [
+        {
+          "word": "说话",
+          "pinyin": "shuōhuà",
+          "meaning": "speak; talk",
+          "note": "This complete activity word does not require a quoted message. It can describe speaking in general."
+        },
+        {
+          "word": "说明",
+          "pinyin": "shuōmíng",
+          "meaning": "explain; explanation",
+          "note": "Depending on context, it can name an explanation or describe explaining. Learn the surrounding sentence with it."
+        },
+        {
+          "word": "小说",
+          "pinyin": "xiǎoshuō",
+          "meaning": "novel; fiction",
+          "note": "This is a literary word, not an instruction to speak quietly. The whole meaning goes beyond the separate character glosses."
+        },
+        {
+          "word": "听说",
+          "pinyin": "tīngshuō",
+          "meaning": "hear that; be told",
+          "note": "The expression introduces information heard from someone. It does not by itself establish that the information is verified."
+        }
+      ],
+      "sentences": [
+        {
+          "sentence": "请慢慢说。",
+          "pinyin": "Qǐng mànmàn shuō.",
+          "translation": "Please speak slowly.",
+          "note": "Use this when you need a speaker to slow down. 慢慢 describes how to speak. The request concerns pace; it does not ask the speaker to translate."
+        },
+        {
+          "sentence": "她说：“谢谢。”",
+          "pinyin": "Tā shuō: “Xièxie.”",
+          "translation": "She says, ‘Thank you.’",
+          "note": "The quotation gives the exact message. Keep the speaker before 说 and notice where the quotation begins."
+        },
+        {
+          "sentence": "你会说中文吗？",
+          "pinyin": "Nǐ huì shuō Zhōngwén ma?",
+          "translation": "Can you speak Chinese?",
+          "note": "会 asks about a learned ability, and 中文 supplies the language. Answering yes here concerns speaking ability, rather than whether you are speaking at this moment."
+        },
+        {
+          "sentence": "请再说一次。",
+          "pinyin": "Qǐng zài shuō yí cì.",
+          "translation": "Please say it once more.",
+          "note": "Ask for repetition when the first attempt was too fast or unfamiliar. 一 is written yī in its dictionary form; yí here represents its spoken tone before fourth-tone 次."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Use 说 to connect a speaker with a message",
+          "paragraphs": [
+            "The useful question for 说, shuō, is “What is being said?” A person can say a short reply, speak a language or explain something. Start with a complete expression, then change one part. 我说 means “I say”; 我说中文 means “I speak Chinese.” In the second expression, 中文 names the language. This makes 说 more useful than remembering a single English label such as “say.” Its meaning depends on what follows it."
+          ]
+        },
+        {
+          "heading": "A memory scene for the written shape",
+          "paragraphs": [
+            "Notice the narrow speech component 讠 on the left of simplified 说. Imagine a speaker on the left delivering a message to a listener on the right. This scene gives you a reason to look at both sides of the character. It is an invented memory association, not a historical account or a claim that the right component means “listener.” Compare the traditional form 說 separately; its larger speech component changes the appearance and stroke count.",
+            "Use the stroke tool above for the nine-stroke simplified form shown here. Watch the left component, pause, then follow the right side. After one viewing, cover the model and write once. Check the width of the speech component and the spacing between the two sides before repeating. Do not count the corners of a bent stroke as separate strokes."
+          ]
+        },
+        {
+          "heading": "Compare 说, 讲 and 谈 without making rigid rules",
+          "paragraphs": [
+            "说 is a useful starting choice for a message or a language. 讲, jiǎng, often works with an explanation or a story, as in 讲故事, “tell a story.” 谈, tán, is useful for talking about or discussing a topic, as in 谈工作, “talk about work.” Their uses overlap: 说话 and 讲话 can both refer to speaking. Do not turn these starting examples into a rule that only one verb can ever fit.",
+            "To learn the distinction, record the whole partner expression: 说中文, 讲故事, 谈工作. Then explain what each activity involves. If you want to tell someone a fact, you may need 告诉, gàosu, “tell,” rather than translating every English use of “tell” with 说. 我告诉你 means “I tell you”; 我对你说 introduces speaking to you. The addressee is handled differently."
+          ]
+        },
+        {
+          "heading": "Repair two common beginner mistakes",
+          "paragraphs": [
+            "A language name can follow 说 directly, but a person is not simply a language-like object. When you mean “say something to me,” practise 对我说 together as a unit. Also distinguish 说 from 听, “listen.” A listener might hear a sentence clearly yet need help understanding it. Asking someone to repeat or slow down is often more useful than memorizing a longer list of isolated verbs."
+          ]
+        },
+        {
+          "heading": "A small check with an explanation",
+          "paragraphs": [
+            "On your next practice visit, cover the English translations and match each example with its purpose: pace, quotation, ability or repetition. Choose the one you are likely to use and rehearse the complete sentence. All examples above are original teaching sentences, not quotations from a recorded conversation or a corpus."
+          ]
+        },
+        {
+          "heading": "Use a word in the task it actually names",
+          "paragraphs": [
+            "A page of a novel is not a request to say a small amount. 小说 is a complete word for a novel or fiction. Compare it with 说明, which can concern explaining or an explanation. These examples show why an English gloss attached to 说 cannot translate every compound containing the character.",
+            "听说 introduces something heard from another source. Treat it as a way of reporting information, not as proof that the information is true. In a learning exercise, use a fictional situation and explain who is passing along the message. Keep a reported claim separate from your own confirmed observation."
+          ]
+        }
+      ],
+      "comparison": {
+        "glyphs": [
+          "说",
+          "听"
+        ],
+        "heading": "The speaker and the listener have different jobs",
+        "explanation": "说 concerns saying or speaking; 听 concerns hearing or listening. A person can be listening without speaking and can hear sounds without understanding their message. Compare the complete characters and use the scene to decide which activity you want to describe."
+      },
+      "quiz": {
+        "question": "How would you ask someone to repeat an unfamiliar sentence?",
+        "answer": "请再说一次。 You are asking for another attempt. 请慢慢说 asks for slower speech instead. Both can help a learner, but they request different actions."
+      },
+      "sources": [
+        {
+          "title": "Dictionary sources and licenses",
+          "url": "/data-sources/",
+          "scope": "Locked readings and lexical senses; activities, examples and memory associations are original HanziFun material."
+        }
+      ]
+    },
+    {
+      "glyph": "先",
+      "readingNumeric": "xian1",
+      "words": [
+        {
+          "word": "先生",
+          "pinyin": "xiānsheng",
+          "meaning": "Mr; gentleman",
+          "note": "Learn the whole title, with an ordinary unstressed second syllable. It follows a family name in the example."
+        },
+        {
+          "word": "首先",
+          "pinyin": "shǒuxiān",
+          "meaning": "first of all",
+          "note": "This can organize an explanation or a sequence. It is not a replacement for the name of every first item."
+        },
+        {
+          "word": "先前",
+          "pinyin": "xiānqián",
+          "meaning": "previously; before",
+          "note": "This concerns an earlier time relative to a reference point. The conversation tells you what that reference point is."
+        },
+        {
+          "word": "领先",
+          "pinyin": "lǐngxiān",
+          "meaning": "lead; be ahead",
+          "note": "The complete word describes being ahead in an appropriate comparison. It does not tell you the size of the lead."
+        }
+      ],
+      "sentences": [
+        {
+          "sentence": "你先坐，我去拿水。",
+          "pinyin": "Nǐ xiān zuò, wǒ qù ná shuǐ.",
+          "translation": "Sit down first; I will go and get water.",
+          "note": "The host gives the guest something to do while the host prepares a drink. 先 comes before 坐, the action being prioritized."
+        },
+        {
+          "sentence": "我们先吃饭，再去学校。",
+          "pinyin": "Wǒmen xiān chīfàn, zài qù xuéxiào.",
+          "translation": "We will eat first, then go to school.",
+          "note": "先 introduces the first action and 再 introduces the next. Neither word by itself states whether the plan is happening today or tomorrow."
+        },
+        {
+          "sentence": "谁先来？",
+          "pinyin": "Shéi xiān lái?",
+          "translation": "Who will come first?",
+          "note": "In a planning context, this asks about arrival order. A past context could instead make it a question about who came first. The surrounding conversation supplies the time."
+        },
+        {
+          "sentence": "王先生在这里。",
+          "pinyin": "Wáng xiānsheng zài zhèlǐ.",
+          "translation": "Mr Wang is here.",
+          "note": "先生 is a word used as a title here. Do not translate it by combining the separate beginner glosses for 先 and 生."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Use 先 to put one action before another",
+          "paragraphs": [
+            "先, xiān, helps you organize a small sequence. When a friend is waiting at a café, 你先坐 means “Sit down first.” Another action can follow later, but you do not have to say the whole plan every time. Learn this use next to a verb. The character is useful in everyday instructions because it tells the listener which action takes priority in the situation."
+          ]
+        },
+        {
+          "heading": "Remember a person taking the first turn",
+          "paragraphs": [
+            "Look at the lower part of 先 and imagine a person stepping forward to take the first turn in a queue. Use that scene to connect “first” with the written shape. This is a modern memory story, not an explanation of the character's ancient formation. Follow the complete six-stroke sequence in the writing tool rather than trying to reconstruct it from the imagined scene.",
+            "During handwriting practice, watch the upper strokes before the lower pair. Write the character once, then compare the vertical alignment and the room left for the bottom strokes. A recognizable result matters more than filling a page. If you confuse 先 with another form, place the two models side by side and name the specific stroke that differs before writing again."
+          ]
+        },
+        {
+          "heading": "先 and 第一 answer different questions",
+          "paragraphs": [
+            "先 often tells you which action happens before another: 先看, “look first,” or 先听, “listen first.” 第一, dì-yī, identifies a first position or item, as in 第一课, “Lesson One.” If you are deciding which action to do next, practise 先 with that action. If you are naming the first lesson in a book, practise the complete expression 第一课. They share an English connection with “first,” but are not interchangeable pieces.",
+            "For a two-step study instruction, try 先听，再说: “Listen first, then speak.” You can point to two cards representing those actions. Reversing the cards changes the plan. This activity makes the sequence visible without requiring a long grammatical explanation. Later, add the subject and a specific object when you need a fuller sentence."
+          ]
+        },
+        {
+          "heading": "Read 先生 as a whole word",
+          "paragraphs": [
+            "The title normally follows the family name: 王先生, Mr Wang. The second syllable is commonly unstressed in everyday Mandarin, which is why the example writes xiānsheng. Dictionary notation can display the word differently according to the source. Recognize both characters together and listen to the whole expression rather than insisting that each syllable have equal stress.",
+            "A tempting mistake is to treat every occurrence of 先 as an instruction to do something first. In 先生, it is part of the word. In 首先, shǒuxiān, “first of all,” it belongs to a different expression. Ask whether the character is functioning next to a verb or inside a word before applying the short English meaning."
+          ]
+        },
+        {
+          "heading": "Check the sequence, then change it",
+          "paragraphs": [
+            "Write a two-step plan for your next practice visit. Read it aloud, follow it, then swap the two actions and explain the change. Keep one sentence you can actually use rather than collecting several near-identical translations. The four contextual sentences above are original teaching examples, not reported speech from a corpus."
+          ]
+        },
+        {
+          "heading": "An earlier time and a leading position differ",
+          "paragraphs": [
+            "先前 identifies a time before the relevant point in the conversation. 领先 describes being ahead in a comparison, such as a race or another activity with an established ordering. One expression concerns when; the other concerns relative position. Both connect with earlier order without being interchangeable descriptions.",
+            "For a small practice scene, draw two stages of an activity and then two people in a queue. Label the earlier stage and the leading position separately. Explain the reference point before choosing the Chinese expression. This makes the meaning visible without inventing a score, result or claim about a real competition."
+          ]
+        }
+      ],
+      "comparison": {
+        "glyphs": [
+          "先",
+          "生"
+        ],
+        "heading": "Do not read a title as two separate instructions",
+        "explanation": "先 has uses involving earlier order, while 生 has other lexical roles in different words. Together in 先生 they form a title or noun. Recognizing both forms is helpful, but adding the two beginner English glosses does not recover the complete word’s ordinary use."
+      },
+      "quiz": {
+        "question": "You want to drink water before eating. Which action should follow 先?",
+        "answer": "喝水, “drink water”: 先喝水，再吃饭。Xiān hē shuǐ, zài chīfàn. The reverse order would describe a different plan. You can omit the subject in this short shared instruction when the people involved are clear."
+      },
+      "sources": [
+        {
+          "title": "Dictionary sources and licenses",
+          "url": "/data-sources/",
+          "scope": "Locked readings and lexical senses; activities, examples and memory associations are original HanziFun material."
+        }
+      ]
+    },
+    {
+      "glyph": "来",
+      "readingNumeric": "lai2",
+      "words": [
+        {
+          "word": "回来",
+          "pinyin": "huílai",
+          "meaning": "come back; return toward here",
+          "note": "Come back toward the conversational center. 来 is commonly unstressed in this whole word; the separate character reading remains lái."
+        },
+        {
+          "word": "进来",
+          "pinyin": "jìnlái",
+          "meaning": "come in",
+          "note": "A speaker inside can use this for inward movement toward them. The scene matters more than the English label alone."
+        },
+        {
+          "word": "过来",
+          "pinyin": "guòlái",
+          "meaning": "come over",
+          "note": "This often concerns coming across or over toward a reference point. Keep a concrete meeting scene in your first example."
+        },
+        {
+          "word": "原来",
+          "pinyin": "yuánlái",
+          "meaning": "originally; as it turns out",
+          "note": "This is a whole expression with contextual meanings. It does not normally describe a person physically coming from an origin."
+        }
+      ],
+      "sentences": [
+        {
+          "sentence": "请来我家喝茶。",
+          "pinyin": "Qǐng lái wǒ jiā hē chá.",
+          "translation": "Please come to my home for tea.",
+          "note": "The invitation sets the host's home as the destination. 喝茶 gives the purpose of the visit; it is not another location."
+        },
+        {
+          "sentence": "他明天来学校。",
+          "pinyin": "Tā míngtiān lái xuéxiào.",
+          "translation": "He is coming to school tomorrow.",
+          "note": "Imagine a teacher speaking at the school or treating it as the shared meeting place. 明天 gives the future time; 来 itself is not a future-tense marker."
+        },
+        {
+          "sentence": "你什么时候回来？",
+          "pinyin": "Nǐ shénme shíhou huílai?",
+          "translation": "When are you coming back?",
+          "note": "回 contributes returning, while 来 presents the return toward the conversational center. A person waiting at home could ask this of someone who has gone out. In 回来, 来 is shown with the dictionary-attested neutral syllable."
+        },
+        {
+          "sentence": "我来帮你。",
+          "pinyin": "Wǒ lái bāng nǐ.",
+          "translation": "Let me help you.",
+          "note": "Here 来 can introduce taking on an action. The sentence does not require a physical walk toward the other person, so translating every 来 as literal movement would miss the intention."
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Choose 来 by asking where the movement ends",
+          "paragraphs": [
+            "来, lái, often describes movement toward the speaker or a place treated as the center of the conversation. If you are at home inviting a friend over, 来我家 means “come to my home.” If you are leaving home for another place, 去, qù, is often the useful choice. The same journey can therefore be described differently by people standing in different places."
+          ]
+        },
+        {
+          "heading": "A doorway scene for remembering 来",
+          "paragraphs": [
+            "Imagine the written character on a card beside your door. When your friend arrives, hold up 来 and say 欢迎来我家, “Welcome to my home.” The scene connects the character with an arrival toward you. It does not explain the historical origin of the character or assign a literal “door” meaning to one of its parts. Use the scene as a prompt for recognition, then inspect the actual written model.",
+            "The simplified form shown here has seven strokes. Watch the complete sequence in the tool, including the center and the strokes extending to either side. Write once from memory, then compare the proportions. The traditional form 來 looks different; it is not the seven-stroke simplified model with a decorative extra mark. Check the script you are learning before copying a stroke count."
+          ]
+        },
+        {
+          "heading": "来 and 去 depend on the viewpoint",
+          "paragraphs": [
+            "Draw two places, home and a café. Put a speaker at the café and imagine the speaker inviting a friend there: 来咖啡馆, “come to the café.” Move the speaker home and describe leaving for the café: 去咖啡馆, “go to the café.” The destination is unchanged, but the relationship to the speaker has changed. Say where the speaker is before you choose the verb.",
+            "Real conversations can use an agreed meeting place or another person's viewpoint as the center, even when the speaker is not physically there. For your first practice, use clear scenes where the speaker's location is stated. Once those feel comfortable, ask a teacher about examples that shift perspective. A simple doorway game is a starting model rather than an explanation of every conversational use."
+          ]
+        },
+        {
+          "heading": "Separate movement from the meaning of a whole word",
+          "paragraphs": [
+            "In 未来, wèilái, “future,” 来 is part of a word about time. In 来自, láizì, “come from” or “originate from,” the expression identifies a source. Learn these as complete words. The direct movement meaning helps you begin, but it will not translate every expression containing the character. A useful vocabulary note records the whole expression and one situation in which it fits.",
+            "Another common error is choosing 来 merely because the person moving is “I.” 我来 and 我去 can both be appropriate. The subject tells you who moves; the viewpoint helps determine which direction word fits. Also keep 了 separate from the direction word: the presence of 来 alone does not tell you that an arrival is already complete."
+          ]
+        },
+        {
+          "heading": "Test the viewpoint with a short scene",
+          "paragraphs": [
+            "For your next review, sketch one invitation, one return and one offer of help. Match them with 来我家, 回来 and 我来帮你. Explain the difference before reading the English again. The contextual sentences above are original teaching examples, not quotations from travelers or a corpus."
+          ]
+        },
+        {
+          "heading": "A familiar character can belong to a different expression",
+          "paragraphs": [
+            "原来 can refer to an earlier state or introduce the realization that something is so, depending on the sentence. Neither use requires physical movement toward the speaker. Compare it with 过来 in a clear invitation scene, where an actual movement toward a meeting point is easy to picture.",
+            "When a literal come translation sounds strange, identify the complete word first. Do not remove a familiar character and guess that the remaining pieces explain the expression. Record one context for 原来 and another for 过来, then describe the difference before looking at the English definitions again."
+          ]
+        }
+      ],
+      "comparison": {
+        "glyphs": [
+          "来",
+          "去"
+        ],
+        "heading": "Keep the same destination and move the speaker",
+        "explanation": "来 and 去 can describe different viewpoints on a journey. Put the speaker at the destination for a simple 来 scene, then elsewhere for a simple 去 scene. Real conversation can adopt a shared center, so treat the drawing as a starting model rather than an absolute rule."
+      },
+      "quiz": {
+        "question": "You are at home inviting a friend to your home. Which verb fits the invitation?",
+        "answer": "来: 请来我家。Qǐng lái wǒ jiā. Your home is the center of this invitation. If you are describing your own trip away from home to school, 我去学校 is the clearer starting example."
+      },
+      "sources": [
+        {
+          "title": "Dictionary sources and licenses",
+          "url": "/data-sources/",
+          "scope": "Locked readings and lexical senses; activities, examples and memory associations are original HanziFun material."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-labelledby="title desc">
+  <title id="title">Year of the Goat 2027: Lunar Boundaries and the Character 羊</title>
+  <desc id="desc">Visual guide showing the Chinese character 羊 (yáng) for goat or sheep alongside the 2027 lunar year boundary: 5 February 2027 is Fire Horse, 6 February 2027 begins Fire Goat, and 26 January 2028 begins Earth Monkey.</desc>
+  <defs>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#d6cebd" stroke-width=".6"/>
+    </pattern>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 1L8 5L0 9" fill="none" stroke="#356657" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="900" fill="#f3eee2"/>
+  <rect width="1200" height="900" fill="url(#grid)" opacity=".5"/>
+
+  <g font-family="Georgia, serif" fill="#292823">
+    <!-- Header -->
+    <text x="70" y="84" font-size="22" fill="#963f2e" letter-spacing="4">2027 LUNAR YEAR</text>
+    <text x="70" y="156" font-size="52" fill="#292823">Year of the Fire Goat · 丁未</text>
+
+    <!-- Left Card: Character 羊 & Goat/Sheep Motif -->
+    <rect x="70" y="210" width="445" height="545" rx="22" fill="#fffdf7" stroke="#d8cfbd" stroke-width="2"/>
+    <text x="108" y="264" font-size="21" fill="#356657" letter-spacing="3">THE CHARACTER</text>
+
+    <!-- Minimalist Horned Silhouette Motif -->
+    <g transform="translate(292, 345)">
+      <path d="M-48 8 C-78 -22 -42 -62 0 -30 C42 -62 78 -22 48 8" fill="none" stroke="#963f2e" stroke-width="5" stroke-linecap="round"/>
+      <path d="M-26 16 Q0 42 26 16" fill="none" stroke="#356657" stroke-width="3.5" stroke-linecap="round"/>
+    </g>
+
+    <text x="292" y="535" font-size="150" fill="#963f2e" text-anchor="middle">羊</text>
+    <text x="292" y="592" font-size="38" fill="#292823" text-anchor="middle">yáng</text>
+    <text x="292" y="644" font-size="32" fill="#645d52" text-anchor="middle">Goat · Sheep · Ram</text>
+    <line x1="120" y1="678" x2="465" y2="678" stroke="#d8cfbd" stroke-width="1.5"/>
+    <text x="292" y="724" font-size="28" fill="#356657" text-anchor="middle">山羊 goat · 绵羊 sheep</text>
+
+    <!-- Right Card: Clean Lunar Boundaries -->
+    <rect x="550" y="210" width="580" height="545" rx="22" fill="#fffdf7" stroke="#d8cfbd" stroke-width="2"/>
+    <text x="590" y="264" font-size="21" fill="#356657" letter-spacing="3">LUNAR BOUNDARIES</text>
+
+    <!-- Step 1: 5 Feb 2027 -->
+    <rect x="590" y="298" width="500" height="104" rx="16" fill="#f3eee2" stroke="#d8cfbd" stroke-width="1.5"/>
+    <text x="622" y="344" font-size="32" fill="#645d52">5 Feb 2027</text>
+    <text x="622" y="384" font-size="28" fill="#292823">丙午 · Fire Horse ends</text>
+
+    <!-- Down Arrow 1 -->
+    <line x1="840" y1="406" x2="840" y2="444" stroke="#356657" stroke-width="3.5" marker-end="url(#arrow)"/>
+
+    <!-- Step 2: 6 Feb 2027 (Active Highlight) -->
+    <rect x="590" y="454" width="500" height="134" rx="16" fill="#e4eadd" stroke="#356657" stroke-width="2.5"/>
+    <text x="622" y="504" font-size="36" fill="#963f2e">6 Feb 2027</text>
+    <text x="622" y="544" font-size="34" fill="#292823">丁未 · Fire Goat begins</text>
+    <text x="622" y="576" font-size="22" fill="#356657">Through 25 January 2028</text>
+
+    <!-- Down Arrow 2 -->
+    <line x1="840" y1="592" x2="840" y2="628" stroke="#356657" stroke-width="3.5" marker-end="url(#arrow)"/>
+
+    <!-- Step 3: 26 Jan 2028 -->
+    <rect x="590" y="638" width="500" height="92" rx="16" fill="#f3eee2" stroke="#d8cfbd" stroke-width="1.5"/>
+    <text x="622" y="680" font-size="32" fill="#645d52">26 Jan 2028</text>
+    <text x="622" y="716" font-size="28" fill="#292823">戊申 · Earth Monkey begins</text>
+
+    <!-- Bottom Caption -->
+    <text x="70" y="836" font-size="25" fill="#645d52">The year turns at Lunar New Year, not 1 January · Hong Kong Observatory dates</text>
+  </g>
+</svg>

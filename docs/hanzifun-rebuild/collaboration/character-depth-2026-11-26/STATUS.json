@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-26",
+  "cursor": {
+    "state": "locally-accepted-after-codex-review",
+    "observedChat": "Parallel writing task execution",
+    "model": "Grok 4.7 High Fast",
+    "environment": "This Mac",
+    "glyphs": [
+      "力",
+      "安",
+      "家",
+      "女",
+      "茶",
+      "友",
+      "大",
+      "书",
+      "钱",
+      "天"
+    ],
+    "allowedFiles": [
+      "content/character-depth/cursor.json",
+      "docs/hanzifun-rebuild/collaboration/character-depth-2026-11-26/CURSOR-DELIVERY.md"
+    ],
+    "acceptance": "218 tests, static preservation and 92 layouts/46 axe passed; Owner review pending",
+    "deliveredContentSha256": "9cc6e4e56a3e396ce32fb9e7a081adcdc646d2d3ad8c2477f2a309c6b44b39ca",
+    "integratedContentSha256": "9cc6e4e56a3e396ce32fb9e7a081adcdc646d2d3ad8c2477f2a309c6b44b39ca"
+  },
+  "codex": {
+    "state": "local-completed-owner-review-pending",
+    "glyphs": [
+      "爱",
+      "好",
+      "人",
+      "水",
+      "火",
+      "木",
+      "山",
+      "月",
+      "日",
+      "学",
+      "说",
+      "先",
+      "来"
+    ]
+  },
+  "production": "no authorization; all new copy stays local/staging",
+  "verification": {
+    "testsPassed": 218,
+    "layouts": 92,
+    "axe": 46,
+    "pages": 23,
+    "englishWords": [
+      996,
+      1235
+    ]
+  }
+}

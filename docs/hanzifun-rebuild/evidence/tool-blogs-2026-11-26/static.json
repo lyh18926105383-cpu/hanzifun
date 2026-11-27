@@ -1,0 +1,122 @@
+{
+  "date": "2026-11-26T23:19:39.675Z",
+  "scope": "Four local tool-guide drafts only; no publication or human approval",
+  "editorial": {
+    "articles": 10,
+    "approved": 4,
+    "hashes": {
+      "mid-autumn-festival-chinese-characters": "c7f57e56e8c185dafb0fad59c2de80d58980d3ae586862a298e7b4ca0c786cd5",
+      "chinese-for-your-first-business-visit": "fb05f93c18b5ddd36eaeafc54861e6c518941eb51ae2929422bbbdad635d8ea0",
+      "first-characters-for-bilingual-kids": "6fad3d9185ef6a14c65c81079046441ae26d7aa8d498071da4cbafc1d2a92d94",
+      "shenzhen-city-name-chinese": "3163cad39b6ed7a6aa13aa2b3426ac06265f30c4ed225fe687b2c18c2d6d310b",
+      "shuo-jiang-tan-chinese": "4eb1574dceed75b5c38c09c4c1a7236268266fea2942df7c6d46a1b419d94c5a",
+      "lai-qu-chinese-direction": "158d7d2d8d5e2801e549ace97e6fa9900845d8200ff8ae2b093612b834e00c59",
+      "year-of-the-goat-2027": "34f408266148bed51a77839137a26aeaa932ce862ab263840afba3f0faaf9429",
+      "chinese-zodiac-elements": "b8ebdc9330155bab0fbf6d9dadad8112a22a3a91784e65211124ddbee7823049",
+      "how-to-find-your-chinese-zodiac-element": "34c365d76640df58b2da503918d44b0fc3e82b98999410e8d49279e497e4b0a1",
+      "chinese-name-meaning": "0922d7497e74f7451cdf53d4a1b2a7535776cf55657e95674a78e3c1f5eced76"
+    }
+  },
+  "articles": [
+    {
+      "slug": "year-of-the-goat-2027",
+      "title": "Year of the Goat 2027: Dates, Meaning, and Goat vs Sheep",
+      "descriptionCharacters": 146,
+      "words": 1188,
+      "minutes": 6,
+      "humanReview": "pending",
+      "contentSha256": "34f408266148bed51a77839137a26aeaa932ce862ab263840afba3f0faaf9429",
+      "assets": {
+        "goat-2027.svg": "59cb7ca189720bffcdf870b1c7d80f043e42c8903d2ab0b448b4e8d48885fe97",
+        "goat-2027.png": "b35f930aa48b3d695687be753a3e1e0ccc78cb964726891312026eed4d5cfb58"
+      }
+    },
+    {
+      "slug": "chinese-zodiac-elements",
+      "title": "Chinese Zodiac Elements: Wood, Fire, Earth, Metal, and Water",
+      "descriptionCharacters": 140,
+      "words": 1204,
+      "minutes": 7,
+      "humanReview": "pending",
+      "contentSha256": "b8ebdc9330155bab0fbf6d9dadad8112a22a3a91784e65211124ddbee7823049",
+      "assets": {
+        "zodiac-elements.svg": "e2f1d10bc11919f2a9f74aab5da4c703ed08acfabd61d0a23e3dfd124379c46f",
+        "zodiac-elements.png": "18ab577f5f5f29a090469c22cc59ed13daf7af390e655a3a55aab224e74cf1b7"
+      }
+    },
+    {
+      "slug": "how-to-find-your-chinese-zodiac-element",
+      "title": "How to Find Your Chinese Zodiac Animal and Element",
+      "descriptionCharacters": 155,
+      "words": 1121,
+      "minutes": 6,
+      "humanReview": "pending",
+      "contentSha256": "34c365d76640df58b2da503918d44b0fc3e82b98999410e8d49279e497e4b0a1",
+      "assets": {
+        "find-zodiac.svg": "1aba60adbbc509bbac18cc3d36c7ba54342ea94b6d9c1112248e46cce339417a",
+        "find-zodiac.png": "433a76005e9ecc25e38391a3fa7c691483b9476ebd82ac6b29178d45d4f6faff"
+      }
+    },
+    {
+      "slug": "chinese-name-meaning",
+      "title": "Chinese Name Meaning: How to Read the Characters in a Name",
+      "descriptionCharacters": 148,
+      "words": 1439,
+      "minutes": 8,
+      "humanReview": "pending",
+      "contentSha256": "0922d7497e74f7451cdf53d4a1b2a7535776cf55657e95674a78e3c1f5eced76",
+      "assets": {
+        "name-meaning.svg": "ea8f4cf5cdbb5a9250637be3028e1d1ba50e3d0e47c4ae9f5aa0270d01a64f0b",
+        "name-meaning.png": "b65cf555e707fa4cdc1aefdc123dfa5b19974a98c7c7c0d93cdd5fc9c9dd36c5"
+      }
+    }
+  ],
+  "seo": {
+    "local": {
+      "pages": 427,
+      "corePages": 365,
+      "sitemap": 0,
+      "errors": []
+    },
+    "production": {
+      "pages": 427,
+      "corePages": 365,
+      "sitemap": 412,
+      "errors": []
+    }
+  },
+  "preservation": {
+    "existingArticles": "All six existing article objects unchanged",
+    "reviewDecisions": "Entire existing decision object unchanged",
+    "site/release.json": "SHA256 unchanged",
+    "data/editorial/review-decisions.json": "SHA256 unchanged",
+    "site/adsense-revision.mjs": "SHA256 unchanged",
+    "site/character-flow.mjs": "SHA256 unchanged",
+    "outputs": {
+      "baseline": 3663,
+      "current": 3677,
+      "unchanged": 3662,
+      "changed": [
+        "route-manifest.json"
+      ],
+      "missing": [],
+      "added": [
+        "blog/chinese-name-meaning/index.html",
+        "blog/chinese-zodiac-elements/index.html",
+        "blog/how-to-find-your-chinese-zodiac-element/index.html",
+        "blog/year-of-the-goat-2027/index.html",
+        "site-assets/blog/tool-guides/find-zodiac.png",
+        "site-assets/blog/tool-guides/find-zodiac.svg",
+        "site-assets/blog/tool-guides/goat-2027.png",
+        "site-assets/blog/tool-guides/goat-2027.svg",
+        "site-assets/blog/tool-guides/name-meaning.png",
+        "site-assets/blog/tool-guides/name-meaning.svg",
+        "site-assets/blog/tool-guides/zodiac-elements.png",
+        "site-assets/blog/tool-guides/zodiac-elements.svg",
+        "site-assets/character-depth-layout.v1.css",
+        "site-assets/tool-guides.v1.css"
+      ],
+      "sitemap": "Byte-identical to baseline; 412 URLs"
+    }
+  }
+}

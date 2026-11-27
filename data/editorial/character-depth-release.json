@@ -1,0 +1,33 @@
+{
+  "status": "approved",
+  "kind": "human",
+  "reviewer": "Owner",
+  "date": "2026-11-27",
+  "evidence": "docs/hanzifun-rebuild/releases/character-tools-release-2026-11-27/OWNER-AUTHORIZATION.md",
+  "glyphs": [
+    "爱",
+    "好",
+    "人",
+    "水",
+    "火",
+    "木",
+    "山",
+    "月",
+    "日",
+    "学",
+    "说",
+    "先",
+    "来",
+    "力",
+    "安",
+    "家",
+    "女",
+    "茶",
+    "友",
+    "大",
+    "书",
+    "钱",
+    "天"
+  ],
+  "contentSha256": "870c424546770d7e08003b73b78c6b9c4b596a5af96baf7a05980527cbab47eb"
+}

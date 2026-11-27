@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-labelledby="title desc">
+  <title id="title">Chinese Zodiac Elements: The Five Phases Generating Cycle</title>
+  <desc id="desc">Single-focus diagram showing the five phases (Wu Xing) arranged in their generating cycle with directional arrows: Wood to Fire, Fire to Earth, Earth to Metal, Metal to Water, and Water to Wood.</desc>
+  <defs>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#d6cebd" stroke-width=".6"/>
+    </pattern>
+    <marker id="gen-arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+      <path d="M1 1L10 6L1 11" fill="none" stroke="#963f2e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="900" fill="#f3eee2"/>
+  <rect width="1200" height="900" fill="url(#grid)" opacity=".5"/>
+
+  <g font-family="Georgia, serif" fill="#292823">
+    <!-- Header -->
+    <text x="70" y="78" font-size="22" fill="#963f2e" letter-spacing="4">FIVE PHASES · 五行</text>
+    <text x="70" y="146" font-size="52" fill="#292823">The Generating Cycle (相生)</text>
+
+    <!-- Generating Cycle Curved Arrows (Clockwise: Wood -> Fire -> Earth -> Metal -> Water -> Wood) -->
+    <!-- Wood (280, 440) -> Fire (600, 265) -->
+    <path d="M352 362 A 280 280 0 0 1 495 272" fill="none" stroke="#963f2e" stroke-width="4.5" marker-end="url(#gen-arrow)"/>
+    <!-- Fire (600, 265) -> Earth (920, 440) -->
+    <path d="M705 272 A 280 280 0 0 1 848 362" fill="none" stroke="#963f2e" stroke-width="4.5" marker-end="url(#gen-arrow)"/>
+    <!-- Earth (920, 440) -> Metal (795, 710) -->
+    <path d="M928 542 A 280 280 0 0 1 882 642" fill="none" stroke="#963f2e" stroke-width="4.5" marker-end="url(#gen-arrow)"/>
+    <!-- Metal (795, 710) -> Water (405, 710) -->
+    <path d="M692 746 A 280 280 0 0 1 508 746" fill="none" stroke="#963f2e" stroke-width="4.5" marker-end="url(#gen-arrow)"/>
+    <!-- Water (405, 710) -> Wood (280, 440) -->
+    <path d="M318 642 A 280 280 0 0 1 272 542" fill="none" stroke="#963f2e" stroke-width="4.5" marker-end="url(#gen-arrow)"/>
+
+    <!-- Center Label -->
+    <text x="600" y="510" font-size="44" fill="#356657" text-anchor="middle">相生</text>
+    <text x="600" y="554" font-size="28" fill="#645d52" text-anchor="middle">Generating Cycle</text>
+
+    <!-- Node 1: Fire (Top) -->
+    <g transform="translate(600, 265)">
+      <circle r="98" fill="#fffdf7" stroke="#963f2e" stroke-width="3.5"/>
+      <text x="0" y="-4" font-size="60" fill="#963f2e" text-anchor="middle">火</text>
+      <text x="0" y="34" font-size="26" fill="#645d52" text-anchor="middle">huǒ</text>
+      <text x="0" y="70" font-size="34" fill="#292823" text-anchor="middle">Fire</text>
+    </g>
+
+    <!-- Node 2: Earth (Top-Right) -->
+    <g transform="translate(920, 440)">
+      <circle r="98" fill="#fffdf7" stroke="#8a622a" stroke-width="3.5"/>
+      <text x="0" y="-4" font-size="60" fill="#8a622a" text-anchor="middle">土</text>
+      <text x="0" y="34" font-size="26" fill="#645d52" text-anchor="middle">tǔ</text>
+      <text x="0" y="70" font-size="34" fill="#292823" text-anchor="middle">Earth</text>
+    </g>
+
+    <!-- Node 3: Metal (Bottom-Right) -->
+    <g transform="translate(795, 710)">
+      <circle r="98" fill="#fffdf7" stroke="#52524c" stroke-width="3.5"/>
+      <text x="0" y="-4" font-size="60" fill="#52524c" text-anchor="middle">金</text>
+      <text x="0" y="34" font-size="26" fill="#645d52" text-anchor="middle">jīn</text>
+      <text x="0" y="70" font-size="34" fill="#292823" text-anchor="middle">Metal</text>
+    </g>
+
+    <!-- Node 4: Water (Bottom-Left) -->
+    <g transform="translate(405, 710)">
+      <circle r="98" fill="#fffdf7" stroke="#2c596d" stroke-width="3.5"/>
+      <text x="0" y="-4" font-size="60" fill="#2c596d" text-anchor="middle">水</text>
+      <text x="0" y="34" font-size="26" fill="#645d52" text-anchor="middle">shuǐ</text>
+      <text x="0" y="70" font-size="34" fill="#292823" text-anchor="middle">Water</text>
+    </g>
+
+    <!-- Node 5: Wood (Top-Left) -->
+    <g transform="translate(280, 440)">
+      <circle r="98" fill="#fffdf7" stroke="#356657" stroke-width="3.5"/>
+      <text x="0" y="-4" font-size="60" fill="#356657" text-anchor="middle">木</text>
+      <text x="0" y="34" font-size="26" fill="#645d52" text-anchor="middle">mù</text>
+      <text x="0" y="70" font-size="34" fill="#292823" text-anchor="middle">Wood</text>
+    </g>
+
+    <!-- Bottom Caption -->
+    <text x="70" y="858" font-size="25" fill="#645d52">Wood → Fire → Earth → Metal → Water → Wood</text>
+  </g>
+</svg>

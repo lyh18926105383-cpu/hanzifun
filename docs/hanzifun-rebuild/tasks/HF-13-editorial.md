@@ -1,6 +1,8 @@
 # HF-13｜正式 Blog、场景编辑与打印资源
 
-> Latest: Pinyin five routes and Shenzhen Blog deployed / PASS on 2026-11-18; source d43c9f1 pushed to origin/main. 214 tests, deterministic artifacts/rollback, production 390+27 HTTP, six pages/51 resources and browser journeys PASS. See PROGRESS record 71 and [receipt](../releases/pinyin-shenzhen-release-2026-11-17/deployment.json). Earlier local-only/pending states are historical.
+> Latest (2026-11-27): Four approved tool-guide articles are live in release `character-tools-release-2026-11-27`; production passed 16 responsive layouts, 8 axe scans, 12 tool CTAs and four working tool-form demonstrations. See PROGRESS record 77 and the [deployment receipt](../releases/character-tools-release-2026-11-27/deployment.json). GitHub synchronization remains pending write access; the two verb-topic drafts and Kids expansion remain unpublished.
+
+> Previous: Pinyin five routes and Shenzhen Blog deployed / PASS on 2026-11-18; source d43c9f1 pushed to origin/main. 214 tests, deterministic artifacts/rollback, production 390+27 HTTP, six pages/51 resources and browser journeys PASS. See PROGRESS record 71 and [receipt](../releases/pinyin-shenzhen-release-2026-11-17/deployment.json). Earlier local-only/pending states are historical.
 
 > 最新本地增量（2026-11-17）：Owner按附件第4节要求的深圳英文Blog内页已完成，本地预览`http://127.0.0.1:4180/blog/shenzhen-city-name-chinese/`。两个静态汉字卡、两张有署名许可的本地真实照片、原生测验/FAQ、列表/搜索/RSS预览/首页推荐及SEO已完成；213/213、两模式构建/SEO、375/768/1440与两次axe通过。依Owner具体附件，此篇不强行绑定3个已发布字页/卡组、不虚构音频或笔顺，原三篇绑定和审批保留。当前draft且published=null，正式RSS/Sitemap待实际审批与发布，未commit/push/部署。见[本批验收](../SHENZHEN-BLOG-VERIFICATION-2026-11-17.md)、TASKS与PROGRESS记录69。
 
@@ -79,3 +81,8 @@ Phase 2 主线，先交付并发布 3 篇，再补至 3–5 篇；本包完成�
 ## 2026-11-18 production handover
 
 This scope is deployed and Git/documentation synchronized. Actual first publication is 18 November. Version, frozen checksum, production evidence and rollback are in the release receipt and PROGRESS record 71.
+
+
+## 2026-11-27 四篇工具博客本地增量
+
+四篇工具博客工程完成、Owner审阅pending，见[统一审阅包](../TOOL-BLOGS-REVIEW-2026-11-26.md)。真实Antigravity负责羊年／五行，Codex负责查询／名字及统一集成。全量224/224、最终专项19/19、隔离双构建SEO及生产保全、16布局8axe和真实工具CTA通过。四篇仍draft/pending/published=null；入口http://127.0.0.1:4194/review-tool-blogs.html，无Git或发布。此增量不改变上方历史已部署批次。

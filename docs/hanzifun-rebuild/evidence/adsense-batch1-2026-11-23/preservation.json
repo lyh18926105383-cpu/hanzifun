@@ -1,0 +1,12 @@
+{
+  "baseCommit": "0d924ff4d1e9a9e1528538865073f148b942b67d",
+  "originalArticlesUnchanged": 4,
+  "originalCharacterDecisionsUnchanged": 339,
+  "allOtherReviewDecisionsUnchanged": true,
+  "releasePublisherAdsTxtGeneratorLessonsAudioUnchanged": true,
+  "tests": {
+    "pass": 214,
+    "fail": 0
+  },
+  "scope": "No new human teaching/audio acceptance; local work only"
+}
