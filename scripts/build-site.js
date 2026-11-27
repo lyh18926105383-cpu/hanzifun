@@ -171,7 +171,7 @@ function makeLegacyStoryPage() {
         .replaceAll('href="/index.html"', 'href="/zh/"');
 }
 
-function makeSitemap(manifest, release) {
+function makeSitemap(manifest, release, lastModifiedByPath = new Map()) {
     const published = manifest.routes.filter(route =>
         route.indexing === 'index' && route.output && route.path.startsWith('/')
     );
@@ -183,9 +183,17 @@ function makeSitemap(manifest, release) {
         throw new Error('Set siteOrigin before publishing indexable routes.');
     }
     const origin = release.siteOrigin.replace(/\/+$/, '');
-    const urls = published.map(route =>
-        '  <url><loc>' + escapeHtml(new URL(route.path, origin).href) + '</loc></url>'
-    ).join('\n');
+    const urls = published.map(route => {
+        const location = escapeHtml(new URL(route.path, origin).href);
+        const lastModified = lastModifiedByPath.get(route.path);
+        if (lastModified === undefined) return '  <url><loc>' + location + '</loc></url>';
+        const date = new Date(lastModified);
+        if (!/^\d{4}-\d{2}-\d{2}$/.test(lastModified) ||
+            Number.isNaN(date.getTime()) || date.toISOString().slice(0, 10) !== lastModified) {
+            throw new Error('Invalid sitemap lastmod for ' + route.path + ': ' + lastModified);
+        }
+        return '  <url><loc>' + location + '</loc><lastmod>' + lastModified + '</lastmod></url>';
+    }).join('\n');
     return '<?xml version="1.0" encoding="UTF-8"?>\n' +
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls +
         '\n</urlset>\n';
@@ -439,7 +447,19 @@ async function buildSite() {
     const movedRoutes = manifest.routes.filter(route=>route.redirectTo).map(route=>route.path+' '+route.redirectTo+' 301\n').join('');
     const strokeRedirects=strokePages.map(p=>p.path.slice(0,-1)+' '+p.path+' 301\n').join('');
     fs.writeFileSync(path.join(outputRoot, '_redirects'), '/index.html /zh/ 301\n/legacy/index.html /zh/ 301\n/legacy/story.html /story 301\n'+movedRoutes+strokeRedirects);
-    fs.writeFileSync(path.join(outputRoot, 'sitemap.xml'), makeSitemap(manifest, release));
+    const lastModifiedByPath = new Map();
+    if (environment === 'production' && release.characterDepth?.lastModified) {
+        const approval = require('../data/editorial/character-depth-release.json');
+        for (const glyph of approval.glyphs) {
+            lastModifiedByPath.set('/dictionary/' + glyph + '/', release.characterDepth.lastModified);
+        }
+    }
+    for (const article of workflow.editorialContent.articles) {
+        if (article.layout === 'tool-guide' && workflow.publicArticle(article)) {
+            lastModifiedByPath.set(workflow.articlePath(article), article.modified);
+        }
+    }
+    fs.writeFileSync(path.join(outputRoot, 'sitemap.xml'), makeSitemap(manifest, release, lastModifiedByPath));
 
     const stylesheet = fs.readFileSync(path.join(outputRoot, 'site-assets/site-styles.hf03-v1.css'), 'utf8');
     for (const match of stylesheet.matchAll(/url\((?:["']?)([^)"']+)(?:["']?)\)/g)) {

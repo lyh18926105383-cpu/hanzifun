@@ -1,5 +1,7 @@
 # Hanzifun Rebuild - 跨 Agent 实时交接日志 (PROGRESS)
 
+> 最新发布：2026-11-27 为本批 23 个字页与 4 篇博客补充 sitemap `<lastmod>`，已部署至正式站并验证。见记录 80。
+
 > 最新发布：2026-11-27 23个扩写/视觉修订字页与4篇工具博客已部署至正式站，100%流量；版本`1c66ec04-5d61-420b-b468-516ccc9aa2c4`。227/227测试、正式390项旧站＋27页/95资源、字页92布局/46axe及博客16布局/8axe/CTA/工具演示通过。源码与回执已通过 GitHub 插件同步到 `origin/main`（发布提交 `d48707a`）。详见记录 77、78 及发布回执。旧两篇动词专题与Kids扩写保持未发布。
 
 > 最新本地：2026-11-23 AdSense 第一批 Local Completed / PASS，Owner 待审阅；Kids＋说／先／来扩写、两专题草稿及隐私补缺。214/214、七页28档／14 axe通过；生产 Sitemap412与四页旧正文保全，未commit/push/部署。后续每次整改先给计划等Owner确认，见记录72及ADSENSE-BATCH1-2026-11-23.md。下方旧“最新生产”摘要以记录71的11月18日回执为准。
@@ -934,3 +936,16 @@
 - Owner 重新授权个人账号的 GitHub 插件。插件实际写入成功，终端因 SSL 握手和缺少本机凭据未能完成 push。
 - 通过 GitHub 插件将源码、图片、验收证据和发布回执合入 `lyh18926105383-cpu/hanzifun` 的 `main`。发布提交为 `d48707a44a490ee431150f11d487bc0cd41c0c11`，完整文件树 `e4d536c56abea3211ef390296136c4f7e0bc9284` 与本地 `816b523` 一致。同步状态更新随本记录一并提交。
 - 后续从 GitHub `main` 读取源码。Cloudflare 部署时间、正式域名验收和回滚信息见本批发布回执。记录 77 中的同步阻塞为当时状态。
+
+### [记录 79] - HF-08 为 27 页补充 sitemap 最后修改日期（By Codex，2026-11-27）
+
+- 本轮基线为本批发布回执提交 `816b523`。`scripts/build-site.js` 生成 `<lastmod>`，字页日期来自 `site/release.json` 的发布批次，范围复用字页发布清单 `data/editorial/character-depth-release.json`，工具博客日期复用 `content/editorial/articles.json` 的 `modified`。`data/editorial/review-decisions.json` 更新构建脚本的依赖摘要。`tests/seo-quality.test.mjs` 核验 27 项日期、无效日历日期及预览 sitemap。
+- `npm test` 227/227 与 `npm run build:production` 通过。XML 解析确认 416 条规范 URL 中恰有 27 条各写入一个 `2026-11-27`。与原冻结包逐字节比较，3723 个文件齐全，变化为 `sitemap.xml` 与构建摘要 `content-manifest.json`。
+- 本次增量在 705e 工作树，未部署或推送。下一步从 `scripts/build-site.js` 的 `makeSitemap` 和当前工作树 `dist/sitemap.xml` 接续。待发布时，按同批发布清单验收正式 sitemap 的 27 个日期。
+
+### [记录 80] - 27 页 sitemap 日期增量发布（By Codex，2026-11-27）
+
+- Owner 明确要求直接部署并 Git push。源码提交 `4611cb6`。使用原站点的 Wrangler 资产配置发布，日志仅列 `sitemap.xml` 与 `content-manifest.json` 两项上传。正式版本 `13123977-6968-4461-acd0-5d52c3504094`，上一发布回执版本 `1c66ec04-5d61-420b-b468-516ccc9aa2c4`。上线前正式 sitemap 与上一冻结包字节一致。
+- 新加坡时间 12:37:21 首次取得新 sitemap 的 HTTP 200，SHA-256 `40d1fcaa05668e1929843c2bc4af964a61fd493f5abde53d4c3cd7028288d0d8` 与冻结包一致。416 条规范 URL 中有 27 个 `2026-11-27`。带连接重试的正式站验证于 12:41 完成，27 页、95 资源、首页、博客列表与 RSS 均匹配冻结包。
+- 本次通过 GitHub 插件将 sitemap 生成、发布日期及测试同步至 `origin/main`。
+- 本轮发布状态在 `TASKS.md` 与 `PROGRESS.md` 更新。冻结包、Wrangler 回执和正式 HTTP 证据保存在 `.cache/releases/sitemap-lastmod-2026-11-27/`。接续时可执行 `scripts/verify-content-release.mjs` 核对正式站与候选。

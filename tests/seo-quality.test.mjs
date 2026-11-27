@@ -68,9 +68,13 @@ test('all JSON-LD blocks must parse and satisfy required type, URL, graph and br
  ])assert.throws(()=>validateJsonLd(block(JSON.stringify(object))));
  assert.throws(()=>validateJsonLd(parse(fixture()+'<script type="application/ld+json">{"broken":</script>')),/Invalid JSON-LD/);
 });
-test('future accepted Unicode character pages use exactly their encoded canonical in sitemap',()=>{
- const xml=makeSitemap({routes:[{path:'/dictionary/水/',output:'dictionary/水/index.html',indexing:'index'}]},releaseConfig);
- assert.ok(xml.includes('<loc>'+canonicalUrl('/dictionary/水/',origin)+'</loc>'));
+test('Unicode character sitemap entries pair their encoded canonical with a valid lastmod',()=>{
+ const manifest={routes:[{path:'/dictionary/水/',output:'dictionary/水/index.html',indexing:'index'}]};
+ const dates = new Map([[routePath, '2026-11-27']]);
+ const entry = `<loc>${canonicalUrl(routePath, origin)}</loc><lastmod>2026-11-27</lastmod>`;
+ assert.ok(makeSitemap(manifest, releaseConfig, dates).includes(entry));
+ dates.set(routePath, '2026-11-31');
+ assert.throws(() => makeSitemap(manifest, releaseConfig, dates), /Invalid sitemap lastmod/);
 });
 
 test('HTML robots and canonical cannot contradict the release manifest',()=>{
@@ -93,10 +97,20 @@ test('depth visual preview accepts Title=H1 with reviewed meaning while producti
  assert.throws(()=>validatePage(otherHtml,otherRoute,{origin,environment:'local'}),/Core keyword-led title/);
  assert.doesNotThrow(()=>verify(fixture()));
 });test('production and staging builds enforce the exact sitemap set, all JSON-LD blocks and resource budgets',()=>{
+ const releaseBatch = JSON.parse(fs.readFileSync(new URL(
+  '../docs/hanzifun-rebuild/releases/character-tools-release-2026-11-27/manifest.json', import.meta.url
+ ), 'utf8'));
  const tmp=fs.mkdtempSync(path.join(os.tmpdir(),'hf08-test-'));
  try{for(const environment of ['production','staging']){
   const output=path.join(tmp,environment),build=spawnSync(process.execPath,['scripts/build-site.js'],{cwd:new URL('../',import.meta.url),env:{...process.env,HF_BUILD_OUTPUT_DIR:output,HF_SITE_ENV:environment},encoding:'utf8'});assert.equal(build.status,0,build.stderr+build.stdout);
   const report=validateBuild(output);assert.deepEqual(report.errors,[]);assert.equal(report.corePages,365);const manifest=JSON.parse(fs.readFileSync(path.join(output,'route-manifest.json')));assert.equal(manifest.routes.filter(r=>r.output&&r.path!=='/zh/'&&r.indexing==='index').length,environment==='production'?416:0);assert.equal(manifest.routes.filter(r=>r.output&&r.path!=='/zh/'&&r.indexing==='noindex').length,environment==='production'?11:427);assert.equal(report.sitemap.length,environment==='production'?JSON.parse(fs.readFileSync(path.join(output,'route-manifest.json'))).routes.filter(r=>r.output&&r.indexing==='index').length:0);
+  const sitemap = fs.readFileSync(path.join(output, 'sitemap.xml'), 'utf8');
+  const dated = [...sitemap.matchAll(/<url><loc>([^<]+)<\/loc><lastmod>([^<]+)<\/lastmod><\/url>/g)]
+   .map(([, url, date]) => [url, date]);
+  const expectedDates = environment === 'production'
+   ? releaseBatch.routes.map(route => [canonicalUrl(route, origin), releaseBatch.publicationDate])
+   : [];
+  assert.deepEqual(dated.sort(), expectedDates.sort());
   // A wrongly inserted URL or a corrupt JSON-LD block must break the same deployment gate.
   fs.appendFileSync(path.join(output,'sitemap.xml'),'<loc>https://hanzifun.online/search/?q=water</loc>');assert.ok(validateBuild(output).errors.some(e=>e.includes('Sitemap')));
  }}finally{fs.rmSync(tmp,{recursive:true,force:true});}

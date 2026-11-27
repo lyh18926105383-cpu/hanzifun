@@ -686,6 +686,7 @@
     "policy": "Public culture tools index; personal teacher workspace published-private/noindex,follow; no deck or session URL is published."
   },
   "characterDepth": {
+    "lastModified": "2026-11-27",
     "contentSha256": "870c424546770d7e08003b73b78c6b9c4b596a5af96baf7a05980527cbab47eb",
     "evidence": "docs/hanzifun-rebuild/releases/character-tools-release-2026-11-27/OWNER-AUTHORIZATION.md"
   }
